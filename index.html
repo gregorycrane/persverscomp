@@ -3740,21 +3740,52 @@ let activeWorkKey = "tlg0003.tlg001";
     // full title and the one-line summary together. Built once and reused/
     // repositioned per hover rather than recreated each time.
     let _bookHoverPopupEl = null;
+    let _bookHoverPopupContentEl = null;
+    let _bookHoverHideTimer = null;
+    function _cancelBookHoverPopupHide() {
+        if (_bookHoverHideTimer !== null) {
+            clearTimeout(_bookHoverHideTimer);
+            _bookHoverHideTimer = null;
+        }
+    }
     function _ensureBookHoverPopup() {
         if (_bookHoverPopupEl) return _bookHoverPopupEl;
         const el = document.createElement("div");
         el.id = "book-hover-popup";
-        el.style.cssText = "position:fixed;z-index:9999;max-width:360px;padding:8px 12px;" +
+        el.setAttribute("role", "dialog");
+        el.setAttribute("aria-label", "Book details");
+        el.style.cssText = "position:fixed;z-index:9999;max-width:360px;padding:8px 52px 8px 12px;" +
             "background:#2b2b2b;color:#f0f0f0;font-size:13px;line-height:1.4;" +
             "border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,0.3);" +
-            "pointer-events:none;display:none;";
+            "pointer-events:auto;display:none;";
+        const content = document.createElement("div");
+        content.className = "book-hover-popup-content";
+        el.appendChild(content);
+        _bookHoverPopupContentEl = content;
+        const closeButton = document.createElement("button");
+        closeButton.type = "button";
+        closeButton.className = "book-hover-popup-close";
+        closeButton.setAttribute("aria-label", "Close book details");
+        closeButton.innerText = "\u00d7";
+        closeButton.style.cssText = "position:absolute;top:2px;right:2px;width:44px;height:44px;" +
+            "padding:0;border:0;border-radius:4px;background:transparent;color:inherit;" +
+            "font:28px/42px system-ui,sans-serif;cursor:pointer;touch-action:manipulation;";
+        closeButton.addEventListener("click", event => {
+            event.preventDefault();
+            event.stopPropagation();
+            _hideBookHoverPopup();
+        });
+        el.appendChild(closeButton);
+        el.addEventListener("mouseenter", _cancelBookHoverPopupHide);
+        el.addEventListener("mouseleave", _scheduleBookHoverPopupHide);
         document.body.appendChild(el);
         _bookHoverPopupEl = el;
         return el;
     }
     function _showBookHoverPopup(anchorEl, title, summary) {
+        _cancelBookHoverPopupHide();
         const el = _ensureBookHoverPopup();
-        el.innerHTML = `<div style="font-weight:600;${summary ? "margin-bottom:4px;" : ""}">${_escapeHtml(title)}</div>` +
+        _bookHoverPopupContentEl.innerHTML = `<div style="font-weight:600;${summary ? "margin-bottom:4px;" : ""}">${_escapeHtml(title)}</div>` +
             (summary ? `<div style="opacity:0.85;font-style:italic;">${_escapeHtml(summary)}</div>` : "");
         const rect = anchorEl.getBoundingClientRect();
         el.style.left = `${Math.round(rect.left)}px`;
@@ -3762,7 +3793,12 @@ let activeWorkKey = "tlg0003.tlg001";
         el.style.display = "block";
     }
     function _hideBookHoverPopup() {
+        _cancelBookHoverPopupHide();
         if (_bookHoverPopupEl) _bookHoverPopupEl.style.display = "none";
+    }
+    function _scheduleBookHoverPopupHide() {
+        _cancelBookHoverPopupHide();
+        _bookHoverHideTimer = setTimeout(_hideBookHoverPopup, 180);
     }
     function naturalSectionKeys(obj) {
         return Object.keys(obj).sort((a, b) => {
@@ -5734,7 +5770,7 @@ function initializeRoutingFromURL() {
                     a.dataset.book = bk;
                     if (compact || summary) {
                         a.addEventListener("mouseenter", () => _showBookHoverPopup(a, fullTitle, summary));
-                        a.addEventListener("mouseleave", _hideBookHoverPopup);
+                        a.addEventListener("mouseleave", _scheduleBookHoverPopupHide);
                     }
                     if(bk === payload.book) a.className = "current";
                     a.onclick = () => { activeSectionFilter = null; activeSectionRange = null; triggerTargetNavigation(bk, GLOBAL_STRUCTURES[activeWorkKey][bk][0]); };
