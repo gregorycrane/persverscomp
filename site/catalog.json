@@ -5609,16 +5609,16 @@
       "13",
       "14",
       "15",
-      "16",
-      "17"
+      "16"
      ],
-     "bytes": 99262464,
-     "sha256": "f9b0a1576b846e497045ab3b1bebbadd65020917def7d7120ac2b57284cb2782"
+     "bytes": 94994432,
+     "sha256": "fa0a8951d40dc4e48e204ab3382e84c41e2081821821dd6f3f924f73d2afc330"
     },
     {
      "part": 2,
      "file": "tlg0012.tlg001.part2.db",
      "books": [
+      "17",
       "18",
       "19",
       "20",
@@ -5627,8 +5627,8 @@
       "23",
       "24"
      ],
-     "bytes": 40738816,
-     "sha256": "0473f3d5e4b09ad1e41249d60a11ace79c29c5b990229552f288c1dad8818480"
+     "bytes": 48058368,
+     "sha256": "0343cfd9cbd77370e840dd03ea04d25068a424931ce866e628d9eb61ebbc9a93"
     }
    ],
    "annotations": {
@@ -5768,6 +5768,17 @@
      "source_version": null,
      "source_certainty": null,
      "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "monti1880-ita1",
+     "urn": "urn:cts:greekLit:tlg0012.tlg001.monti1880-ita1",
+     "label": "Italian (Vincenzo Monti, 1810; Firenze ed. 1880) (human-reviewed OCR transcription)",
+     "doc_type": "translation",
+     "text_class": "italian-text",
+     "source_version": "perseus-grc2",
+     "source_certainty": "aligned_by_citation",
+     "source_note": "Monti's translation was first published at Brescia in 1810. This transcription derives from the Firenze 1880 edition. The Italian verse lines are aligned to the canonical Perseus Iliad card boundaries for navigation; Monro 1908 is the viewer's Greek reference axis, not Monti's historical source edition.",
      "translation_of": null
     },
     {
