@@ -5806,7 +5806,7 @@
       "11"
      ],
      "bytes": 53370880,
-     "sha256": "34bac8dc50bc1e32e6940f36b3fb41160f63424d2b11e6a26a540d8798eb5c78"
+     "sha256": "0c9ee65878b30e2ee4e6bbc64e3b2fb85d857943011c7405425439fc0d82db8e"
     },
     {
      "part": 2,
@@ -5825,7 +5825,7 @@
       "22"
      ],
      "bytes": 50352128,
-     "sha256": "f6bda7c283c0d3d22fe3a797e7d577badedbb823ea64123e4b0ad819081f3a7b"
+     "sha256": "dde4e81fac443e78e23ad9cffe50d3ccfd090b667c31b5ae15e048a55cff723b"
     },
     {
      "part": 3,
@@ -5835,7 +5835,7 @@
       "24"
      ],
      "bytes": 10817536,
-     "sha256": "933c76e1958147103503e91665ee7a06003db4f2ed47f536133929392583a7bd"
+     "sha256": "b0575dd58a99a34d862ce72ecb274df5f9d69c9133142c56b5af74da502be451"
     }
    ],
    "annotations": {
@@ -5978,14 +5978,14 @@
      "translation_of": null
     },
     {
-     "short_id": "pindemonte1823-ita1",
-     "urn": "urn:cts:greekLit:tlg0012.tlg002.pindemonte1823-ita1",
-     "label": "Italian (Ippolito Pindemonte, 1823) (OCR draft)",
+     "short_id": "pindemonte1822-ita1",
+     "urn": "urn:cts:greekLit:tlg0012.tlg002.pindemonte1822-ita1",
+     "label": "Italian (Ippolito Pindemonte, 1822) (OCR draft)",
      "doc_type": "translation",
      "text_class": "italian-text",
      "source_version": "perseus-grc2",
      "source_certainty": "aligned_by_citation",
-     "source_note": "The Italian verse lines are aligned to the canonical Perseus Odyssey card boundaries for navigation; Monro 1908 is the viewer's Greek reference axis, not Pindemonte's historical source edition.",
+     "source_note": "Pindemonte's translation was first published at Verona in 1822. This transcription derives from the Firenze 1823 reprint. The Italian verse lines are aligned to the canonical Perseus Odyssey card boundaries for navigation; Monro 1908 is the viewer's Greek reference axis, not Pindemonte's historical source edition.",
      "translation_of": null
     }
    ],
