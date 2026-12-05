@@ -5803,7 +5803,15 @@
       "8",
       "9",
       "10",
-      "11",
+      "11"
+     ],
+     "bytes": 53370880,
+     "sha256": "34bac8dc50bc1e32e6940f36b3fb41160f63424d2b11e6a26a540d8798eb5c78"
+    },
+    {
+     "part": 2,
+     "file": "tlg0012.tlg002.part2.db",
+     "books": [
       "12",
       "13",
       "14",
@@ -5816,18 +5824,18 @@
       "21",
       "22"
      ],
-     "bytes": 98627584,
-     "sha256": "a86c815cf3a12298fefdca5362b42eb5e2d9b11e4a832999a5bec5005a0db1e5"
+     "bytes": 50352128,
+     "sha256": "f6bda7c283c0d3d22fe3a797e7d577badedbb823ea64123e4b0ad819081f3a7b"
     },
     {
-     "part": 2,
-     "file": "tlg0012.tlg002.part2.db",
+     "part": 3,
+     "file": "tlg0012.tlg002.part3.db",
      "books": [
       "23",
       "24"
      ],
-     "bytes": 10641408,
-     "sha256": "edcd25fea5177eea664760f28bde1654b02ba3723c3003b5fbd81263b3be80be"
+     "bytes": 10817536,
+     "sha256": "933c76e1958147103503e91665ee7a06003db4f2ed47f536133929392583a7bd"
     }
    ],
    "annotations": {
@@ -5967,6 +5975,17 @@
      "source_version": null,
      "source_certainty": null,
      "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "pindemonte1823-ita1",
+     "urn": "urn:cts:greekLit:tlg0012.tlg002.pindemonte1823-ita1",
+     "label": "Italian (Ippolito Pindemonte, 1823) (OCR draft)",
+     "doc_type": "translation",
+     "text_class": "italian-text",
+     "source_version": "perseus-grc2",
+     "source_certainty": "aligned_by_citation",
+     "source_note": "The Italian verse lines are aligned to the canonical Perseus Odyssey card boundaries for navigation; Monro 1908 is the viewer's Greek reference axis, not Pindemonte's historical source edition.",
      "translation_of": null
     }
    ],
