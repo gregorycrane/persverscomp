@@ -6362,7 +6362,7 @@
       "1068-1073"
      ],
      "bytes": 10334208,
-     "sha256": "e2cdbb9c6d1791761e50e160466031be4bef94f8fca128f38faba9f88254357a"
+     "sha256": "c5e884cdac8d1164c4af9737be7b5db12d2757298563a582061a66d89f0ed8f1"
     }
    ],
    "annotations": {
@@ -6707,8 +6707,8 @@
       "1060-1065",
       "1066-1076"
      ],
-     "bytes": 9297920,
-     "sha256": "cfc19b2697a949fb2112590ef1615fd062e5a583d0a9b2997494d6deb40eca0e"
+     "bytes": 9302016,
+     "sha256": "1cc09d3328052502e4e04aa971708db6b7c3431dbb2b5b9864b0de20ccbf8031"
     }
    ],
    "annotations": {
@@ -6765,7 +6765,7 @@
     {
      "short_id": "dindorf1882-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg002.dindorf1882-grc2",
-     "label": "Greek (W. Dindorf, 1882) (OCR draft)",
+     "label": "Greek (W. Dindorf, 1882; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -7000,7 +7000,7 @@
       "1080-1093"
      ],
      "bytes": 11898880,
-     "sha256": "9ce711d8aba06c274d41594c8798af5841412c70500935b5a33f58aada905077"
+     "sha256": "be0ce0e7371a68ae830ab4c80d3cd0fd6bd26c2198ea3d8c24eaa8c74f404dd8"
     }
    ],
    "annotations": {
@@ -7314,8 +7314,8 @@
       "1032-1047",
       "1048-1084"
      ],
-     "bytes": 10461184,
-     "sha256": "473a9bcd61dff2282c2ceda5b3236fce0af9b18fbc119d81868c5573897f78e1"
+     "bytes": 10465280,
+     "sha256": "42ad44173952396df0b3a194b4ff9898dbf9901e9d46047672e33c229606f719"
     }
    ],
    "annotations": {
@@ -7372,7 +7372,7 @@
     {
      "short_id": "dindorf1882-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg004.dindorf1882-grc2",
-     "label": "Greek (W. Dindorf, 1882) (OCR draft)",
+     "label": "Greek (W. Dindorf, 1882; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -7658,7 +7658,7 @@
       "1649-1673"
      ],
      "bytes": 16248832,
-     "sha256": "32c455c7442db98e33906217648dba155e8c7dd01c9eaaf39002fd77061b4ef9"
+     "sha256": "2be5287ba38c1e42dc2d3dba506e70a9fe6c9f20301501239a4d740b6dd6998d"
     }
    ],
    "annotations": {
@@ -7715,7 +7715,7 @@
     {
      "short_id": "dindorf1882-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg005.dindorf1882-grc2",
-     "label": "Greek (W. Dindorf, 1882) (OCR draft)",
+     "label": "Greek (W. Dindorf, 1882; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -8021,8 +8021,8 @@
       "1051-1064",
       "1065-1076"
      ],
-     "bytes": 11096064,
-     "sha256": "08df563ed7aa6c124f39c794c9aac5fe55090ec1d8a4790dd35440fcfcc4aada"
+     "bytes": 11100160,
+     "sha256": "bc225f3357e9bd46732942e076bd011770e674282701fca0149400b1dda2d07d"
     }
    ],
    "annotations": {
@@ -8079,7 +8079,7 @@
     {
      "short_id": "dindorf1882-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg006.dindorf1882-grc2",
-     "label": "Greek (W. Dindorf, 1882) (OCR draft)",
+     "label": "Greek (W. Dindorf, 1882; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -8360,7 +8360,7 @@
       "1044-1047"
      ],
      "bytes": 14745600,
-     "sha256": "eaf7e6d8c16fff5a4037d291a3d73163faf31bcda11a042767414770c07aedf8"
+     "sha256": "e9281ec3dfd8258598b971a06b19f1b4980b258f4a14b0b9afc11af3bfa63709"
     }
    ],
    "annotations": {
@@ -8428,7 +8428,7 @@
     {
      "short_id": "dindorf1882-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg007.dindorf1882-grc2",
-     "label": "Greek (W. Dindorf, 1882) (OCR draft)",
+     "label": "Greek (W. Dindorf, 1882; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
