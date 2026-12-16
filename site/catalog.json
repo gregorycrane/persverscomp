@@ -6408,7 +6408,7 @@
     {
      "short_id": "hermann1852-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg001.hermann1852-grc2",
-     "label": "Greek (Gottfried Hermann, 1852) (OCR draft)",
+     "label": "Greek (Gottfried Hermann, 1852; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -6754,7 +6754,7 @@
     {
      "short_id": "hermann1852-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg002.hermann1852-grc2",
-     "label": "Greek (Gottfried Hermann, 1852) (OCR draft)",
+     "label": "Greek (Gottfried Hermann, 1852; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -7046,7 +7046,7 @@
     {
      "short_id": "hermann1852-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg003.hermann1852-grc2",
-     "label": "Greek (Gottfried Hermann, 1852) (OCR draft)",
+     "label": "Greek (Gottfried Hermann, 1852; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -7361,7 +7361,7 @@
     {
      "short_id": "hermann1852-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg004.hermann1852-grc2",
-     "label": "Greek (Gottfried Hermann, 1852) (OCR draft)",
+     "label": "Greek (Gottfried Hermann, 1852; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -7704,7 +7704,7 @@
     {
      "short_id": "hermann1852-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg005.hermann1852-grc2",
-     "label": "Greek (Gottfried Hermann, 1852) (OCR draft)",
+     "label": "Greek (Gottfried Hermann, 1852; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -8068,7 +8068,7 @@
     {
      "short_id": "hermann1852-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg006.hermann1852-grc2",
-     "label": "Greek (Gottfried Hermann, 1852) (OCR draft)",
+     "label": "Greek (Gottfried Hermann, 1852; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -8359,8 +8359,8 @@
       "1040-1043",
       "1044-1047"
      ],
-     "bytes": 14745600,
-     "sha256": "e9281ec3dfd8258598b971a06b19f1b4980b258f4a14b0b9afc11af3bfa63709"
+     "bytes": 15761408,
+     "sha256": "3380af17092ad27edbe20c3dd2231d084d8897e3a079a745f5211026645be006"
     }
    ],
    "annotations": {
@@ -8395,7 +8395,7 @@
     {
      "short_id": "edprinc1518-grc1",
      "urn": "urn:cts:greekLit:tlg0085.tlg007.edprinc1518-grc1",
-     "label": "Greek (Editio princeps, 1518) (OCR draft)",
+     "label": "Greek (Editio princeps, 1518; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -8417,7 +8417,7 @@
     {
      "short_id": "hermann1852-grc2",
      "urn": "urn:cts:greekLit:tlg0085.tlg007.hermann1852-grc2",
-     "label": "Greek (Gottfried Hermann, 1852) (OCR draft)",
+     "label": "Greek (Gottfried Hermann, 1852; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
