@@ -6999,8 +6999,8 @@
       "1040-1079",
       "1080-1093"
      ],
-     "bytes": 11898880,
-     "sha256": "be0ce0e7371a68ae830ab4c80d3cd0fd6bd26c2198ea3d8c24eaa8c74f404dd8"
+     "bytes": 12595200,
+     "sha256": "cd6844bdc58fcbfd76af54bc895167ab0dd4669f857243534003540305a31272"
     }
    ],
    "annotations": {
@@ -7035,7 +7035,7 @@
     {
      "short_id": "edprinc1518-grc1",
      "urn": "urn:cts:greekLit:tlg0085.tlg003.edprinc1518-grc1",
-     "label": "Greek (Editio princeps, 1518) (OCR draft)",
+     "label": "Greek (Editio princeps, 1518; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -7657,8 +7657,8 @@
       "1617-1648",
       "1649-1673"
      ],
-     "bytes": 16248832,
-     "sha256": "2be5287ba38c1e42dc2d3dba506e70a9fe6c9f20301501239a4d740b6dd6998d"
+     "bytes": 17125376,
+     "sha256": "a179327e4e87b80777f793ffa74a1881ea0258a8eb81b871c0392929703870e3"
     }
    ],
    "annotations": {
@@ -7693,7 +7693,7 @@
     {
      "short_id": "edprinc1518-grc1",
      "urn": "urn:cts:greekLit:tlg0085.tlg005.edprinc1518-grc1",
-     "label": "Greek (Editio princeps, 1518) (OCR draft)",
+     "label": "Greek (Editio princeps, 1518; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -8021,8 +8021,8 @@
       "1051-1064",
       "1065-1076"
      ],
-     "bytes": 11100160,
-     "sha256": "bc225f3357e9bd46732942e076bd011770e674282701fca0149400b1dda2d07d"
+     "bytes": 11902976,
+     "sha256": "068a47d49e345659f6319387634aad2755f10ebff6d9f3d45e93e1a6bcca86d2"
     }
    ],
    "annotations": {
@@ -8057,7 +8057,7 @@
     {
      "short_id": "edprinc1518-grc1",
      "urn": "urn:cts:greekLit:tlg0085.tlg006.edprinc1518-grc1",
-     "label": "Greek (Editio princeps, 1518) (OCR draft)",
+     "label": "Greek (Editio princeps, 1518; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
