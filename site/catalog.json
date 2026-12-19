@@ -6361,8 +6361,8 @@
       "1062-1067",
       "1068-1073"
      ],
-     "bytes": 10334208,
-     "sha256": "c5e884cdac8d1164c4af9737be7b5db12d2757298563a582061a66d89f0ed8f1"
+     "bytes": 11108352,
+     "sha256": "62764ba19f26c51544f579b86813a1fcc29a52b898d022472223da2f44dfd3f8"
     }
    ],
    "annotations": {
@@ -6397,7 +6397,7 @@
     {
      "short_id": "edprinc1518-grc1",
      "urn": "urn:cts:greekLit:tlg0085.tlg001.edprinc1518-grc1",
-     "label": "Greek (Editio princeps, 1518) (OCR draft)",
+     "label": "Greek (Editio princeps, 1518; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
