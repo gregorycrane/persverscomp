@@ -914,7 +914,7 @@
       "card": "D164=N174",
       "dindorf": "urn:cts:greekLit:tlg0085.oplon_krisis.dindorf1893-grc1:164",
       "nauck": "urn:cts:greekLit:tlg0085.oplon_krisis.nauck1889-grc1:174",
-      "confidence": 0.9508,
+      "confidence": 0.9677,
       "method": "mutual-best-normalized-greek"
     },
     {
@@ -1090,7 +1090,7 @@
       "card": "D243=N266",
       "dindorf": "urn:cts:greekLit:tlg0085.phryges.dindorf1893-grc1:243",
       "nauck": "urn:cts:greekLit:tlg0085.phryges.nauck1889-grc1:266",
-      "confidence": 0.9393,
+      "confidence": 0.9329,
       "method": "mutual-best-normalized-greek"
     },
     {
@@ -1266,7 +1266,7 @@
       "card": "D255=N275",
       "dindorf": "urn:cts:greekLit:tlg0085.psychagogoi.dindorf1893-grc1:255",
       "nauck": "urn:cts:greekLit:tlg0085.psychagogoi.nauck1889-grc1:275",
-      "confidence": 0.9868,
+      "confidence": 0.9956,
       "method": "mutual-best-normalized-greek"
     },
     {

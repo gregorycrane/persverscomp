@@ -7,7 +7,7 @@
     {
       "short_id": "dindorf1893-grc1",
       "edition_urn": null,
-      "label": "Greek (Dindorf, 1893; OCR draft)",
+      "label": "Greek (Dindorf, 1893; page-image reviewed)",
       "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
     },
     {
@@ -51,7 +51,7 @@
             {
               "ref": "3",
               "source_id": "frag_e8bdc8df9f-l3",
-              "text": "ἢ καὶ Παλικῶν εὐλόγως μένει φάτις·"
+              "text": "ἦ καὶ Παλικῶν εὐλόγως μένει φάτις·"
             },
             {
               "ref": "4",
@@ -274,7 +274,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.aitnaiai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -311,7 +311,7 @@
               {
                 "ref": "3",
                 "source_id": "frag_e8bdc8df9f-l3",
-                "text": "ἢ καὶ Παλικῶν εὐλόγως μένει φάτις·"
+                "text": "ἦ καὶ Παλικῶν εὐλόγως μένει φάτις·"
               },
               {
                 "ref": "4",
@@ -695,7 +695,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.amymone.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -1025,7 +1025,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.argeioi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -1251,7 +1251,7 @@
               "text": "ἀεὶ φυλάσσων τὴν ὑπὲρ πυρὸς στάσιν."
             }
           ],
-          "context": "Athenaeus II. p. 37 f. et Eustathius p. 740, 10. Ὅτι τὸ ἀρχαῖον δύο γένη τριπόδων ἦσαν, οἱ καὶ λέβητες. — Αἰσχύλος\n\nAthenæus VII. p. 316 b. Καὶ τρίπουν δὲ λέβητα Αἰσχύλος εἴρηκεν ἐν Ἀθάμαντι ἀπὸ ἁπλοῦ τοῦ ποὺς. Quæ repetit Eustathius p. 1541, 29.",
+          "context": "Athenaeus II. p. 37 f. et Eustathius p. 740, 10. Ὅτι τὸ ἀρχαῖον δύο γένη τριπόδων ἦσαν, οἱ καὶ λέβητες. — Αἰσχύλος\n\nAthenæus VII. p. 316 b. Καὶ τρίπουν δὲ λέβητα Αἰσχύλος εἴρηκεν ἐν Ἀθάμαντι ἀπὸ ἁπλοῦ τοῦ πούς. Quæ repetit Eustathius p. 1541, 29.",
           "play_title": "ΑΘΑΜΑΣ",
           "play_work": "athamas",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:athamas",
@@ -1297,7 +1297,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.athamas.dindorf1893-grc1:4",
           "same_as": [],
           "lines": [],
-          "context": "Idem, Βρυαζούσης λεαίνης: ἐν Ἀθάμαντι (Æschyli an Sophoclis ?) ἀκμαζούσης, ἢ ἐγκύμονος.",
+          "context": "Idem, Βρυαζούσης λεαίνης: ἐν Ἀθάμαντι (Æschyli an Sophoclis?) ἀκμαζούσης, ἢ ἐγκύμονος.",
           "play_title": "ΑΘΑΜΑΣ",
           "play_work": "athamas",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:athamas",
@@ -1400,7 +1400,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.athamas.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -1435,7 +1435,7 @@
                 "text": "ἀεὶ φυλάσσων τὴν ὑπὲρ πυρὸς στάσιν."
               }
             ],
-            "context": "Athenaeus II. p. 37 f. et Eustathius p. 740, 10. Ὅτι τὸ ἀρχαῖον δύο γένη τριπόδων ἦσαν, οἱ καὶ λέβητες. — Αἰσχύλος\n\nAthenæus VII. p. 316 b. Καὶ τρίπουν δὲ λέβητα Αἰσχύλος εἴρηκεν ἐν Ἀθάμαντι ἀπὸ ἁπλοῦ τοῦ ποὺς. Quæ repetit Eustathius p. 1541, 29.",
+            "context": "Athenaeus II. p. 37 f. et Eustathius p. 740, 10. Ὅτι τὸ ἀρχαῖον δύο γένη τριπόδων ἦσαν, οἱ καὶ λέβητες. — Αἰσχύλος\n\nAthenæus VII. p. 316 b. Καὶ τρίπουν δὲ λέβητα Αἰσχύλος εἴρηκεν ἐν Ἀθάμαντι ἀπὸ ἁπλοῦ τοῦ πούς. Quæ repetit Eustathius p. 1541, 29.",
             "play_title": "ΑΘΑΜΑΣ",
             "play_work": "athamas",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:athamas",
@@ -1561,7 +1561,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.athamas.dindorf1893-grc1:4",
             "same_as": [],
             "lines": [],
-            "context": "Idem, Βρυαζούσης λεαίνης: ἐν Ἀθάμαντι (Æschyli an Sophoclis ?) ἀκμαζούσης, ἢ ἐγκύμονος.",
+            "context": "Idem, Βρυαζούσης λεαίνης: ἐν Ἀθάμαντι (Æschyli an Sophoclis?) ἀκμαζούσης, ἢ ἐγκύμονος.",
             "play_title": "ΑΘΑΜΑΣ",
             "play_work": "athamas",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:athamas",
@@ -1732,7 +1732,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.bassarai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -2117,7 +2117,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.danaides.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -2495,7 +2495,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.diktyoylkoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -2700,7 +2700,7 @@
             "urn:cts:greekLit:tlg0085.dionysoy_trophoi.nauck1889-grc1:51"
           ],
           "lines": [],
-          "context": "Photius p. 47, 10. Ἑψιοῦσα: τροφὰς διδοῦσα χόνδρου καὶ τὰ ἐψητά. Αἰσχύλος Τροφοῖς\n\nΒιοτὴν αὔξιμον ἑψιοῦσα.\n\nἹππῶναξ.",
+          "context": "Photius p. 47, 10. Ἑψιοῦσα : τροφὰς διδοῦσα χόνδρου καὶ τὰ ἐψητά. Αἰσχύλος Τροφοῖς\n\nΒιοτὴν αὔξιμον ἑψιοῦσα.\n\nἹππῶναξ.",
           "play_title": "ΔΙΟΝΥΣΟΥ ΤΡΟΦΟΙ",
           "play_work": "dionysoy_trophoi",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:dionysoy_trophoi",
@@ -2792,7 +2792,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.dionysoy_trophoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -2915,7 +2915,7 @@
               "urn:cts:greekLit:tlg0085.dionysoy_trophoi.nauck1889-grc1:51"
             ],
             "lines": [],
-            "context": "Photius p. 47, 10. Ἑψιοῦσα: τροφὰς διδοῦσα χόνδρου καὶ τὰ ἐψητά. Αἰσχύλος Τροφοῖς\n\nΒιοτὴν αὔξιμον ἑψιοῦσα.\n\nἹππῶναξ.",
+            "context": "Photius p. 47, 10. Ἑψιοῦσα : τροφὰς διδοῦσα χόνδρου καὶ τὰ ἐψητά. Αἰσχύλος Τροφοῖς\n\nΒιοτὴν αὔξιμον ἑψιοῦσα.\n\nἹππῶναξ.",
             "play_title": "ΔΙΟΝΥΣΟΥ ΤΡΟΦΟΙ",
             "play_work": "dionysoy_trophoi",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:dionysoy_trophoi",
@@ -3009,27 +3009,27 @@
               "text": "ὁ δὲ χαλκοδέτοις κοτύλαις ὀτοβεῖ."
             },
             {
-              "ref": "6",
+              "ref": "1",
               "source_id": "frag_8fc62965c6-l6",
               "text": "Ψαλμὸς δ᾽ ἀλαλάζει"
             },
             {
-              "ref": "7",
+              "ref": "2",
               "source_id": "frag_8fc62965c6-l7",
               "text": "ταυρόφθογγοι δ᾽ ὑπομυκῶνται"
             },
             {
-              "ref": "8",
+              "ref": "3",
               "source_id": "frag_8fc62965c6-l8",
               "text": "ποθὲν ἐξ ἀφανοῦς φοβεροὶ μῖμοι,"
             },
             {
-              "ref": "9",
+              "ref": "4",
               "source_id": "frag_8fc62965c6-l9",
               "text": "τυπάνου δ᾽ εἰκὼν ὥσθ᾽ ὑπογείου"
             },
             {
-              "ref": "10",
+              "ref": "5",
               "source_id": "frag_8fc62965c6-l10",
               "text": "βροντῆς φέρεται βαρυταρβής."
             }
@@ -3070,7 +3070,7 @@
               "text": "Τίς ποτ᾽ ἔσθ᾽ ὁ μουσόμαντις ἄτοπος ὄρνις ὀριβάτης;"
             }
           ],
-          "context": "Aristophanes in Avibus v. 277.\n\nubi scholiasta, Τοῦτο εἶπεν εἰς τὸ τερατῶδες τοῦ ὄρνιθος ἀφορῶν, οὐδὲν πρὸς τὸ προσκείμενον. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τί ποτ᾽ ἔσται ὁ μουσόμαντις ἄλαλος ἀβρατεὺς ὃν σθένει.”\n\nSuidas, Μουσόμαντις: κομπώδης. τοιοῦτοι γὰρ οἱ μάντεις καὶ οἱ ποιηταί. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τίς ποτ᾽ ἔσται ὁ μουσόμαντις ἄλλος ἀβρατεύς.”",
+          "context": "Aristophanes in Avibus v. 277.\n\nubi scholiasta, Τοῦτο εἶπεν εἰς τὸ τερατῶδες τοῦ ὄρνιθος ἀφορῶν, οὐδὲν πρὸς τὸ προσκείμενον. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τί ποτ᾽ ἔσται ὁ μουσόμαντις ἄλαλος ἀβρατεὺς ὃν σθένει.”\n\nSuidas, Μουσόμαντις : κομπώδης. τοιοῦτοι γὰρ οἱ μάντεις καὶ οἱ ποιηταί. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τίς ποτ᾽ ἔσται ὁ μουσόμαντις ἄλλος ἀβρατεύς.”",
           "play_title": "ΗΔΩΝΟΙ",
           "play_work": "edonoi",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:edonoi",
@@ -3086,7 +3086,7 @@
             "urn:cts:greekLit:tlg0085.edonoi.nauck1889-grc1:67"
           ],
           "lines": [],
-          "context": "Erotianus p. 190.\n\nἼκταρ : ἐγγὺς, παρὰ τοῖς Ἀττικοῖς, ὡς καὶ Αἰσχύλος ἐν Εὐμενίσι φησί· μέμνηται ὁ αὐτὸς τῆς λέξεως καὶ ἐν Ἠδωνοῖς.",
+          "context": "Erotianus p. 190.\n\nἼκταρ: ἐγγὺς, παρὰ τοῖς Ἀττικοῖς, ὡς καὶ Αἰσχύλος ἐν Εὐμενίσι φησί· μέμνηται ὁ αὐτὸς τῆς λέξεως καὶ ἐν Ἠδωνοῖς.",
           "play_title": "ΗΔΩΝΟΙ",
           "play_work": "edonoi",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:edonoi",
@@ -3132,7 +3132,7 @@
             "urn:cts:greekLit:tlg0085.edonoi.nauck1889-grc1:65"
           ],
           "lines": [],
-          "context": "Hesychius, Ἀμφίδρομος: Αἰσχύλος Σεμελῃ\n\nἔπλασε δαίμονα καινον περὶ τὰ Ἀμφιδρόμια, ὡς εἰ ἔλεγες τὸν γενέθλιον. δηλοῖ δὲ καὶ ἐξ ἑκατέρου μέρους θεώμενον ἢ προηγούμενον, ἢ ὁρμᾶν δυνάμενον, ὡς Αἰσχύλος Ηδωνοῖς (codex ἡδωνές).",
+          "context": "Hesychius, Ἀμφίδρομος : Αἰσχύλος Σεμελῃ\n\nἔπλασε δαίμονα καινὸν περὶ τὰ Ἀμφιδρόμια, ὡς εἰ ἔλεγες τὸν γενέθλιον. δηλοῖ δὲ καὶ ἐξ ἑκατέρου μέρους θεώμενον ἢ προηγούμενον, ἢ ὁρμᾶν δυνάμενον, ὡς Αἰσχύλος Ηδωνοῖς (codex ἡδωνές).",
           "play_title": "ΗΔΩΝΟΙ",
           "play_work": "edonoi",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:edonoi",
@@ -3469,7 +3469,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.edonoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -3517,27 +3517,27 @@
                 "text": "ὁ δὲ χαλκοδέτοις κοτύλαις ὀτοβεῖ."
               },
               {
-                "ref": "6",
+                "ref": "1",
                 "source_id": "frag_8fc62965c6-l6",
                 "text": "Ψαλμὸς δ᾽ ἀλαλάζει"
               },
               {
-                "ref": "7",
+                "ref": "2",
                 "source_id": "frag_8fc62965c6-l7",
                 "text": "ταυρόφθογγοι δ᾽ ὑπομυκῶνται"
               },
               {
-                "ref": "8",
+                "ref": "3",
                 "source_id": "frag_8fc62965c6-l8",
                 "text": "ποθὲν ἐξ ἀφανοῦς φοβεροὶ μῖμοι,"
               },
               {
-                "ref": "9",
+                "ref": "4",
                 "source_id": "frag_8fc62965c6-l9",
                 "text": "τυπάνου δ᾽ εἰκὼν ὥσθ᾽ ὑπογείου"
               },
               {
-                "ref": "10",
+                "ref": "5",
                 "source_id": "frag_8fc62965c6-l10",
                 "text": "βροντῆς φέρεται βαρυταρβής."
               }
@@ -3584,7 +3584,7 @@
                 "text": "Τίς ποτ᾽ ἔσθ᾽ ὁ μουσόμαντις ἄτοπος ὄρνις ὀριβάτης;"
               }
             ],
-            "context": "Aristophanes in Avibus v. 277.\n\nubi scholiasta, Τοῦτο εἶπεν εἰς τὸ τερατῶδες τοῦ ὄρνιθος ἀφορῶν, οὐδὲν πρὸς τὸ προσκείμενον. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τί ποτ᾽ ἔσται ὁ μουσόμαντις ἄλαλος ἀβρατεὺς ὃν σθένει.”\n\nSuidas, Μουσόμαντις: κομπώδης. τοιοῦτοι γὰρ οἱ μάντεις καὶ οἱ ποιηταί. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τίς ποτ᾽ ἔσται ὁ μουσόμαντις ἄλλος ἀβρατεύς.”",
+            "context": "Aristophanes in Avibus v. 277.\n\nubi scholiasta, Τοῦτο εἶπεν εἰς τὸ τερατῶδες τοῦ ὄρνιθος ἀφορῶν, οὐδὲν πρὸς τὸ προσκείμενον. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τί ποτ᾽ ἔσται ὁ μουσόμαντις ἄλαλος ἀβρατεὺς ὃν σθένει.”\n\nSuidas, Μουσόμαντις : κομπώδης. τοιοῦτοι γὰρ οἱ μάντεις καὶ οἱ ποιηταί. παρὰ τὸ ἐξ Ἠδωνῶν Αἰσχύλου “Τίς ποτ᾽ ἔσται ὁ μουσόμαντις ἄλλος ἀβρατεύς.”",
             "play_title": "ΗΔΩΝΟΙ",
             "play_work": "edonoi",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:edonoi",
@@ -3625,7 +3625,7 @@
               "urn:cts:greekLit:tlg0085.edonoi.nauck1889-grc1:67"
             ],
             "lines": [],
-            "context": "Erotianus p. 190.\n\nἼκταρ : ἐγγὺς, παρὰ τοῖς Ἀττικοῖς, ὡς καὶ Αἰσχύλος ἐν Εὐμενίσι φησί· μέμνηται ὁ αὐτὸς τῆς λέξεως καὶ ἐν Ἠδωνοῖς.",
+            "context": "Erotianus p. 190.\n\nἼκταρ: ἐγγὺς, παρὰ τοῖς Ἀττικοῖς, ὡς καὶ Αἰσχύλος ἐν Εὐμενίσι φησί· μέμνηται ὁ αὐτὸς τῆς λέξεως καὶ ἐν Ἠδωνοῖς.",
             "play_title": "ΗΔΩΝΟΙ",
             "play_work": "edonoi",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:edonoi",
@@ -3724,7 +3724,7 @@
               "urn:cts:greekLit:tlg0085.edonoi.nauck1889-grc1:65"
             ],
             "lines": [],
-            "context": "Hesychius, Ἀμφίδρομος: Αἰσχύλος Σεμελῃ\n\nἔπλασε δαίμονα καινον περὶ τὰ Ἀμφιδρόμια, ὡς εἰ ἔλεγες τὸν γενέθλιον. δηλοῖ δὲ καὶ ἐξ ἑκατέρου μέρους θεώμενον ἢ προηγούμενον, ἢ ὁρμᾶν δυνάμενον, ὡς Αἰσχύλος Ηδωνοῖς (codex ἡδωνές).",
+            "context": "Hesychius, Ἀμφίδρομος : Αἰσχύλος Σεμελῃ\n\nἔπλασε δαίμονα καινὸν περὶ τὰ Ἀμφιδρόμια, ὡς εἰ ἔλεγες τὸν γενέθλιον. δηλοῖ δὲ καὶ ἐξ ἑκατέρου μέρους θεώμενον ἢ προηγούμενον, ἢ ὁρμᾶν δυνάμενον, ὡς Αἰσχύλος Ηδωνοῖς (codex ἡδωνές).",
             "play_title": "ΗΔΩΝΟΙ",
             "play_work": "edonoi",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:edonoi",
@@ -4071,7 +4071,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.elegeia.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         }
       ],
@@ -4195,7 +4195,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.eleysinioi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -4417,7 +4417,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.epigonoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -4586,10 +4586,10 @@
       "introduction": "",
       "fragments": [
         {
-          "number": "anthol_pal_7_255",
+          "number": "anthol-pal-7-255",
           "source_id": "frag_93a2a5bb82",
           "edition": "dindorf1893-grc1",
-          "source_fragment_urn": "urn:cts:greekLit:tlg0085.epigramma_aeschylo_adscriptum.dindorf1893-grc1:anthol_pal_7_255",
+          "source_fragment_urn": "urn:cts:greekLit:tlg0085.epigramma_aeschylo_adscriptum.dindorf1893-grc1:anthol-pal-7-255",
           "same_as": [],
           "lines": [
             {
@@ -4625,7 +4625,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.epigramma_aeschylo_adscriptum.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         }
       ],
@@ -4633,12 +4633,12 @@
       "status": "Fragmentary text",
       "cards": [
         {
-          "label": "Danthol_pal_7_255",
+          "label": "Danthol-pal-7-255",
           "dindorf": {
-            "number": "anthol_pal_7_255",
+            "number": "anthol-pal-7-255",
             "source_id": "frag_93a2a5bb82",
             "edition": "dindorf1893-grc1",
-            "source_fragment_urn": "urn:cts:greekLit:tlg0085.epigramma_aeschylo_adscriptum.dindorf1893-grc1:anthol_pal_7_255",
+            "source_fragment_urn": "urn:cts:greekLit:tlg0085.epigramma_aeschylo_adscriptum.dindorf1893-grc1:anthol-pal-7-255",
             "same_as": [],
             "lines": [
               {
@@ -4726,7 +4726,7 @@
             {
               "ref": "1",
               "source_id": "frag_5db9d187f7-l1",
-              "text": "Κόγχοι, μύες κώστρεια."
+              "text": "Κόγχοι, μύες κὤστρεια."
             }
           ],
           "context": "Athenæus III. p. 87 a. Ἀρσενικῶς (κόγχοι) δ᾽ Αἰσχύλος ἐν Ποντίῳ Γλαύκῳ",
@@ -4853,12 +4853,12 @@
               "text": "῾Ὁ τὴν ἀείζων ἄφθιτον πόαν φαγών."
             },
             {
-              "ref": "2",
+              "ref": "1",
               "source_id": "frag_0bcd7e83db-l2",
               "text": "Καὶ γεύομαί πως τῆς ἀειζώου πόας."
             }
           ],
-          "context": "Grammaticus Bekkeri I. p. 347, 22. — Καὶ κατὰ σύνθεσιν ἀείζων, ὡς Αἰσχύλος Γλαύκῳ Ποντίῳ\n\nζωὸς — ἧς ἡ γενικὴ ζωοῦ, ἣν Αἰσχύλος κατὰ σύνθεσιν προάγει εἰπὼν\n\nDe herba illa Iacobsius Athenæi locos memorat XV. p. 679 a. VII. p. 296 f.",
+          "context": "Grammaticus Bekkeri I. p. 347, 22. — Καὶ κατὰ σύνθεσιν ἀείζων, ὡς Αἰσχύλος Γλαύκῳ Ποντίῳ\n\nζωὸς — ἧς ἡ γενικὴ ζωοῦ, ἣν Αἰσχύλος κατὰ σύνθεσιν προάγει εἰπὼν\n\nDe herba illa Jacobsius Athenæi locos memorat XV. p. 679 a. VII. p. 296 f.",
           "play_title": "ΓΛΑΥΚΟΣ ΠΟΝΤΙΟΣ",
           "play_work": "glaykos_pontios",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:glaykos_pontios",
@@ -5090,7 +5090,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.glaykos_pontios.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -5175,7 +5175,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_5db9d187f7-l1",
-                "text": "Κόγχοι, μύες κώστρεια."
+                "text": "Κόγχοι, μύες κὤστρεια."
               }
             ],
             "context": "Athenæus III. p. 87 a. Ἀρσενικῶς (κόγχοι) δ᾽ Αἰσχύλος ἐν Ποντίῳ Γλαύκῳ",
@@ -5418,12 +5418,12 @@
                 "text": "῾Ὁ τὴν ἀείζων ἄφθιτον πόαν φαγών."
               },
               {
-                "ref": "2",
+                "ref": "1",
                 "source_id": "frag_0bcd7e83db-l2",
                 "text": "Καὶ γεύομαί πως τῆς ἀειζώου πόας."
               }
             ],
-            "context": "Grammaticus Bekkeri I. p. 347, 22. — Καὶ κατὰ σύνθεσιν ἀείζων, ὡς Αἰσχύλος Γλαύκῳ Ποντίῳ\n\nζωὸς — ἧς ἡ γενικὴ ζωοῦ, ἣν Αἰσχύλος κατὰ σύνθεσιν προάγει εἰπὼν\n\nDe herba illa Iacobsius Athenæi locos memorat XV. p. 679 a. VII. p. 296 f.",
+            "context": "Grammaticus Bekkeri I. p. 347, 22. — Καὶ κατὰ σύνθεσιν ἀείζων, ὡς Αἰσχύλος Γλαύκῳ Ποντίῳ\n\nζωὸς — ἧς ἡ γενικὴ ζωοῦ, ἣν Αἰσχύλος κατὰ σύνθεσιν προάγει εἰπὼν\n\nDe herba illa Jacobsius Athenæi locos memorat XV. p. 679 a. VII. p. 296 f.",
             "play_title": "ΓΛΑΥΚΟΣ ΠΟΝΤΙΟΣ",
             "play_work": "glaykos_pontios",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:glaykos_pontios",
@@ -5889,7 +5889,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.glaykos_potnieys.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -6279,7 +6279,7 @@
               "text": "Ἀδριαναί τε γυναῖκες τρόπον ἕξουσι γόων."
             }
           ],
-          "context": "Dissertatio Hermanni in Opusc. vol. III. p. 130. Grammaticus Bekkeri I. p. 346, 9. Ἀδριαναὶ γυναῖκες: Αἰσχύλος ἐν Ἡλιάσιν\n\nἈδριηναί Hermannus p. 138.",
+          "context": "Dissertatio Hermanni in Opusc. vol. III. p. 130. Grammaticus Bekkeri I. p. 346, 9. Ἀδριαναὶ γυναῖκες : Αἰσχύλος ἐν Ἡλιάσιν\n\nἈδριηναί Hermannus p. 138.",
           "play_title": "ΗΛΙΑΔΕΣ",
           "play_work": "heliades",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:heliades",
@@ -6308,7 +6308,7 @@
             {
               "ref": "3",
               "source_id": "frag_237ac4d414-l3",
-              "text": "πατρὸς Ἡφαιστοτυχές"
+              "text": "πατρὸς Ἡφαιστοτυχὲς"
             },
             {
               "ref": "4",
@@ -6363,7 +6363,7 @@
             "urn:cts:greekLit:tlg0085.heliades.nauck1889-grc1:68"
           ],
           "lines": [],
-          "context": "Scholiasta Sophoclis Ed. Col. v. 1248.\n\nἈπὸ ῥιπᾶν: τὰ ἀπὸ τῶν ὀρῶν φησι τῶν προσαγορευομένων Ῥιπῶν. τινὲς δὲ οὕτω καλοῦσι Ῥίπαια ὄρη· μέμνηται καὶ ἐν Ἡλιάσιν Αἰσχύλος “Ῥίπαι μὲν δὴ πατρός.”",
+          "context": "Scholiasta Sophoclis Ed. Col. v. 1248.\n\nἈπὸ ῥιπᾶν : τὰ ἀπὸ τῶν ὀρῶν φησι τῶν προσαγορευομένων Ῥιπῶν. τινὲς δὲ οὕτω καλοῦσι Ῥίπαια ὄρη· μέμνηται καὶ ἐν Ἡλιάσιν Αἰσχύλος “Ῥῖπαι μὲν δὴ πατρός.”",
           "play_title": "ΗΛΙΑΔΕΣ",
           "play_work": "heliades",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:heliades",
@@ -6527,7 +6527,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.heliades.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -6557,7 +6557,7 @@
                 "text": "Ἀδριαναί τε γυναῖκες τρόπον ἕξουσι γόων."
               }
             ],
-            "context": "Dissertatio Hermanni in Opusc. vol. III. p. 130. Grammaticus Bekkeri I. p. 346, 9. Ἀδριαναὶ γυναῖκες: Αἰσχύλος ἐν Ἡλιάσιν\n\nἈδριηναί Hermannus p. 138.",
+            "context": "Dissertatio Hermanni in Opusc. vol. III. p. 130. Grammaticus Bekkeri I. p. 346, 9. Ἀδριαναὶ γυναῖκες : Αἰσχύλος ἐν Ἡλιάσιν\n\nἈδριηναί Hermannus p. 138.",
             "play_title": "ΗΛΙΑΔΕΣ",
             "play_work": "heliades",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:heliades",
@@ -6611,7 +6611,7 @@
               {
                 "ref": "3",
                 "source_id": "frag_237ac4d414-l3",
-                "text": "πατρὸς Ἡφαιστοτυχές"
+                "text": "πατρὸς Ἡφαιστοτυχὲς"
               },
               {
                 "ref": "4",
@@ -6741,7 +6741,7 @@
               "urn:cts:greekLit:tlg0085.heliades.nauck1889-grc1:68"
             ],
             "lines": [],
-            "context": "Scholiasta Sophoclis Ed. Col. v. 1248.\n\nἈπὸ ῥιπᾶν: τὰ ἀπὸ τῶν ὀρῶν φησι τῶν προσαγορευομένων Ῥιπῶν. τινὲς δὲ οὕτω καλοῦσι Ῥίπαια ὄρη· μέμνηται καὶ ἐν Ἡλιάσιν Αἰσχύλος “Ῥίπαι μὲν δὴ πατρός.”",
+            "context": "Scholiasta Sophoclis Ed. Col. v. 1248.\n\nἈπὸ ῥιπᾶν : τὰ ἀπὸ τῶν ὀρῶν φησι τῶν προσαγορευομένων Ῥιπῶν. τινὲς δὲ οὕτω καλοῦσι Ῥίπαια ὄρη· μέμνηται καὶ ἐν Ἡλιάσιν Αἰσχύλος “Ῥῖπαι μὲν δὴ πατρός.”",
             "play_title": "ΗΛΙΑΔΕΣ",
             "play_work": "heliades",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:heliades",
@@ -6861,7 +6861,7 @@
             "urn:cts:greekLit:tlg0085.herakleidai.nauck1889-grc1:76"
           ],
           "lines": [],
-          "context": "Hesychius, Ἀμφιμήτορες: οἱ ἐκ πολλῶν μητέρων γεγονότες ἀδελφοί. Αἰσχύλος Ηρακλείδαις.\n\nSuidas, Ἀμφιμήτωρ : ὁ ἑτερομήτωρ. Αἰσχύλος.",
+          "context": "Hesychius, Ἀμφιμήτορες: οἱ ἐκ πολλῶν μητέρων γεγονότες ἀδελφοί. Αἰσχύλος Ηρακλείδαις.\n\nSuidas, Ἀμφιμήτωρ: ὁ ἑτερομήτωρ. Αἰσχύλος.",
           "play_title": "ΗΡΑΚΛΕΙΔΑΙ",
           "play_work": "herakleidai",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:herakleidai",
@@ -6877,7 +6877,7 @@
             "urn:cts:greekLit:tlg0085.herakleidai.nauck1889-grc1:77"
           ],
           "lines": [],
-          "context": "Hesychius, Ἐπιγλωσσῶ: ἐποιωνίζου διὰ γλώττης. Αἰσχύλος Ἡρακλείδαις.",
+          "context": "Hesychius, Ἐπιγλωσσῶ : ἐποιωνίζου διὰ γλώττης. Αἰσχύλος Ἡρακλείδαις.",
           "play_title": "ΗΡΑΚΛΕΙΔΑΙ",
           "play_work": "herakleidai",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:herakleidai",
@@ -7005,7 +7005,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.herakleidai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -7076,7 +7076,7 @@
               "urn:cts:greekLit:tlg0085.herakleidai.nauck1889-grc1:76"
             ],
             "lines": [],
-            "context": "Hesychius, Ἀμφιμήτορες: οἱ ἐκ πολλῶν μητέρων γεγονότες ἀδελφοί. Αἰσχύλος Ηρακλείδαις.\n\nSuidas, Ἀμφιμήτωρ : ὁ ἑτερομήτωρ. Αἰσχύλος.",
+            "context": "Hesychius, Ἀμφιμήτορες: οἱ ἐκ πολλῶν μητέρων γεγονότες ἀδελφοί. Αἰσχύλος Ηρακλείδαις.\n\nSuidas, Ἀμφιμήτωρ: ὁ ἑτερομήτωρ. Αἰσχύλος.",
             "play_title": "ΗΡΑΚΛΕΙΔΑΙ",
             "play_work": "herakleidai",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:herakleidai",
@@ -7117,7 +7117,7 @@
               "urn:cts:greekLit:tlg0085.herakleidai.nauck1889-grc1:77"
             ],
             "lines": [],
-            "context": "Hesychius, Ἐπιγλωσσῶ: ἐποιωνίζου διὰ γλώττης. Αἰσχύλος Ἡρακλείδαις.",
+            "context": "Hesychius, Ἐπιγλωσσῶ : ἐποιωνίζου διὰ γλώττης. Αἰσχύλος Ἡρακλείδαις.",
             "play_title": "ΗΡΑΚΛΕΙΔΑΙ",
             "play_work": "herakleidai",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:herakleidai",
@@ -7234,7 +7234,7 @@
               "text": "Ζεὺς ἐγκαθίει Λοξίᾳ θεσπίσματα."
             }
           ],
-          "context": "Macrobius Saturnal. V, 22. In tertio Æneidos libro cursim legitur, neque unde translatum sit quæritur \"Quæ Phœbo pater omnipotens, mihi Phœbus Apollo Prædixit.\" Sed affirmo doctissimum vatem etiam in hoc Æschylum eminentissimum tragædiarum scriptorem secutum, qui in fabula quæ Latina lingua SACERDOTES inscribitur sic ait\n\nAttulit etiam scholiasta Sophoclis Œdip. Col. v. 793. omisso θεσπίσματα.",
+          "context": "Macrobius Saturnal. V, 22. In tertio Æneidos libro cursim legitur, neque unde translatum sit quæritur \"Quæ Phœbo pater omnipotens, mihi Phœbus Apollo Prædixit.\" Sed affirmo doctissimum vatem etiam in hoc Æschylum eminentissimum tragœdiarum scriptorem secutum, qui in fabula quæ Latina lingua SACERDOTES inscribitur sic ait\n\nAttulit etiam scholiasta Sophoclis Œdip. Col. v. 793. omisso θεσπίσματα.",
           "play_title": "ΙΕΡΕΙΑΙ",
           "play_work": "iereiai",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:iereiai",
@@ -7359,7 +7359,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.iereiai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -7394,7 +7394,7 @@
                 "text": "Ζεὺς ἐγκαθίει Λοξίᾳ θεσπίσματα."
               }
             ],
-            "context": "Macrobius Saturnal. V, 22. In tertio Æneidos libro cursim legitur, neque unde translatum sit quæritur \"Quæ Phœbo pater omnipotens, mihi Phœbus Apollo Prædixit.\" Sed affirmo doctissimum vatem etiam in hoc Æschylum eminentissimum tragædiarum scriptorem secutum, qui in fabula quæ Latina lingua SACERDOTES inscribitur sic ait\n\nAttulit etiam scholiasta Sophoclis Œdip. Col. v. 793. omisso θεσπίσματα.",
+            "context": "Macrobius Saturnal. V, 22. In tertio Æneidos libro cursim legitur, neque unde translatum sit quæritur \"Quæ Phœbo pater omnipotens, mihi Phœbus Apollo Prædixit.\" Sed affirmo doctissimum vatem etiam in hoc Æschylum eminentissimum tragœdiarum scriptorem secutum, qui in fabula quæ Latina lingua SACERDOTES inscribitur sic ait\n\nAttulit etiam scholiasta Sophoclis Œdip. Col. v. 793. omisso θεσπίσματα.",
             "play_title": "ΙΕΡΕΙΑΙ",
             "play_work": "iereiai",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:iereiai",
@@ -7551,7 +7551,7 @@
             {
               "ref": "1",
               "source_id": "frag_5e322d71fa-l1",
-              "text": "νόσων τ᾽ ἀπείρους καὶ μακραίωνας βίους,"
+              "text": "νόσων τ᾽ ἀπείρους καὶ μακραίωνάς βίους,"
             },
             {
               "ref": "2",
@@ -7634,7 +7634,7 @@
               "text": "καὶ ταμπλάκημα τῷ περῶντι τὴν θέμιν."
             }
           ],
-          "context": "Theophilus ad Autolycum II, 54. p. 256. ed. Wolf.\n\nΚαὶ ὅτι μελλει ἡ τοῦ θεοῦ κρίσις γίνεσθαι καὶ τὰ κακὰ τοὺς πονηροὺς αἰφνιδίως καταλαμβάνειν καὶ τοῦτο Αἰσχύλος ἐσήμανε λέγων",
+          "context": "Theophilus ad Autolycum II, 54. p. 256. ed. Wolf.\n\nΚαὶ ὅτι μέλλει ἡ τοῦ θεοῦ κρίσις γίνεσθαι καὶ τὰ κακὰ τοὺς πονηροὺς αἰφνιδίως καταλαμβάνειν καὶ τοῦτο Αἰσχύλος ἐσήμανε λέγων",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -7711,12 +7711,12 @@
             {
               "ref": "1",
               "source_id": "frag_71d67d9617-l1",
-              "text": "[Ἀ δεῖ παρὼν φρόντιζε, μὴ παρὼν ἀπῇς.]"
+              "text": "[Ἃ δεῖ παρὼν φρόντιζε, μὴ παρὼν ἀπῇς.]"
             },
             {
               "ref": "2",
               "source_id": "frag_71d67d9617-l2",
-              "text": "Ὁ χρήσιμ᾽ εἰδὼς, οὐχ ὁ πόλλ᾽ εἰδὼς, συφός."
+              "text": "Ὁ χρήσιμ᾽ εἰδὼς, οὐχ ὁ πόλλ’ εἰδώς, συφός."
             }
           ],
           "context": "Stobæus Florileg. III, 1.\n\nPriorem versum, qui non videtur Æschyli esse, omittit codex optimus.",
@@ -7759,7 +7759,7 @@
               "text": "Ἀπάτης δικαίας οὐκ ἀποστατεῖ θεός."
             },
             {
-              "ref": "2",
+              "ref": "1",
               "source_id": "frag_971859f9a1-l2",
               "text": "Ψευδῶν δὲ καιρὸν ἔσθ᾽ ὅπου τιμᾷ θεός."
             }
@@ -7998,7 +7998,7 @@
             {
               "ref": "2",
               "source_id": "frag_5271937dcf-l2",
-              "text": "ὃς ἀστενακτὶ θυννὸς ὡς ἠνέσχετο"
+              "text": "ὃς ἀστενακτὶ θυννὸς ὣς ἠνέσχετο"
             },
             {
               "ref": "3",
@@ -8006,7 +8006,7 @@
               "text": "ἄναυδος."
             },
             {
-              "ref": "4",
+              "ref": "1",
               "source_id": "frag_5271937dcf-l4",
               "text": "Τὸ σκαιὸν ὄμμα παραβαλὼν θύννου δίκην."
             }
@@ -8028,7 +8028,7 @@
             {
               "ref": "1",
               "source_id": "frag_1af26a221e-l1",
-              "text": "Αἱ δ᾽ ἔπτ᾽ ῎Ατλαντος παῖδες ὠνομασμέναι"
+              "text": "Αἱ δ᾽ ἔπτ᾽ Ἄτλαντος παῖδες ὠνομασμέναι"
             },
             {
               "ref": "2",
@@ -8303,7 +8303,7 @@
             {
               "ref": "1",
               "source_id": "frag_75e58fd97a-l1",
-              "text": "Ἀλλ᾽ ἔστι κἀμοὶ κλὴς ἐπὶ γλώσσῃ φύλαξ."
+              "text": "Ἀλλ᾽ ἔστι κἀμοὶ κλῂς ἐπὶ γλώσσῃ φύλαξ."
             }
           ],
           "context": "Clemens Alexandr. Strom. V. p. 558.",
@@ -8345,7 +8345,7 @@
               "text": "Ζεύς τοι τὰ πάντα χὤ τι τῶνδ᾽ ὑπέρτερον."
             }
           ],
-          "context": "Clemens Alexandr. Strom. V. p. 603.\n\nV. 2. χώ τι] χωρεῖ Euseb. Præp. Evang. XIII. p. 681.",
+          "context": "Clemens Alexandr. Strom. V. p. 603.\n\nV. 2. χὤ τι] χωρεῖ Euseb. Præp. Evang. XIII. p. 681.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -8460,7 +8460,7 @@
               "text": "Τὴν πόλιν καὶ ταῦτ᾽ ἔχοντες κυμάτων ἐν ἀγκάλαις."
             },
             {
-              "ref": "2",
+              "ref": "1",
               "source_id": "frag_f01741bbd8-l2",
               "text": "Ψυχὰς ἔχοντες κυμάτων ἐν ἀγκάλαις."
             }
@@ -8664,7 +8664,7 @@
             {
               "ref": "2",
               "source_id": "frag_481fbcf344-l2",
-              "text": "ὅθεν καλεῖν Κουρῆτα λαὸν ἤνεσαν."
+              "text": "ὅθεν καλεῖν Κουρῆτα λαὸν ᾔνεσαν."
             }
           ],
           "context": "Athenæus XII. p. 528 c.\n\nΤοὺς δὲ Κουρῆτας Φύλαρχος διὰ τῆς ἑνδεκάτης τῶν ἱστοριῶν Αἰσχύλον ἱστορεῖν διὰ τὴν τρυφὴν τυχεῖν τῆς προσηγορίας·\n\nπαρθένου ἁβρᾶς epitome et Eustathius p. 1292, 55.",
@@ -8698,7 +8698,7 @@
             {
               "ref": "1",
               "source_id": "frag_2d9bb84e8e-l1",
-              "text": "Ποῦ δ᾽ ἐστὶν Ἀργοῶς ἱρὸν, αὔδασον, ξύλον;"
+              "text": "Ποῦ δ᾽ ἐστὶν Ἀργοῦς ἱρὸν, αὔδασον, ξύλον;"
             }
           ],
           "context": "Philo p. 886 d.\n\nHyginus Poet. Astron. II, 37.\n\nHomerus hunc eundem locum (Pagasas) in Thessalicæ finibus esse demonstrat; Æschylus autem et nonnulli aiunt a Minerva quandam materiam loquentem eodem esse conjunctam.",
@@ -8715,7 +8715,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:313",
           "same_as": [],
           "lines": [],
-          "context": "Strabo VI. p. 258.\n\nὨνομάσθη δὲ Ῥήγιον εἴθ᾽, ὥς φησιν Αἰσχύλος, διὰ τὸ συμβὰν πάθος τῇ χώρᾳ ταύτῃ· ἀπορραγῆναι γὰρ ἀπὸ τῆς ἠπείρου τὴν Σικελίαν ὑπὸ σεισμῶν ἄλλοι τε κἀκεῖνος εἴρηκεν “Ἀφ᾽ οὗ δὴ Ῥήγιον κικλήσκεται.”",
+          "context": "Strabo VI. p. 258.\n\nὨνομάσθη δὲ Ῥήγιον εἴθ᾽, ὥς φησιν Αἰσχύλος, διὰ τὸ συμβὰν πάθος τῇ χώρᾳ ταύτην· ἀπορραγῆναι γὰρ ἀπὸ τῆς ἠπείρου τὴν Σικελίαν ὑπὸ σεισμῶν ἄλλοι τε κἀκεῖνος εἴρηκεν “Ἀφ᾽ οὗ δὴ Ῥήγιον κικλήσκεται.”",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -8988,7 +8988,7 @@
             {
               "ref": "1",
               "source_id": "frag_9609b0a840-l1",
-              "text": "῎Αλλον ἄλλῃ πρὸς πόλει τεταγμένον."
+              "text": "Ἄλλον ἄλλῃ πρὸς πόλει τεταγμένον."
             }
           ],
           "context": "Plato de Republ. VIII. p. 550 c.",
@@ -9030,7 +9030,7 @@
               "text": "αὐτός σε χράνῃ Ζεὺς καταστάξας χεροῖν."
             }
           ],
-          "context": "Eustathius p. 1183, 18.\n\nΣημείωσαι δὲ ὅτι ἐπιτήδειος ἐδόκει πρὸς καθαρμὸν ὁ σῆς, ὡς δηλοῖ Αἰσχύλος ἐν τῷ",
+          "context": "Eustathius p. 1183, 18.\n\nΣημείωσαι δὲ ὅτι ἐπιτήδειος ἐδόκει πρὸς καθαρμὸν ὁ σῦς, ὡς δηλοῖ Αἰσχύλος ἐν τῷ",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -9047,7 +9047,7 @@
             {
               "ref": "1",
               "source_id": "frag_ed839ca037-l1",
-              "text": "Ὅς εἶχε πώλους τέσσαρας ζυγηφόρους"
+              "text": "Ὃς εἶχε πώλους τέσσαρας ζυγηφόρους"
             },
             {
               "ref": "2",
@@ -9055,7 +9055,7 @@
               "text": "φιμοῖσιν αὐλωτοῖσιν ἐστομωμένας."
             }
           ],
-          "context": "Eustathius p. 1157, 33.\n\nΑἰσχύλος δέ φησι καὶ τὴν τάφρον αὐλῶνα, ἔνθα καὶ φιμοὺς λέγει αὐλωτούς, διὰ τὸ κώδωνας, φησὶ, προσῆφθαι αὐτοῖς, οἷς ἐμφυσῶντες οἱ ἵπποι ὡς φωνὴν σάλπιγγος προΐεντο. γράφει οὖν οὕτως\n\nAd Glaucum Potniensem refert Hermannus Opusc. vol. II. p. 64. Conf. Hesych. in αὐλωτοὶ φιμοί.",
+          "context": "Eustathius p. 1157, 33.\n\nΑἰσχύλος δέ φησι καὶ τὴν τάφρον αὐλῶνα, ἔνθα καὶ φιμοὺς λέγει αὐλωτοὺς, διὰ τὸ κώδωνας, φησὶ, προσῆφθαι αὐτοῖς, οἷς ἐμφυσῶντες οἱ ἵπποι ὡς φωνὴν σάλπιγγος προΐεντο. γράφει οὖν οὕτως\n\nAd Glaucum Potniensem refert Hermannus Opusc. vol. II. p. 64. Conf. Hesych. in αὐλωτοὶ φιμοί.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -9069,7 +9069,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:331",
           "same_as": [],
           "lines": [],
-          "context": "Schol. Aristoph. Equitum v. 361.\n\nΣχελίδας: βοὸς πλευρά. ἡ ἁπλῶς τὰ πλευρικά, ὡς Αἰσχύλος.",
+          "context": "Schol. Aristoph. Equitum v. 361.\n\nΣχελίδας: βοὸς πλευρά. ἢ ἁπλῶς τὰ πλευρικά, ὡς Αἰσχύλος.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -9130,10 +9130,10 @@
           "attributed_by": "Wilhelm Dindorf"
         },
         {
-          "number": "335_336",
+          "number": "335-336",
           "source_id": "frag_ebec22c2e0",
           "edition": "dindorf1893-grc1",
-          "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:335_336",
+          "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:335-336",
           "same_as": [],
           "lines": [],
           "context": "Eustathius p. 1538, 50.\n\nΣτόμις παρ Αἰσχύλῳ ὁ ὥσπερ στόματι ἀντερείδων χαλινοῖς (ἵππος).\n\nIn στόμα corruptum ap. Polluc. II, 100. qui per τραχύν explicat.",
@@ -9683,7 +9683,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:369",
           "same_as": [],
           "lines": [],
-          "context": "Pollux VII, 61.\n\nΚαὶ χλαῖναν δὲ παχεῖαν, ἣν χειμάμυναν Αἰσχύλος κέκληκεν. Conf. Hesychium h. v.",
+          "context": "Pollux VII, 61.\n\nΚαὶ χλαῖναν δὲ παχεῖαν, ἡν χειμάμυναν Αἰσχύλος κέκληκεν. Conf. Hesychium h. v.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -9714,12 +9714,12 @@
             {
               "ref": "1",
               "source_id": "frag_5088cb1ebf-l1",
-              "text": "Οἱ τε στεναγμοὶ τῶν πόνων ἐρείσματα."
+              "text": "Οἵ τε στεναγμοὶ τῶν πόνων ἐρείσματα."
             },
             {
-              "ref": "2",
+              "ref": "1",
               "source_id": "frag_5088cb1ebf-l2",
-              "text": "Οἱ τοι στεναγμοὶ τῶν πόνων ἰάματα."
+              "text": "Οἵ τοι στεναγμοὶ τῶν πόνων ἰάματα."
             }
           ],
           "context": "Schol. Soph. Electr. v. 283.\n\nἘπικουφίζεται γὰρ τοῖς δακρύοις ἡ συμφορά. Αἰσχύλος\n\nSchol. Homeri Iliad. ψ, 10. Αἰσχύλος",
@@ -9781,7 +9781,7 @@
               "text": "τῶν βασιλείων πρόδρομος μελάθρων."
             }
           ],
-          "context": "Schol. Theocriti II, 36.\n\nἹδρύοντο δὲ αὐτὴν (τὴν Ἑκάτην) καὶ πρὸ τῶν θυρῶν, ὡς φησιν Αἰσχύλος\n\nunus liber πρόδομος.\n\nAristides vol. I. p. 17. Ἀλλ᾽ ὦ τῶν βασιλείων πρόδρομος μελάθρων, Αἰσχύλῳ χορὸς ᾐσε, τῶν τε οὐρανίων καὶ τῶν (τῶν omittunt codices) πατρῴων καὶ τῶν ἐν τῇ ἡμετέρᾳ μεγίστων ἃ νύκτωρ μοι προὔφαινες.",
+          "context": "Schol. Theocriti II, 36.\n\nἹδρύοντο δὲ αὐτὴν (τὴν Ἑκάτην) καὶ πρὸ τῶν θυρῶν, ὥς φησιν Αἰσχύλος\n\nunus liber πρόδομος.\n\nAristides vol. I. p. 17. Ἀλλ᾽ ὦ τῶν βασιλείων πρόδρομος μελάθρων, Αἰσχύλῳ χορὸς ᾐσε, τῶν τε οὐρανίων καὶ τῶν (τῶν omittunt codices) πατρῴων καὶ τῶν ἐν τῇ ἡμετέρᾳ μεγίστων ἃ νύκτωρ μοι προὔφαινες.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -10097,7 +10097,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:391",
           "same_as": [],
           "lines": [],
-          "context": "Photius p. 361, 11.\n\nΟὐρανιζέτω: πρὸς τὸν οὐρανὸν διικνείσθω. Αἰσχύλος. Οὐρανίζετο: πρὸς τὸν οὐρανὸν διικνεῖτο.",
+          "context": "Photius p. 361, 11.\n\nΟὐρανιζέτω: πρὸς τὸν οὐρανὸν διικνείσθω. Αἰσχύλος. Οὐρανίζεται : πρὸς τὸν οὐρανὸν διικνεῖτο.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -10225,7 +10225,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:399",
           "same_as": [],
           "lines": [],
-          "context": "Hesychius, Ἀλαιός: ὁ παλαιὸς, ἄφρων. Αἰσχύλος. Immo ἀλεός.",
+          "context": "Hesychius, Ἀλαιός : ὁ παλαιὸς, ἄφρων. Αἰσχύλος. Immo ἀλεός.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -10297,7 +10297,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:404",
           "same_as": [],
           "lines": [],
-          "context": "Etymolog. Gudian. p. 85, 44. Ἀστεμφής:—παρὰ τὸ στέμβω, ὁ σημαίνει τὸ κινεῖν συνεχῶς, οὐ μέμνηται Αἰσχύλος. Ita hæc emendanda ex codicibus Parisinis apud Bastium ad Gregor. p. 828.",
+          "context": "Etymolog. Gudian. p. 85, 44. Ἀστεμφής:—παρὰ τὸ στέμβω, ὃ σημαίνει τὸ κινεῖν συνεχῶς, οὐ μέμνηται Αἰσχύλος. Ita hæc emendanda ex codicibus Parisinis apud Bastium ad Gregor. p. 828.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -10311,7 +10311,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:405",
           "same_as": [],
           "lines": [],
-          "context": "Phrynichus Bekkeri p. 6, 13. Ἄτεγκτος παρηγορήμασιν: Αἰσχύλος. δυτικῇ ἀντὶ γενικῆς Ἀττικῷ ἐχρήσατο ἤθει.",
+          "context": "Phrynichus Bekkeri p. 6, 13. Ἄτεγκτος παρηγορήμασιν: Αἰσχύλος. δοτικῇ ἀντὶ γενικῆς Ἀττικῷ ἐχρήσατο ἤθει.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -10619,7 +10619,7 @@
               "text": "Ἔλα, δίωκ᾿ ἀκμῆτι μαλκίων ποδί."
             }
           ],
-          "context": "Harpocration, Μαλακίζομεν Δημοσθένης θ΄ Φιλιππικῶν φησὶ, “μένομεν καὶ μαλακιζόμεθα.” ἐν ἐνίοις γράφεται μαλκίομεν, ὅπερ δηλοῖ τὸν ὄρρον φρίττειν. Αἰσχύλος\n\nLegebatur ἐλαδίω (vel ελλαδίῳ) κεκμῆτι. Correxit Hermannus Opusc. vol. VII. p. 194.",
+          "context": "Harpocration, Μαλακίζομεν Δημοσθένης θʹ Φιλιππικῶν φησὶ, “μένομεν καὶ μαλακιζόμεθα.” ἐν ἐνίοις γράφεται μαλκίομεν, ὅπερ δηλοῖ τὸν ὄρρον φρίττειν. Αἰσχύλος\n\nLegebatur ἐλαδίω (vel ἐλλαδίῳ) κεκμῆτι. Correxit Hermannus Opusc. vol. VII. p. 194.",
           "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
           "play_work": "incertae",
           "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -14007,7 +14007,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -14032,7 +14032,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_5e322d71fa-l1",
-                "text": "νόσων τ᾽ ἀπείρους καὶ μακραίωνας βίους,"
+                "text": "νόσων τ᾽ ἀπείρους καὶ μακραίωνάς βίους,"
               },
               {
                 "ref": "2",
@@ -14121,7 +14121,7 @@
                 "text": "καὶ ταμπλάκημα τῷ περῶντι τὴν θέμιν."
               }
             ],
-            "context": "Theophilus ad Autolycum II, 54. p. 256. ed. Wolf.\n\nΚαὶ ὅτι μελλει ἡ τοῦ θεοῦ κρίσις γίνεσθαι καὶ τὰ κακὰ τοὺς πονηροὺς αἰφνιδίως καταλαμβάνειν καὶ τοῦτο Αἰσχύλος ἐσήμανε λέγων",
+            "context": "Theophilus ad Autolycum II, 54. p. 256. ed. Wolf.\n\nΚαὶ ὅτι μέλλει ἡ τοῦ θεοῦ κρίσις γίνεσθαι καὶ τὰ κακὰ τοὺς πονηροὺς αἰφνιδίως καταλαμβάνειν καὶ τοῦτο Αἰσχύλος ἐσήμανε λέγων",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -14207,12 +14207,12 @@
               {
                 "ref": "1",
                 "source_id": "frag_71d67d9617-l1",
-                "text": "[Ἀ δεῖ παρὼν φρόντιζε, μὴ παρὼν ἀπῇς.]"
+                "text": "[Ἃ δεῖ παρὼν φρόντιζε, μὴ παρὼν ἀπῇς.]"
               },
               {
                 "ref": "2",
                 "source_id": "frag_71d67d9617-l2",
-                "text": "Ὁ χρήσιμ᾽ εἰδὼς, οὐχ ὁ πόλλ᾽ εἰδὼς, συφός."
+                "text": "Ὁ χρήσιμ᾽ εἰδὼς, οὐχ ὁ πόλλ’ εἰδώς, συφός."
               }
             ],
             "context": "Stobæus Florileg. III, 1.\n\nPriorem versum, qui non videtur Æschyli esse, omittit codex optimus.",
@@ -14261,7 +14261,7 @@
                 "text": "Ἀπάτης δικαίας οὐκ ἀποστατεῖ θεός."
               },
               {
-                "ref": "2",
+                "ref": "1",
                 "source_id": "frag_971859f9a1-l2",
                 "text": "Ψευδῶν δὲ καιρὸν ἔσθ᾽ ὅπου τιμᾷ θεός."
               }
@@ -14555,7 +14555,7 @@
               {
                 "ref": "2",
                 "source_id": "frag_5271937dcf-l2",
-                "text": "ὃς ἀστενακτὶ θυννὸς ὡς ἠνέσχετο"
+                "text": "ὃς ἀστενακτὶ θυννὸς ὣς ἠνέσχετο"
               },
               {
                 "ref": "3",
@@ -14563,7 +14563,7 @@
                 "text": "ἄναυδος."
               },
               {
-                "ref": "4",
+                "ref": "1",
                 "source_id": "frag_5271937dcf-l4",
                 "text": "Τὸ σκαιὸν ὄμμα παραβαλὼν θύννου δίκην."
               }
@@ -14588,7 +14588,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_1af26a221e-l1",
-                "text": "Αἱ δ᾽ ἔπτ᾽ ῎Ατλαντος παῖδες ὠνομασμέναι"
+                "text": "Αἱ δ᾽ ἔπτ᾽ Ἄτλαντος παῖδες ὠνομασμέναι"
               },
               {
                 "ref": "2",
@@ -14887,7 +14887,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_75e58fd97a-l1",
-                "text": "Ἀλλ᾽ ἔστι κἀμοὶ κλὴς ἐπὶ γλώσσῃ φύλαξ."
+                "text": "Ἀλλ᾽ ἔστι κἀμοὶ κλῂς ἐπὶ γλώσσῃ φύλαξ."
               }
             ],
             "context": "Clemens Alexandr. Strom. V. p. 558.",
@@ -14935,7 +14935,7 @@
                 "text": "Ζεύς τοι τὰ πάντα χὤ τι τῶνδ᾽ ὑπέρτερον."
               }
             ],
-            "context": "Clemens Alexandr. Strom. V. p. 603.\n\nV. 2. χώ τι] χωρεῖ Euseb. Præp. Evang. XIII. p. 681.",
+            "context": "Clemens Alexandr. Strom. V. p. 603.\n\nV. 2. χὤ τι] χωρεῖ Euseb. Præp. Evang. XIII. p. 681.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -15090,7 +15090,7 @@
                 "text": "Τὴν πόλιν καὶ ταῦτ᾽ ἔχοντες κυμάτων ἐν ἀγκάλαις."
               },
               {
-                "ref": "2",
+                "ref": "1",
                 "source_id": "frag_f01741bbd8-l2",
                 "text": "Ψυχὰς ἔχοντες κυμάτων ἐν ἀγκάλαις."
               }
@@ -15321,7 +15321,7 @@
               {
                 "ref": "2",
                 "source_id": "frag_481fbcf344-l2",
-                "text": "ὅθεν καλεῖν Κουρῆτα λαὸν ἤνεσαν."
+                "text": "ὅθεν καλεῖν Κουρῆτα λαὸν ᾔνεσαν."
               }
             ],
             "context": "Athenæus XII. p. 528 c.\n\nΤοὺς δὲ Κουρῆτας Φύλαρχος διὰ τῆς ἑνδεκάτης τῶν ἱστοριῶν Αἰσχύλον ἱστορεῖν διὰ τὴν τρυφὴν τυχεῖν τῆς προσηγορίας·\n\nπαρθένου ἁβρᾶς epitome et Eustathius p. 1292, 55.",
@@ -15361,7 +15361,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_2d9bb84e8e-l1",
-                "text": "Ποῦ δ᾽ ἐστὶν Ἀργοῶς ἱρὸν, αὔδασον, ξύλον;"
+                "text": "Ποῦ δ᾽ ἐστὶν Ἀργοῦς ἱρὸν, αὔδασον, ξύλον;"
               }
             ],
             "context": "Philo p. 886 d.\n\nHyginus Poet. Astron. II, 37.\n\nHomerus hunc eundem locum (Pagasas) in Thessalicæ finibus esse demonstrat; Æschylus autem et nonnulli aiunt a Minerva quandam materiam loquentem eodem esse conjunctam.",
@@ -15381,7 +15381,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:313",
             "same_as": [],
             "lines": [],
-            "context": "Strabo VI. p. 258.\n\nὨνομάσθη δὲ Ῥήγιον εἴθ᾽, ὥς φησιν Αἰσχύλος, διὰ τὸ συμβὰν πάθος τῇ χώρᾳ ταύτῃ· ἀπορραγῆναι γὰρ ἀπὸ τῆς ἠπείρου τὴν Σικελίαν ὑπὸ σεισμῶν ἄλλοι τε κἀκεῖνος εἴρηκεν “Ἀφ᾽ οὗ δὴ Ῥήγιον κικλήσκεται.”",
+            "context": "Strabo VI. p. 258.\n\nὨνομάσθη δὲ Ῥήγιον εἴθ᾽, ὥς φησιν Αἰσχύλος, διὰ τὸ συμβὰν πάθος τῇ χώρᾳ ταύτην· ἀπορραγῆναι γὰρ ἀπὸ τῆς ἠπείρου τὴν Σικελίαν ὑπὸ σεισμῶν ἄλλοι τε κἀκεῖνος εἴρηκεν “Ἀφ᾽ οὗ δὴ Ῥήγιον κικλήσκεται.”",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -15696,7 +15696,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_9609b0a840-l1",
-                "text": "῎Αλλον ἄλλῃ πρὸς πόλει τεταγμένον."
+                "text": "Ἄλλον ἄλλῃ πρὸς πόλει τεταγμένον."
               }
             ],
             "context": "Plato de Republ. VIII. p. 550 c.",
@@ -15744,7 +15744,7 @@
                 "text": "αὐτός σε χράνῃ Ζεὺς καταστάξας χεροῖν."
               }
             ],
-            "context": "Eustathius p. 1183, 18.\n\nΣημείωσαι δὲ ὅτι ἐπιτήδειος ἐδόκει πρὸς καθαρμὸν ὁ σῆς, ὡς δηλοῖ Αἰσχύλος ἐν τῷ",
+            "context": "Eustathius p. 1183, 18.\n\nΣημείωσαι δὲ ὅτι ἐπιτήδειος ἐδόκει πρὸς καθαρμὸν ὁ σῦς, ὡς δηλοῖ Αἰσχύλος ἐν τῷ",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -15764,7 +15764,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_ed839ca037-l1",
-                "text": "Ὅς εἶχε πώλους τέσσαρας ζυγηφόρους"
+                "text": "Ὃς εἶχε πώλους τέσσαρας ζυγηφόρους"
               },
               {
                 "ref": "2",
@@ -15772,7 +15772,7 @@
                 "text": "φιμοῖσιν αὐλωτοῖσιν ἐστομωμένας."
               }
             ],
-            "context": "Eustathius p. 1157, 33.\n\nΑἰσχύλος δέ φησι καὶ τὴν τάφρον αὐλῶνα, ἔνθα καὶ φιμοὺς λέγει αὐλωτούς, διὰ τὸ κώδωνας, φησὶ, προσῆφθαι αὐτοῖς, οἷς ἐμφυσῶντες οἱ ἵπποι ὡς φωνὴν σάλπιγγος προΐεντο. γράφει οὖν οὕτως\n\nAd Glaucum Potniensem refert Hermannus Opusc. vol. II. p. 64. Conf. Hesych. in αὐλωτοὶ φιμοί.",
+            "context": "Eustathius p. 1157, 33.\n\nΑἰσχύλος δέ φησι καὶ τὴν τάφρον αὐλῶνα, ἔνθα καὶ φιμοὺς λέγει αὐλωτοὺς, διὰ τὸ κώδωνας, φησὶ, προσῆφθαι αὐτοῖς, οἷς ἐμφυσῶντες οἱ ἵπποι ὡς φωνὴν σάλπιγγος προΐεντο. γράφει οὖν οὕτως\n\nAd Glaucum Potniensem refert Hermannus Opusc. vol. II. p. 64. Conf. Hesych. in αὐλωτοὶ φιμοί.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -15789,7 +15789,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:331",
             "same_as": [],
             "lines": [],
-            "context": "Schol. Aristoph. Equitum v. 361.\n\nΣχελίδας: βοὸς πλευρά. ἡ ἁπλῶς τὰ πλευρικά, ὡς Αἰσχύλος.",
+            "context": "Schol. Aristoph. Equitum v. 361.\n\nΣχελίδας: βοὸς πλευρά. ἢ ἁπλῶς τὰ πλευρικά, ὡς Αἰσχύλος.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -15860,12 +15860,12 @@
           }
         },
         {
-          "label": "D335_336",
+          "label": "D335-336",
           "dindorf": {
-            "number": "335_336",
+            "number": "335-336",
             "source_id": "frag_ebec22c2e0",
             "edition": "dindorf1893-grc1",
-            "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:335_336",
+            "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:335-336",
             "same_as": [],
             "lines": [],
             "context": "Eustathius p. 1538, 50.\n\nΣτόμις παρ Αἰσχύλῳ ὁ ὥσπερ στόματι ἀντερείδων χαλινοῖς (ἵππος).\n\nIn στόμα corruptum ap. Polluc. II, 100. qui per τραχύν explicat.",
@@ -16514,7 +16514,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:369",
             "same_as": [],
             "lines": [],
-            "context": "Pollux VII, 61.\n\nΚαὶ χλαῖναν δὲ παχεῖαν, ἣν χειμάμυναν Αἰσχύλος κέκληκεν. Conf. Hesychium h. v.",
+            "context": "Pollux VII, 61.\n\nΚαὶ χλαῖναν δὲ παχεῖαν, ἡν χειμάμυναν Αἰσχύλος κέκληκεν. Conf. Hesychium h. v.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -16551,12 +16551,12 @@
               {
                 "ref": "1",
                 "source_id": "frag_5088cb1ebf-l1",
-                "text": "Οἱ τε στεναγμοὶ τῶν πόνων ἐρείσματα."
+                "text": "Οἵ τε στεναγμοὶ τῶν πόνων ἐρείσματα."
               },
               {
-                "ref": "2",
+                "ref": "1",
                 "source_id": "frag_5088cb1ebf-l2",
-                "text": "Οἱ τοι στεναγμοὶ τῶν πόνων ἰάματα."
+                "text": "Οἵ τοι στεναγμοὶ τῶν πόνων ἰάματα."
               }
             ],
             "context": "Schol. Soph. Electr. v. 283.\n\nἘπικουφίζεται γὰρ τοῖς δακρύοις ἡ συμφορά. Αἰσχύλος\n\nSchol. Homeri Iliad. ψ, 10. Αἰσχύλος",
@@ -16627,7 +16627,7 @@
                 "text": "τῶν βασιλείων πρόδρομος μελάθρων."
               }
             ],
-            "context": "Schol. Theocriti II, 36.\n\nἹδρύοντο δὲ αὐτὴν (τὴν Ἑκάτην) καὶ πρὸ τῶν θυρῶν, ὡς φησιν Αἰσχύλος\n\nunus liber πρόδομος.\n\nAristides vol. I. p. 17. Ἀλλ᾽ ὦ τῶν βασιλείων πρόδρομος μελάθρων, Αἰσχύλῳ χορὸς ᾐσε, τῶν τε οὐρανίων καὶ τῶν (τῶν omittunt codices) πατρῴων καὶ τῶν ἐν τῇ ἡμετέρᾳ μεγίστων ἃ νύκτωρ μοι προὔφαινες.",
+            "context": "Schol. Theocriti II, 36.\n\nἹδρύοντο δὲ αὐτὴν (τὴν Ἑκάτην) καὶ πρὸ τῶν θυρῶν, ὥς φησιν Αἰσχύλος\n\nunus liber πρόδομος.\n\nAristides vol. I. p. 17. Ἀλλ᾽ ὦ τῶν βασιλείων πρόδρομος μελάθρων, Αἰσχύλῳ χορὸς ᾐσε, τῶν τε οὐρανίων καὶ τῶν (τῶν omittunt codices) πατρῴων καὶ τῶν ἐν τῇ ἡμετέρᾳ μεγίστων ἃ νύκτωρ μοι προὔφαινες.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -16994,7 +16994,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:391",
             "same_as": [],
             "lines": [],
-            "context": "Photius p. 361, 11.\n\nΟὐρανιζέτω: πρὸς τὸν οὐρανὸν διικνείσθω. Αἰσχύλος. Οὐρανίζετο: πρὸς τὸν οὐρανὸν διικνεῖτο.",
+            "context": "Photius p. 361, 11.\n\nΟὐρανιζέτω: πρὸς τὸν οὐρανὸν διικνείσθω. Αἰσχύλος. Οὐρανίζεται : πρὸς τὸν οὐρανὸν διικνεῖτο.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -17146,7 +17146,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:399",
             "same_as": [],
             "lines": [],
-            "context": "Hesychius, Ἀλαιός: ὁ παλαιὸς, ἄφρων. Αἰσχύλος. Immo ἀλεός.",
+            "context": "Hesychius, Ἀλαιός : ὁ παλαιὸς, ἄφρων. Αἰσχύλος. Immo ἀλεός.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -17255,7 +17255,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:404",
             "same_as": [],
             "lines": [],
-            "context": "Etymolog. Gudian. p. 85, 44. Ἀστεμφής:—παρὰ τὸ στέμβω, ὁ σημαίνει τὸ κινεῖν συνεχῶς, οὐ μέμνηται Αἰσχύλος. Ita hæc emendanda ex codicibus Parisinis apud Bastium ad Gregor. p. 828.",
+            "context": "Etymolog. Gudian. p. 85, 44. Ἀστεμφής:—παρὰ τὸ στέμβω, ὃ σημαίνει τὸ κινεῖν συνεχῶς, οὐ μέμνηται Αἰσχύλος. Ita hæc emendanda ex codicibus Parisinis apud Bastium ad Gregor. p. 828.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -17272,7 +17272,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.incertae.dindorf1893-grc1:405",
             "same_as": [],
             "lines": [],
-            "context": "Phrynichus Bekkeri p. 6, 13. Ἄτεγκτος παρηγορήμασιν: Αἰσχύλος. δυτικῇ ἀντὶ γενικῆς Ἀττικῷ ἐχρήσατο ἤθει.",
+            "context": "Phrynichus Bekkeri p. 6, 13. Ἄτεγκτος παρηγορήμασιν: Αἰσχύλος. δοτικῇ ἀντὶ γενικῆς Ἀττικῷ ἐχρήσατο ἤθει.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -17665,7 +17665,7 @@
                 "text": "Ἔλα, δίωκ᾿ ἀκμῆτι μαλκίων ποδί."
               }
             ],
-            "context": "Harpocration, Μαλακίζομεν Δημοσθένης θ΄ Φιλιππικῶν φησὶ, “μένομεν καὶ μαλακιζόμεθα.” ἐν ἐνίοις γράφεται μαλκίομεν, ὅπερ δηλοῖ τὸν ὄρρον φρίττειν. Αἰσχύλος\n\nLegebatur ἐλαδίω (vel ελλαδίῳ) κεκμῆτι. Correxit Hermannus Opusc. vol. VII. p. 194.",
+            "context": "Harpocration, Μαλακίζομεν Δημοσθένης θʹ Φιλιππικῶν φησὶ, “μένομεν καὶ μαλακιζόμεθα.” ἐν ἐνίοις γράφεται μαλκίομεν, ὅπερ δηλοῖ τὸν ὄρρον φρίττειν. Αἰσχύλος\n\nLegebatur ἐλαδίω (vel ἐλλαδίῳ) κεκμῆτι. Correxit Hermannus Opusc. vol. VII. p. 194.",
             "play_title": "ΑΔΗΛΩΝ ΔΡΑΜΑΤΩΝ",
             "play_work": "incertae",
             "play_urn": "urn:cite2:perseus:fragmentarycollections.v1:incertae",
@@ -21550,7 +21550,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.iphigeneia.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -21724,7 +21724,7 @@
               "text": "ταχέως ὁ μέγας καταπίνει."
             }
           ],
-          "context": "Athenæus IV. p. 182 c. Οἴδαμεν δὲ καὶ τοὺς ἡμιόπους (αὐλοὺς) καλουμένους. εἰσὶ δ᾽ οἱ αὐλοὶ οὗτοι ἐλάσσονες τῶν τελείων. Αἰσχύλος γοῦν κατὰ μεταφορὰν ἐν Ἰξίονί φησι\n\nκαὶ τὸν ἐλάσσω Porsonus. Hæc verba delet Bothius. ἡμίοπον αὐλὸν ex Æschylo memorat Pollux VI, 161.",
+          "context": "Athenæus IV. p. 182 c. Οἴδαμεν δὲ καὶ τοὺς ἡμιόπους (αὐλοὺς) καλουμένους. εἰσὶ δ᾽ οἱ αὐλοὶ οὔτοι ἐλάσσονες τῶν τελείων. Αἰσχύλος γοῦν κατὰ μεταφορὰν ἐν Ἰξίονί φησι\n\nκαὶ τὸν ἐλάσσω Porsonus. Hæc verba delet Bothius. ἡμίοπον αὐλὸν ex Æschylo memorat Pollux VI, 161.",
           "play_title": "ΙΞΙΩΝ",
           "play_work": "ixion",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:ixion",
@@ -21841,7 +21841,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.ixion.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -21981,7 +21981,7 @@
                 "text": "ταχέως ὁ μέγας καταπίνει."
               }
             ],
-            "context": "Athenæus IV. p. 182 c. Οἴδαμεν δὲ καὶ τοὺς ἡμιόπους (αὐλοὺς) καλουμένους. εἰσὶ δ᾽ οἱ αὐλοὶ οὗτοι ἐλάσσονες τῶν τελείων. Αἰσχύλος γοῦν κατὰ μεταφορὰν ἐν Ἰξίονί φησι\n\nκαὶ τὸν ἐλάσσω Porsonus. Hæc verba delet Bothius. ἡμίοπον αὐλὸν ex Æschylo memorat Pollux VI, 161.",
+            "context": "Athenæus IV. p. 182 c. Οἴδαμεν δὲ καὶ τοὺς ἡμιόπους (αὐλοὺς) καλουμένους. εἰσὶ δ᾽ οἱ αὐλοὶ οὔτοι ἐλάσσονες τῶν τελείων. Αἰσχύλος γοῦν κατὰ μεταφορὰν ἐν Ἰξίονί φησι\n\nκαὶ τὸν ἐλάσσω Porsonus. Hæc verba delet Bothius. ἡμίοπον αὐλὸν ex Æschylo memorat Pollux VI, 161.",
             "play_title": "ΙΞΙΩΝ",
             "play_work": "ixion",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:ixion",
@@ -22145,7 +22145,7 @@
               "text": "λείπειν ἀφνεοῖσι δόμοισι."
             }
           ],
-          "context": "Pollux VI, 23. Οἰνηρὸς καὶ Αἰσχύλος\n\nPhrynichus Bekkeri I. p. 115, 3. Ὑδρηρους πιθους καὶ οἰνηρούς : Αἰσχύλος καιείροις. Plutarchus Moral. p. 632 f. Εἴ τις ἀντιστρέψας αἰτιῷτο τοὺς Αἰσχύλου Καβείρους όξους σπανίζειν δῶμα ποιήσαντας, ὥσπερ αὐτοὶ παίζοντες ἠπείλησαν.\n\nVide Lobeck. Aglaoph. p. 1207.",
+          "context": "Pollux VI, 23. Οἰνηρὸς καὶ Αἰσχύλος\n\nPhrynichus Bekkeri I. p. 115, 3. Ὑδρηρους πιθους καὶ οἰνηρούς: Αἰσχύλος καιείροις. Plutarchus Moral. p. 632 f. Εἴ τις ἀντιστρέψας αἰτιῷτο τοὺς Αἰσχύλου Καβείρους όξους σπανίζειν δῶμα ποιήσαντας, ὥσπερ αὐτοὶ παίζοντες ἠπείλησαν.\n\nVide Lobeck. Aglaoph. p. 1207.",
           "play_title": "ΚΑΒΕΙΡΟΙ",
           "play_work": "kabeiroi",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:kabeiroi",
@@ -22225,7 +22225,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.kabeiroi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -22346,7 +22346,7 @@
                 "text": "λείπειν ἀφνεοῖσι δόμοισι."
               }
             ],
-            "context": "Pollux VI, 23. Οἰνηρὸς καὶ Αἰσχύλος\n\nPhrynichus Bekkeri I. p. 115, 3. Ὑδρηρους πιθους καὶ οἰνηρούς : Αἰσχύλος καιείροις. Plutarchus Moral. p. 632 f. Εἴ τις ἀντιστρέψας αἰτιῷτο τοὺς Αἰσχύλου Καβείρους όξους σπανίζειν δῶμα ποιήσαντας, ὥσπερ αὐτοὶ παίζοντες ἠπείλησαν.\n\nVide Lobeck. Aglaoph. p. 1207.",
+            "context": "Pollux VI, 23. Οἰνηρὸς καὶ Αἰσχύλος\n\nPhrynichus Bekkeri I. p. 115, 3. Ὑδρηρους πιθους καὶ οἰνηρούς: Αἰσχύλος καιείροις. Plutarchus Moral. p. 632 f. Εἴ τις ἀντιστρέψας αἰτιῷτο τοὺς Αἰσχύλου Καβείρους όξους σπανίζειν δῶμα ποιήσαντας, ὥσπερ αὐτοὶ παίζοντες ἠπείλησαν.\n\nVide Lobeck. Aglaoph. p. 1207.",
             "play_title": "ΚΑΒΕΙΡΟΙ",
             "play_work": "kabeiroi",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:kabeiroi",
@@ -22426,7 +22426,7 @@
             "urn:cts:greekLit:tlg0085.kallisto.nauck1889-grc1:98"
           ],
           "lines": [],
-          "context": "Hesychius, Πανίας βήσσας: ὡς ἀπὸ τοῦ Πανός. Αἰσχύλος Καλλιστοῖ. Codex ὡς ἐπὶ τοῦ. Photius p. 377, 17. Πανιὰς αἶσα: ἀπὸ τοῦ Πανός.",
+          "context": "Hesychius, Πανίας βήσσας: ὡς ἀπὸ τοῦ Πανός. Αἰσχύλος Καλλιστοῖ. Codex ὡς ἐπὶ τοῦ. Photius p. 377, 17. Πανιὰς αἶσα : ἀπὸ τοῦ Πανός.",
           "play_title": "ΚΑΛΛΙΣΤΩ",
           "play_work": "kallisto",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:kallisto",
@@ -22460,7 +22460,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.kallisto.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -22484,7 +22484,7 @@
               "urn:cts:greekLit:tlg0085.kallisto.nauck1889-grc1:98"
             ],
             "lines": [],
-            "context": "Hesychius, Πανίας βήσσας: ὡς ἀπὸ τοῦ Πανός. Αἰσχύλος Καλλιστοῖ. Codex ὡς ἐπὶ τοῦ. Photius p. 377, 17. Πανιὰς αἶσα: ἀπὸ τοῦ Πανός.",
+            "context": "Hesychius, Πανίας βήσσας: ὡς ἀπὸ τοῦ Πανός. Αἰσχύλος Καλλιστοῖ. Codex ὡς ἐπὶ τοῦ. Photius p. 377, 17. Πανιὰς αἶσα : ἀπὸ τοῦ Πανός.",
             "play_title": "ΚΑΛΛΙΣΤΩ",
             "play_work": "kallisto",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:kallisto",
@@ -22760,7 +22760,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.kares.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -23242,7 +23242,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.kerkyon.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -23570,7 +23570,7 @@
             "urn:cts:greekLit:tlg0085.kerykes.nauck1889-grc1:111"
           ],
           "lines": [],
-          "context": "Antiatticista Bekkeri I. p. 102, 14. Κακοποιεῖν : Αἰσχύλος Κήρυξιν.",
+          "context": "Antiatticista Bekkeri I. p. 102, 14. Κακοποιεῖν: Αἰσχύλος Κήρυξιν.",
           "play_title": "ΚΗΡΥΚΕΣ",
           "play_work": "kerykes",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:kerykes",
@@ -23746,7 +23746,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.kerykes.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -23899,7 +23899,7 @@
               "urn:cts:greekLit:tlg0085.kerykes.nauck1889-grc1:111"
             ],
             "lines": [],
-            "context": "Antiatticista Bekkeri I. p. 102, 14. Κακοποιεῖν : Αἰσχύλος Κήρυξιν.",
+            "context": "Antiatticista Bekkeri I. p. 102, 14. Κακοποιεῖν: Αἰσχύλος Κήρυξιν.",
             "play_title": "ΚΗΡΥΚΕΣ",
             "play_work": "kerykes",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:kerykes",
@@ -24106,7 +24106,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.kirke.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -24426,7 +24426,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.kressai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -24755,7 +24755,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.laios.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -24913,7 +24913,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.leon.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -25005,7 +25005,7 @@
               "text": "ἐκ τῆς Λυκουργείας ἐρέσθαι βούλομαι."
             }
           ],
-          "context": "Aristophanes Thesmophor. v. 135.\n\nubi scholiasta Ravennas, τὴν τετραλογίαν λέγει Λυκουργίαν, Ἠδωνούς, Βασσαρίδας, Νεανίσκους, Λυκούργον τὸν σατυρικόν. λέγει δὲ ἐν τοῖς Ἠδωνοῖς πρὸς τὸν συλληφθέντα Διόνυσον “Ποδαπὸς ὁ γύννις;” Ex his apparet nullam ab Æschylo editam esse tragœdiam Lycurgi nomine inscriptam, sed Λυκούργειαν veteres dixisse tres illas, quas scholiasta nominat, tragœdias, ut Agamemno Choephoræ et Eumenides Ὀρέστεια appellantur. V. Herm. Opusc. vol. V. p. 3.",
+          "context": "Aristophanes Thesmophor. v. 135.\n\nubi scholiasta Ravennas, τὴν τετραλογίαν λέγει Λυκουργίαν, Ἠδωνοὺς, Βασσαρίδας, Νεανίσκους, Λυκούργον τὸν σατυρικόν. λέγει δὲ ἐν τοῖς Ἠδωνοῖς πρὸς τὸν συλληφθέντα Διόνυσον “Ποδαπὸς ὁ γύννις;” Ex his apparet nullam ab Æschylo editam esse tragœdiam Lycurgi nomine inscriptam, sed Λυκούργειαν veteres dixisse tres illas, quas scholiasta nominat, tragœdias, ut Agamemno Choephoræ et Eumenides Ὀρέστεια appellantur. V. Herm. Opusc. vol. V. p. 3.",
           "play_title": "ΛΥΚΟΥΡΓΟΣ",
           "play_work": "lykourgos",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:lykourgos",
@@ -25153,7 +25153,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.lykourgos.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -25186,7 +25186,7 @@
                 "text": "ἐκ τῆς Λυκουργείας ἐρέσθαι βούλομαι."
               }
             ],
-            "context": "Aristophanes Thesmophor. v. 135.\n\nubi scholiasta Ravennas, τὴν τετραλογίαν λέγει Λυκουργίαν, Ἠδωνούς, Βασσαρίδας, Νεανίσκους, Λυκούργον τὸν σατυρικόν. λέγει δὲ ἐν τοῖς Ἠδωνοῖς πρὸς τὸν συλληφθέντα Διόνυσον “Ποδαπὸς ὁ γύννις;” Ex his apparet nullam ab Æschylo editam esse tragœdiam Lycurgi nomine inscriptam, sed Λυκούργειαν veteres dixisse tres illas, quas scholiasta nominat, tragœdias, ut Agamemno Choephoræ et Eumenides Ὀρέστεια appellantur. V. Herm. Opusc. vol. V. p. 3.",
+            "context": "Aristophanes Thesmophor. v. 135.\n\nubi scholiasta Ravennas, τὴν τετραλογίαν λέγει Λυκουργίαν, Ἠδωνοὺς, Βασσαρίδας, Νεανίσκους, Λυκούργον τὸν σατυρικόν. λέγει δὲ ἐν τοῖς Ἠδωνοῖς πρὸς τὸν συλληφθέντα Διόνυσον “Ποδαπὸς ὁ γύννις;” Ex his apparet nullam ab Æschylo editam esse tragœdiam Lycurgi nomine inscriptam, sed Λυκούργειαν veteres dixisse tres illas, quas scholiasta nominat, tragœdias, ut Agamemno Choephoræ et Eumenides Ὀρέστεια appellantur. V. Herm. Opusc. vol. V. p. 3.",
             "play_title": "ΛΥΚΟΥΡΓΟΣ",
             "play_work": "lykourgos",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:lykourgos",
@@ -25395,7 +25395,7 @@
             {
               "ref": "1",
               "source_id": "frag_b121603208-l1",
-              "text": "Ταυτὶ μὲν ἠκάσμεσθα κατὰ τὸν Αἰσχύλον,"
+              "text": "Ταυτὶ μὲν ᾐκάσμεσθα κατὰ τὸν Αἰσχύλον,"
             },
             {
               "ref": "2",
@@ -25403,27 +25403,27 @@
               "text": "τάδ' οὐχ ὑπ' ἄλλων, ἀλλὰ τοῖς αὑτῶν πτεροῖς."
             },
             {
-              "ref": "3",
+              "ref": "1",
               "source_id": "frag_b121603208-l3",
               "text": "Ὡς δ' ἐστὶ μύθων τῶν Λιβυστικῶν λόγος"
             },
             {
-              "ref": "4",
+              "ref": "2",
               "source_id": "frag_b121603208-l4",
               "text": "πληγέντ' ἀτράκτῳ τοξικῷ τὸν αἰετὸν"
             },
             {
-              "ref": "5",
+              "ref": "3",
               "source_id": "frag_b121603208-l5",
               "text": "εἰπεῖν ἰδόντα μηχανὴν πτερώματος,"
             },
             {
-              "ref": "6",
+              "ref": "4",
               "source_id": "frag_b121603208-l6",
               "text": "τάδ' οὐχ ὑπ' ἄλλων, ἀλλὰ τοῖς αὑτῶν πτεροῖς"
             },
             {
-              "ref": "7",
+              "ref": "5",
               "source_id": "frag_b121603208-l7",
               "text": "ἁλισκόμεσθα."
             }
@@ -25448,7 +25448,7 @@
               "text": "Καὶ μὴν φιλῶ γε κἀβδέλυκτά μοι τάδε."
             }
           ],
-          "context": "Grammaticus Bekkeri I. p. 321, 19. Suidas, Ἀβδέλυκτα: ἀμύσακτα, ἀμίαντα, τὰ μὴ μιαίνοντα, ἃ οὐκ ἄν τις βδελυχθείη καὶ δυσχεράνειε. τραγικωτέρα δὲ ἡ λέξις. Αἰσχύλος Μυρμιδόσι (Μυρμιδόσι om. grammaticus Bekkeri)\n\nCodicis sui et Suidæ scripturam γὰρ ἀβδελυκτ' ἐμοὶ correxit Bekkerus.",
+          "context": "Grammaticus Bekkeri I. p. 321, 19. Suidas, Ἀβδέλυκτα: ἀμύσακτα, ἀμίαντα, τὰ μὴ μιαίνοντα, ἃ οὐκ ἄν τις βδελυχθείη καὶ δυσχεράνειε. τραγικωτέρα δὲ ἡ λέξις. Αἰσχύλος Μυρμιδόσι (Μυρμιδόσι om. grammaticus Bekkeri)\n\nCodicis sui et Suidæ scripturam γὰρ ἀβδέλυκτ’ ἐμοὶ correxit Bekkerus.",
           "play_title": "ΜΥΡΜΙΔΟΝΕΣ",
           "play_work": "myrmidones",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:myrmidones",
@@ -25507,12 +25507,12 @@
               "text": "τὸν ζῶντα μᾶλλον· τἀμὰ γὰρ διοίχεται."
             },
             {
-              "ref": "3",
+              "ref": "1",
               "source_id": "frag_9c7f4e57cf-l3",
               "text": "Ἀντίλοχ᾽, ἀποίμωξόν με τοῦ τεθνηκότος"
             },
             {
-              "ref": "4",
+              "ref": "2",
               "source_id": "frag_9c7f4e57cf-l4",
               "text": "τὸν ζῶντα μᾶλλον."
             }
@@ -25542,7 +25542,7 @@
               "text": "ὦ δυσχάριστε τῶν πυκνῶν φιλημάτων."
             },
             {
-              "ref": "3",
+              "ref": "1",
               "source_id": "frag_d37ca463d3-l3",
               "text": "Μηρῶν τε τῶν σῶν εὐσεβὴς ὁμιλία."
             }
@@ -25622,7 +25622,7 @@
             "urn:cts:greekLit:tlg0085.myrmidones.nauck1889-grc1:142"
           ],
           "lines": [],
-          "context": "Hesychius, Κουράς· ἡ ἐν τοῖς ὀροφήμασι γραφή, ὀροφικὸς πίναξ. παρὰ δὲ Αἰσχύλῳ ἐν Μυρμιδόσιν ἀμφιβάλλει ἐγκουράδι. ἔστι δὲ ἐγκουρὰς ὀροφικὸς πίναξ. Idem, Ἐγκουράδες· οἱ ἐν ταῖς ὀροφαῖς γραφικοὶ προσώπων πίνακες. ἔστι γὰρ κουρὰς ἡ κορυφὴ (ὀροφὴ Struvius in Supplementis Schneideri p. 117.) καὶ ὁ γραπτὸς πίναξ, ἐγκουρὰς δὲ γεγραμμένος. Αἰσχύλος Μυρμιδόσιν.",
+          "context": "Hesychius, Κουράς· ἡ ἐν τοῖς ὀροφήμασι γραφὴ, ὀροφικὸς πίναξ. παρὰ δὲ Αἰσχύλῳ ἐν Μυρμιδόσιν ἀμφιβάλλει ἐγκουράδι. ἔστι δὲ ἐγκουρὰς ὀροφικὸς πίναξ. Idem, Ἐγκουράδες· οἱ ἐν ταῖς ὀροφαῖς γραφικοὶ προσώπων πίνακες. ἔστι γὰρ κουρὰς ἡ κορυφὴ (ὀροφὴ Struvius in Supplementis Schneideri p. 117.) καὶ ὁ γραπτὸς πίναξ, ἐγκουρὰς δὲ γεγραμμένος. Αἰσχύλος Μυρμιδόσιν.",
           "play_title": "ΜΥΡΜΙΔΟΝΕΣ",
           "play_work": "myrmidones",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:myrmidones",
@@ -25957,7 +25957,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.myrmidones.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -26054,7 +26054,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_b121603208-l1",
-                "text": "Ταυτὶ μὲν ἠκάσμεσθα κατὰ τὸν Αἰσχύλον,"
+                "text": "Ταυτὶ μὲν ᾐκάσμεσθα κατὰ τὸν Αἰσχύλον,"
               },
               {
                 "ref": "2",
@@ -26062,27 +26062,27 @@
                 "text": "τάδ' οὐχ ὑπ' ἄλλων, ἀλλὰ τοῖς αὑτῶν πτεροῖς."
               },
               {
-                "ref": "3",
+                "ref": "1",
                 "source_id": "frag_b121603208-l3",
                 "text": "Ὡς δ' ἐστὶ μύθων τῶν Λιβυστικῶν λόγος"
               },
               {
-                "ref": "4",
+                "ref": "2",
                 "source_id": "frag_b121603208-l4",
                 "text": "πληγέντ' ἀτράκτῳ τοξικῷ τὸν αἰετὸν"
               },
               {
-                "ref": "5",
+                "ref": "3",
                 "source_id": "frag_b121603208-l5",
                 "text": "εἰπεῖν ἰδόντα μηχανὴν πτερώματος,"
               },
               {
-                "ref": "6",
+                "ref": "4",
                 "source_id": "frag_b121603208-l6",
                 "text": "τάδ' οὐχ ὑπ' ἄλλων, ἀλλὰ τοῖς αὑτῶν πτεροῖς"
               },
               {
-                "ref": "7",
+                "ref": "5",
                 "source_id": "frag_b121603208-l7",
                 "text": "ἁλισκόμεσθα."
               }
@@ -26110,7 +26110,7 @@
                 "text": "Καὶ μὴν φιλῶ γε κἀβδέλυκτά μοι τάδε."
               }
             ],
-            "context": "Grammaticus Bekkeri I. p. 321, 19. Suidas, Ἀβδέλυκτα: ἀμύσακτα, ἀμίαντα, τὰ μὴ μιαίνοντα, ἃ οὐκ ἄν τις βδελυχθείη καὶ δυσχεράνειε. τραγικωτέρα δὲ ἡ λέξις. Αἰσχύλος Μυρμιδόσι (Μυρμιδόσι om. grammaticus Bekkeri)\n\nCodicis sui et Suidæ scripturam γὰρ ἀβδελυκτ' ἐμοὶ correxit Bekkerus.",
+            "context": "Grammaticus Bekkeri I. p. 321, 19. Suidas, Ἀβδέλυκτα: ἀμύσακτα, ἀμίαντα, τὰ μὴ μιαίνοντα, ἃ οὐκ ἄν τις βδελυχθείη καὶ δυσχεράνειε. τραγικωτέρα δὲ ἡ λέξις. Αἰσχύλος Μυρμιδόσι (Μυρμιδόσι om. grammaticus Bekkeri)\n\nCodicis sui et Suidæ scripturam γὰρ ἀβδέλυκτ’ ἐμοὶ correxit Bekkerus.",
             "play_title": "ΜΥΡΜΙΔΟΝΕΣ",
             "play_work": "myrmidones",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:myrmidones",
@@ -26178,12 +26178,12 @@
                 "text": "τὸν ζῶντα μᾶλλον· τἀμὰ γὰρ διοίχεται."
               },
               {
-                "ref": "3",
+                "ref": "1",
                 "source_id": "frag_9c7f4e57cf-l3",
                 "text": "Ἀντίλοχ᾽, ἀποίμωξόν με τοῦ τεθνηκότος"
               },
               {
-                "ref": "4",
+                "ref": "2",
                 "source_id": "frag_9c7f4e57cf-l4",
                 "text": "τὸν ζῶντα μᾶλλον."
               }
@@ -26216,7 +26216,7 @@
                 "text": "ὦ δυσχάριστε τῶν πυκνῶν φιλημάτων."
               },
               {
-                "ref": "3",
+                "ref": "1",
                 "source_id": "frag_d37ca463d3-l3",
                 "text": "Μηρῶν τε τῶν σῶν εὐσεβὴς ὁμιλία."
               }
@@ -26379,7 +26379,7 @@
               "urn:cts:greekLit:tlg0085.myrmidones.nauck1889-grc1:142"
             ],
             "lines": [],
-            "context": "Hesychius, Κουράς· ἡ ἐν τοῖς ὀροφήμασι γραφή, ὀροφικὸς πίναξ. παρὰ δὲ Αἰσχύλῳ ἐν Μυρμιδόσιν ἀμφιβάλλει ἐγκουράδι. ἔστι δὲ ἐγκουρὰς ὀροφικὸς πίναξ. Idem, Ἐγκουράδες· οἱ ἐν ταῖς ὀροφαῖς γραφικοὶ προσώπων πίνακες. ἔστι γὰρ κουρὰς ἡ κορυφὴ (ὀροφὴ Struvius in Supplementis Schneideri p. 117.) καὶ ὁ γραπτὸς πίναξ, ἐγκουρὰς δὲ γεγραμμένος. Αἰσχύλος Μυρμιδόσιν.",
+            "context": "Hesychius, Κουράς· ἡ ἐν τοῖς ὀροφήμασι γραφὴ, ὀροφικὸς πίναξ. παρὰ δὲ Αἰσχύλῳ ἐν Μυρμιδόσιν ἀμφιβάλλει ἐγκουράδι. ἔστι δὲ ἐγκουρὰς ὀροφικὸς πίναξ. Idem, Ἐγκουράδες· οἱ ἐν ταῖς ὀροφαῖς γραφικοὶ προσώπων πίνακες. ἔστι γὰρ κουρὰς ἡ κορυφὴ (ὀροφὴ Struvius in Supplementis Schneideri p. 117.) καὶ ὁ γραπτὸς πίναξ, ἐγκουρὰς δὲ γεγραμμένος. Αἰσχύλος Μυρμιδόσιν.",
             "play_title": "ΜΥΡΜΙΔΟΝΕΣ",
             "play_work": "myrmidones",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:myrmidones",
@@ -26788,7 +26788,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.mysoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -27139,7 +27139,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.neaniskoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -27392,7 +27392,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.nereides.dindorf1893-grc1:144",
           "same_as": [],
           "lines": [],
-          "context": "Hesychius, Ἐναροκτάντας δὲ φθογγ (δ' ἄφθογγος L. Dindorfius)... κότος ὑψοῦ τέλος ἀθανάτων ἀπολέψει (ἀπολείψει Musurus) Αἰσχύλος ἐν Νηρεῖσιν.\n\nοἱ ὑπομνηματισταὶ παρὰ τὸ (Odyss. x, 412.) Οὐχ ὁσίη φθιμένοισιν ἐπ᾽ ἀνδράσιν εὐχετάασθαι· ἵνα ᾖ ὁ νοῦς, ὁ δὲ ἐναροκτάντας θάνατον μὴ (μοι Musur.) ἐπικαυχώμενος τὸ ἐκ τῶν θεῶν τέλος ὑψοῦ ἀπολείψει, τὰ τῶν ἀθανάτων ὕψη, καὶ ἐπὶ τοὺς ἐχθροὺς ἥξει. Eustathius p. 437, 20. Ἐκ τοῦ ἐναίρειν καὶ κτείνειν ἐναροκτάντας ὁ θάνατος.",
+          "context": "Hesychius, Ἐναροκτάντας δὲ φθογγ (δ' ἄφθογγος L. Dindorfius) ... κότος ὑψοῦ τέλος ἀθανάτων ἀπολέψει (ἀπολείψει Musurus) Αἰσχύλος ἐν Νηρείσιν.\n\nοἱ ὑπομνηματισταὶ παρὰ τὸ (Odyss. x, 412.) Οὐχ ὁσίη φθιμένοισιν ἐπ᾽ ἀνδράσιν εὐχετάασθαι· ἵνα ᾖ ὁ νοῦς, ὁ δὲ ἐναροκτάντας θάνατον μὴ (μοι Musur.) ἐπικαυχώμενος τὸ ἐκ τῶν θεῶν τέλος ὑψοῦ ἀπολείψει, τὰ τῶν ἀθανάτων ὕψη, καὶ ἐπὶ τοὺς ἐχθροὺς ἥξει. Eustathius p. 437, 20. Ἐκ τοῦ ἐναίρειν καὶ κτείνειν ἐναροκτάντας ὁ θάνατος.",
           "play_title": "ΝΗΡΗΙΔΕΣ",
           "play_work": "nereides",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:nereides",
@@ -27532,7 +27532,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.nereides.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -27658,7 +27658,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.nereides.dindorf1893-grc1:144",
             "same_as": [],
             "lines": [],
-            "context": "Hesychius, Ἐναροκτάντας δὲ φθογγ (δ' ἄφθογγος L. Dindorfius)... κότος ὑψοῦ τέλος ἀθανάτων ἀπολέψει (ἀπολείψει Musurus) Αἰσχύλος ἐν Νηρεῖσιν.\n\nοἱ ὑπομνηματισταὶ παρὰ τὸ (Odyss. x, 412.) Οὐχ ὁσίη φθιμένοισιν ἐπ᾽ ἀνδράσιν εὐχετάασθαι· ἵνα ᾖ ὁ νοῦς, ὁ δὲ ἐναροκτάντας θάνατον μὴ (μοι Musur.) ἐπικαυχώμενος τὸ ἐκ τῶν θεῶν τέλος ὑψοῦ ἀπολείψει, τὰ τῶν ἀθανάτων ὕψη, καὶ ἐπὶ τοὺς ἐχθροὺς ἥξει. Eustathius p. 437, 20. Ἐκ τοῦ ἐναίρειν καὶ κτείνειν ἐναροκτάντας ὁ θάνατος.",
+            "context": "Hesychius, Ἐναροκτάντας δὲ φθογγ (δ' ἄφθογγος L. Dindorfius) ... κότος ὑψοῦ τέλος ἀθανάτων ἀπολέψει (ἀπολείψει Musurus) Αἰσχύλος ἐν Νηρείσιν.\n\nοἱ ὑπομνηματισταὶ παρὰ τὸ (Odyss. x, 412.) Οὐχ ὁσίη φθιμένοισιν ἐπ᾽ ἀνδράσιν εὐχετάασθαι· ἵνα ᾖ ὁ νοῦς, ὁ δὲ ἐναροκτάντας θάνατον μὴ (μοι Musur.) ἐπικαυχώμενος τὸ ἐκ τῶν θεῶν τέλος ὑψοῦ ἀπολείψει, τὰ τῶν ἀθανάτων ὕψη, καὶ ἐπὶ τοὺς ἐχθροὺς ἥξει. Eustathius p. 437, 20. Ἐκ τοῦ ἐναίρειν καὶ κτείνειν ἐναροκτάντας ὁ θάνατος.",
             "play_title": "ΝΗΡΗΙΔΕΣ",
             "play_work": "nereides",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:nereides",
@@ -27788,25 +27788,25 @@
             {
               "ref": "2",
               "source_id": "frag_c9db44979b-l2",
-              "text": "Διὸς πατρώου βωμός ἐστι."
+              "text": "Διὸς πατρῴου βωμός ἐστι."
             },
             {
-              "ref": "3",
+              "ref": "1",
               "source_id": "frag_c9db44979b-l3",
               "text": "Σπείρω δ᾽ ἄρουραν δώδεχ᾽ ἡμερῶν ὁδὸν,"
             },
             {
-              "ref": "4",
+              "ref": "2",
               "source_id": "frag_c9db44979b-l4",
               "text": "Βερέκυντα χῶρον, ἔνθ᾽ Ἀδραστείας ἔδος"
             },
             {
-              "ref": "5",
+              "ref": "3",
               "source_id": "frag_c9db44979b-l5",
               "text": "Ἴδης τε μυκηθμοῖσι καὶ βρυχήμασιν"
             },
             {
-              "ref": "6",
+              "ref": "4",
               "source_id": "frag_c9db44979b-l6",
               "text": "ἕρπουσι μήλων πᾶν δ᾽ ὀρεχθεῖ πέδον."
             }
@@ -27905,7 +27905,7 @@
               "text": "τέκνοις ἔπωζε τοῖς τεθνηκόσιν."
             }
           ],
-          "context": "Hesychius, Ἐπώζειν: ἐπικαθῆσθαι τοῖς ὠοῖς. Αἰσχύλος Νιόβῃ μεταφορικῶς\n\nDe Niobe sepulcro liberorum assidente vide quæ infra ad Phryges afferentur et scholiastam Promethei v. 433. Eustathium p. 1343, 62. 1940, 64.",
+          "context": "Hesychius, Ἐπώζειν : ἐπικαθῆσθαι τοῖς ὠοῖς. Αἰσχύλος Νιόβῃ μεταφορικῶς\n\nDe Niobe sepulcro liberorum assidente vide quæ infra ad Phryges afferentur et scholiastam Promethei v. 433. Eustathium p. 1343, 62. 1940, 64.",
           "play_title": "ΝΙΟΒΗ",
           "play_work": "niobe",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:niobe",
@@ -27986,7 +27986,7 @@
             "urn:cts:greekLit:tlg0085.niobe.nauck1889-grc1:165"
           ],
           "lines": [],
-          "context": "Hesychius, Ἠμορίς: κενὴ, ἐστερημένη. Αἰσχύλος Νιόβῃ.",
+          "context": "Hesychius, Ἠμορίς : κενὴ, ἐστερημένη. Αἰσχύλος Νιόβῃ.",
           "play_title": "ΝΙΟΒΗ",
           "play_work": "niobe",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:niobe",
@@ -28000,7 +28000,7 @@
           "source_fragment_urn": "urn:cts:greekLit:tlg0085.niobe.dindorf1893-grc1:154",
           "same_as": [],
           "lines": [],
-          "context": "Scholiasta Euripidis Phoenissar. v. 159.\n\nΠερὶ δὲ τοῦ πλήθους τῶν Νιοβιδῶν αὐτὸς Εὐριπίδης ἐν Κρεσφόντῃ φησὶ\n\n“Καὶ δὶς ἔπτ᾽ αὐτῆς τέκνα Νιόβης θανόντα Λοξίου τοξεύμασιν.”\n\nὁμοίως καὶ Αἰσχύλος ἐν Νιόβῃ καὶ Ἀριστοφάνης δὲ ἐν δράματι Νιόβης (in Δράμασιν ἡ Νιόβῳ fragm. 272. p. 131.) ὁμοίως ζ' αὐτὰς λέγουσιν, εἶναι δὲ ἑπτὰ καὶ τοὺς ἄρρενας.",
+          "context": "Scholiasta Euripidis Phoenissar. v. 159.\n\nΠερὶ δὲ τοῦ πλήθους τῶν Νιοβιδῶν αὐτὸς Εὐριπίδης ἐν Κρεσφόντῃ φησὶ\n\n“Καὶ δὶς ἑπτ’ αὐτῆς τέκνα Νιόβης θανόντα Λοξίου τοξεύμασιν.”\n\nὁμοίως καὶ Αἰσχύλος ἐν Νιόβῃ καὶ Ἀριστοφάνης δὲ ἐν δράματι Νιόβης (in Δράμασιν ἡ Νιόβῳ fragm. 272. p. 131.) ὁμοίως ζ' αὐτὰς λέγουσιν, εἶναι δὲ ἑπτὰ καὶ τοὺς ἄρρενας.",
           "play_title": "ΝΙΟΒΗ",
           "play_work": "niobe",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:niobe",
@@ -28360,7 +28360,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.niobe.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -28392,25 +28392,25 @@
               {
                 "ref": "2",
                 "source_id": "frag_c9db44979b-l2",
-                "text": "Διὸς πατρώου βωμός ἐστι."
+                "text": "Διὸς πατρῴου βωμός ἐστι."
               },
               {
-                "ref": "3",
+                "ref": "1",
                 "source_id": "frag_c9db44979b-l3",
                 "text": "Σπείρω δ᾽ ἄρουραν δώδεχ᾽ ἡμερῶν ὁδὸν,"
               },
               {
-                "ref": "4",
+                "ref": "2",
                 "source_id": "frag_c9db44979b-l4",
                 "text": "Βερέκυντα χῶρον, ἔνθ᾽ Ἀδραστείας ἔδος"
               },
               {
-                "ref": "5",
+                "ref": "3",
                 "source_id": "frag_c9db44979b-l5",
                 "text": "Ἴδης τε μυκηθμοῖσι καὶ βρυχήμασιν"
               },
               {
-                "ref": "6",
+                "ref": "4",
                 "source_id": "frag_c9db44979b-l6",
                 "text": "ἕρπουσι μήλων πᾶν δ᾽ ὀρεχθεῖ πέδον."
               }
@@ -28582,7 +28582,7 @@
                 "text": "τέκνοις ἔπωζε τοῖς τεθνηκόσιν."
               }
             ],
-            "context": "Hesychius, Ἐπώζειν: ἐπικαθῆσθαι τοῖς ὠοῖς. Αἰσχύλος Νιόβῃ μεταφορικῶς\n\nDe Niobe sepulcro liberorum assidente vide quæ infra ad Phryges afferentur et scholiastam Promethei v. 433. Eustathium p. 1343, 62. 1940, 64.",
+            "context": "Hesychius, Ἐπώζειν : ἐπικαθῆσθαι τοῖς ὠοῖς. Αἰσχύλος Νιόβῃ μεταφορικῶς\n\nDe Niobe sepulcro liberorum assidente vide quæ infra ad Phryges afferentur et scholiastam Promethei v. 433. Eustathium p. 1343, 62. 1940, 64.",
             "play_title": "ΝΙΟΒΗ",
             "play_work": "niobe",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:niobe",
@@ -28778,7 +28778,7 @@
               "urn:cts:greekLit:tlg0085.niobe.nauck1889-grc1:165"
             ],
             "lines": [],
-            "context": "Hesychius, Ἠμορίς: κενὴ, ἐστερημένη. Αἰσχύλος Νιόβῃ.",
+            "context": "Hesychius, Ἠμορίς : κενὴ, ἐστερημένη. Αἰσχύλος Νιόβῃ.",
             "play_title": "ΝΙΟΒΗ",
             "play_work": "niobe",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:niobe",
@@ -28817,7 +28817,7 @@
             "source_fragment_urn": "urn:cts:greekLit:tlg0085.niobe.dindorf1893-grc1:154",
             "same_as": [],
             "lines": [],
-            "context": "Scholiasta Euripidis Phoenissar. v. 159.\n\nΠερὶ δὲ τοῦ πλήθους τῶν Νιοβιδῶν αὐτὸς Εὐριπίδης ἐν Κρεσφόντῃ φησὶ\n\n“Καὶ δὶς ἔπτ᾽ αὐτῆς τέκνα Νιόβης θανόντα Λοξίου τοξεύμασιν.”\n\nὁμοίως καὶ Αἰσχύλος ἐν Νιόβῃ καὶ Ἀριστοφάνης δὲ ἐν δράματι Νιόβης (in Δράμασιν ἡ Νιόβῳ fragm. 272. p. 131.) ὁμοίως ζ' αὐτὰς λέγουσιν, εἶναι δὲ ἑπτὰ καὶ τοὺς ἄρρενας.",
+            "context": "Scholiasta Euripidis Phoenissar. v. 159.\n\nΠερὶ δὲ τοῦ πλήθους τῶν Νιοβιδῶν αὐτὸς Εὐριπίδης ἐν Κρεσφόντῃ φησὶ\n\n“Καὶ δὶς ἑπτ’ αὐτῆς τέκνα Νιόβης θανόντα Λοξίου τοξεύμασιν.”\n\nὁμοίως καὶ Αἰσχύλος ἐν Νιόβῃ καὶ Ἀριστοφάνης δὲ ἐν δράματι Νιόβης (in Δράμασιν ἡ Νιόβῳ fragm. 272. p. 131.) ὁμοίως ζ' αὐτὰς λέγουσιν, εἶναι δὲ ἑπτὰ καὶ τοὺς ἄρρενας.",
             "play_title": "ΝΙΟΒΗ",
             "play_work": "niobe",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:niobe",
@@ -29085,7 +29085,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.oidipoys.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -29240,10 +29240,10 @@
             {
               "ref": "1",
               "source_id": "frag_52b3c72483-l1",
-              "text": "Τί γὰρ καλὸν ζῆν βίοτον ὃς λύπας φέρει;"
+              "text": "Τί γὰρ καλὸν ζῆν βίοτον ὃς λύπας φέρει ;"
             }
           ],
-          "context": "Stobæus CXXI, 23. Αἰσχύλου ἐν Ο. κ.\n\nβίοτον Stanleius. Libri βίον.",
+          "context": "Stobæus CXXI, 23. Αἰσχύλου ἐν Ὅ. κ.\n\nβίοτον Stanleius. Libri βίον.",
           "play_title": "ΟΠΛΩΝ ΚΡΙΣΙΣ",
           "play_work": "oplon_krisis",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:oplon_krisis",
@@ -29262,10 +29262,10 @@
             {
               "ref": "1",
               "source_id": "frag_2682aab07f-l1",
-              "text": "Δέσποινα πεντήκοντα Νηρήδων κορῶν."
+              "text": "Δέσποινα πεντήκοντα Νηρῄδων κορῶν."
             }
           ],
-          "context": "Aristophanes Acharn. v. 883. Πρέσβειρα πεντήκοντα Κωπάδων κορᾶν. ubi scholiasta, Ὁ στίχος ἀπὸ δράματος Αἰσχύλου Ὅπλων κρίσεως οὕτως ἐπιγεγραμμένου, ἐν ᾧ ἐπικαλεῖται τὰς Νηρηίδας τις ἐξελθοῦσας πρὸς τὴν Θέτιν λέγων\n\nκορῶν Bentleius. κορᾶν cod. Navν. χορόν. Ald.",
+          "context": "Aristophanes Acharn. v. 883. Πρέσβειρα πεντήκοντα Κωπᾴδων κορᾶν. ubi scholiasta, Ὁ στίχος ἀπὸ δράματος Αἰσχύλου Ὅπλων κρίσεως οὕτως ἐπιγεγραμμένου, ἐν ᾧ ἐπικαλεῖται τὰς Νηρηίδας τις ἐξελθοῦσας πρὸς τὴν Θέτιν λέγων\n\nκορῶν Bentleius. κορᾶν cod. Navν. χορόν. Ald.",
           "play_title": "ΟΠΛΩΝ ΚΡΙΣΙΣ",
           "play_work": "oplon_krisis",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:oplon_krisis",
@@ -29390,7 +29390,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.oplon_krisis.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -29521,10 +29521,10 @@
               {
                 "ref": "1",
                 "source_id": "frag_52b3c72483-l1",
-                "text": "Τί γὰρ καλὸν ζῆν βίοτον ὃς λύπας φέρει;"
+                "text": "Τί γὰρ καλὸν ζῆν βίοτον ὃς λύπας φέρει ;"
               }
             ],
-            "context": "Stobæus CXXI, 23. Αἰσχύλου ἐν Ο. κ.\n\nβίοτον Stanleius. Libri βίον.",
+            "context": "Stobæus CXXI, 23. Αἰσχύλου ἐν Ὅ. κ.\n\nβίοτον Stanleius. Libri βίον.",
             "play_title": "ΟΠΛΩΝ ΚΡΙΣΙΣ",
             "play_work": "oplon_krisis",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:oplon_krisis",
@@ -29568,10 +29568,10 @@
               {
                 "ref": "1",
                 "source_id": "frag_2682aab07f-l1",
-                "text": "Δέσποινα πεντήκοντα Νηρήδων κορῶν."
+                "text": "Δέσποινα πεντήκοντα Νηρῄδων κορῶν."
               }
             ],
-            "context": "Aristophanes Acharn. v. 883. Πρέσβειρα πεντήκοντα Κωπάδων κορᾶν. ubi scholiasta, Ὁ στίχος ἀπὸ δράματος Αἰσχύλου Ὅπλων κρίσεως οὕτως ἐπιγεγραμμένου, ἐν ᾧ ἐπικαλεῖται τὰς Νηρηίδας τις ἐξελθοῦσας πρὸς τὴν Θέτιν λέγων\n\nκορῶν Bentleius. κορᾶν cod. Navν. χορόν. Ald.",
+            "context": "Aristophanes Acharn. v. 883. Πρέσβειρα πεντήκοντα Κωπᾴδων κορᾶν. ubi scholiasta, Ὁ στίχος ἀπὸ δράματος Αἰσχύλου Ὅπλων κρίσεως οὕτως ἐπιγεγραμμένου, ἐν ᾧ ἐπικαλεῖται τὰς Νηρηίδας τις ἐξελθοῦσας πρὸς τὴν Θέτιν λέγων\n\nκορῶν Bentleius. κορᾶν cod. Navν. χορόν. Ald.",
             "play_title": "ΟΠΛΩΝ ΚΡΙΣΙΣ",
             "play_work": "oplon_krisis",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:oplon_krisis",
@@ -29727,7 +29727,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.oreithyia.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -30014,7 +30014,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.ostologoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -30227,7 +30227,7 @@
             {
               "ref": "1",
               "source_id": "frag_3b358e1236-l1",
-              "text": "Τίνος κατέκτας ἕνεκα παῖδ' ἐμὸν βλάβης;"
+              "text": "Τίνος κατέκτας ἕνεκα παῖδ' ἐμὸν βλάβης ;"
             }
           ],
           "context": "Ad Æschyli Palamedem a Platone de Republ. VII. p. 522 d. respici putabat Butlerus. De Platonis loco dixit Aristides vol. II. p. 260. Schol. Homeri Iliad. δ, 319. ubi de aoristo ἔκταν agit, Αἰσχύλος Παλαμήδῃ",
@@ -30328,7 +30328,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.palamedes.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -30355,7 +30355,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_3b358e1236-l1",
-                "text": "Τίνος κατέκτας ἕνεκα παῖδ' ἐμὸν βλάβης;"
+                "text": "Τίνος κατέκτας ἕνεκα παῖδ' ἐμὸν βλάβης ;"
               }
             ],
             "context": "Ad Æschyli Palamedem a Platone de Republ. VII. p. 522 d. respici putabat Butlerus. De Platonis loco dixit Aristides vol. II. p. 260. Schol. Homeri Iliad. δ, 319. ubi de aoristo ἔκταν agit, Αἰσχύλος Παλαμήδῃ",
@@ -30484,7 +30484,7 @@
               "text": "Ἐγὼ γένος μέν εἰμι Κρὴς ἀρχέστατον,"
             }
           ],
-          "context": "Etymol. Μ. p. 31, 5. Αἰδοιέστατος: ἰστέον ὅτι τὸ ἀρχέστατον, ὡς παρὰ Αἰσχύλῳ ἐν Πηνελόπῃ, οἷον\n\nκαὶ τὸ αἰδοιέστατον καὶ ἀφθονέστατον ποιητικά εἰσι κατ' ἔθος Ἰώνων γινόμενα.",
+          "context": "Etymol. Μ. p. 31, 5. Αἰδοιέστατος : ἰστέον ὅτι τὸ ἀρχέστατον, ὡς παρὰ Αἰσχύλῳ ἐν Πηνελόπῃ, οἷον\n\nκαὶ τὸ αἰδοιέστατον καὶ ἀφθονέστατον ποιητικά εἰσι κατ' ἔθος Ἰώνων γινόμενα.",
           "play_title": "ΠΗΝΕΛΟΠΗ",
           "play_work": "penelope",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:penelope",
@@ -30518,7 +30518,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.penelope.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -30548,7 +30548,7 @@
                 "text": "Ἐγὼ γένος μέν εἰμι Κρὴς ἀρχέστατον,"
               }
             ],
-            "context": "Etymol. Μ. p. 31, 5. Αἰδοιέστατος: ἰστέον ὅτι τὸ ἀρχέστατον, ὡς παρὰ Αἰσχύλῳ ἐν Πηνελόπῃ, οἷον\n\nκαὶ τὸ αἰδοιέστατον καὶ ἀφθονέστατον ποιητικά εἰσι κατ' ἔθος Ἰώνων γινόμενα.",
+            "context": "Etymol. Μ. p. 31, 5. Αἰδοιέστατος : ἰστέον ὅτι τὸ ἀρχέστατον, ὡς παρὰ Αἰσχύλῳ ἐν Πηνελόπῃ, οἷον\n\nκαὶ τὸ αἰδοιέστατον καὶ ἀφθονέστατον ποιητικά εἰσι κατ' ἔθος Ἰώνων γινόμενα.",
             "play_title": "ΠΗΝΕΛΟΠΗ",
             "play_work": "penelope",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:penelope",
@@ -30641,7 +30641,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.pentheys.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -30754,12 +30754,12 @@
             {
               "ref": "1",
               "source_id": "frag_2e62f7d100-l1",
-              "text": "Ποῦ μοι τὰ πολλὰ δῶρα κἀκροθίνια;"
+              "text": "Ποῦ μοι τὰ πολλὰ δῶρα κἀκροθίνια ;"
             },
             {
               "ref": "2",
               "source_id": "frag_2e62f7d100-l2",
-              "text": "ποῦ χρυσότευκτα κἀργυρᾶ σκυφώματα;"
+              "text": "ποῦ χρυσότευκτα κἀργυρᾶ σκυφώματα ;"
             }
           ],
           "context": "Athenæus XI. p. 499 a. Αἰσχύλος ἐν Περραιβίσι",
@@ -30784,7 +30784,7 @@
               "text": "Τέθνηκεν αἰσχρὸς χρημάτων ἀπαιόλῃ."
             }
           ],
-          "context": "Hesychius, Ἀπαιόλη: ἀπάτη, ἀποστέρησις. Αἰσχύλος Περραιβίσιν (codex περρέβην). Eustathius p. 352, 33. ἰστέον δὲ ὅτι ἀπὸ τοῦ ῥηθέντος αἰόλλω καὶ ἀπαιόλη γίνεται ἡ ἀπάτη καὶ ἀποστέρησις. Αἰσχύλος\n\nαἰσχρῶς Butlerus.",
+          "context": "Hesychius, Ἀπαιόλη : ἀπάτη, ἀποστέρησις. Αἰσχύλος Περραιβίσιν (codex περρέβην). Eustathius p. 352, 33. ἰστέον δὲ ὅτι ἀπὸ τοῦ ῥηθέντος αἰόλλω καὶ ἀπαιόλη γίνεται ἡ ἀπάτη καὶ ἀποστέρησις. Αἰσχύλος\n\nαἰσχρῶς Butlerus.",
           "play_title": "ΠΕΡΡΑΙΒΙΔΕΣ",
           "play_work": "perraibides",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:perraibides",
@@ -30872,7 +30872,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.perraibides.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -30956,12 +30956,12 @@
               {
                 "ref": "1",
                 "source_id": "frag_2e62f7d100-l1",
-                "text": "Ποῦ μοι τὰ πολλὰ δῶρα κἀκροθίνια;"
+                "text": "Ποῦ μοι τὰ πολλὰ δῶρα κἀκροθίνια ;"
               },
               {
                 "ref": "2",
                 "source_id": "frag_2e62f7d100-l2",
-                "text": "ποῦ χρυσότευκτα κἀργυρᾶ σκυφώματα;"
+                "text": "ποῦ χρυσότευκτα κἀργυρᾶ σκυφώματα ;"
               }
             ],
             "context": "Athenæus XI. p. 499 a. Αἰσχύλος ἐν Περραιβίσι",
@@ -31016,7 +31016,7 @@
                 "text": "Τέθνηκεν αἰσχρὸς χρημάτων ἀπαιόλῃ."
               }
             ],
-            "context": "Hesychius, Ἀπαιόλη: ἀπάτη, ἀποστέρησις. Αἰσχύλος Περραιβίσιν (codex περρέβην). Eustathius p. 352, 33. ἰστέον δὲ ὅτι ἀπὸ τοῦ ῥηθέντος αἰόλλω καὶ ἀπαιόλη γίνεται ἡ ἀπάτη καὶ ἀποστέρησις. Αἰσχύλος\n\nαἰσχρῶς Butlerus.",
+            "context": "Hesychius, Ἀπαιόλη : ἀπάτη, ἀποστέρησις. Αἰσχύλος Περραιβίσιν (codex περρέβην). Eustathius p. 352, 33. ἰστέον δὲ ὅτι ἀπὸ τοῦ ῥηθέντος αἰόλλω καὶ ἀπαιόλη γίνεται ἡ ἀπάτη καὶ ἀποστέρησις. Αἰσχύλος\n\nαἰσχρῶς Butlerus.",
             "play_title": "ΠΕΡΡΑΙΒΙΔΕΣ",
             "play_work": "perraibides",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:perraibides",
@@ -31455,7 +31455,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.philoktetes.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -31992,7 +31992,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.phineys.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -32155,7 +32155,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.phoinissai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         }
       ],
@@ -32279,7 +32279,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.phorkides.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -32423,7 +32423,7 @@
             {
               "ref": "1",
               "source_id": "frag_711bc75c03-l1",
-              "text": "Καὶ τοὺς θανόντας εἰ θέλεις εὐεργετεῖν,"
+              "text": "Καὶ τοὺς θανόντες εἰ θέλεις εὐεργετεῖν,"
             },
             {
               "ref": "2",
@@ -32532,7 +32532,7 @@
             "urn:cts:greekLit:tlg0085.phryges.nauck1889-grc1:271"
           ],
           "lines": [],
-          "context": "Hesychius, Ἐπιστροφαί: διατριβαὶ, δίαιται. Αἰσχύλος Φρυξί.",
+          "context": "Hesychius, Ἐπιστροφαί : διατριβαὶ, δίαιται. Αἰσχύλος Φρυξί.",
           "play_title": "ΦΡΥΓΕΣ Η ΕΚΤΟΡΟΣ ΛΥΤΡΑ",
           "play_work": "phryges",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:phryges",
@@ -32895,7 +32895,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.phryges.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -32996,7 +32996,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_711bc75c03-l1",
-                "text": "Καὶ τοὺς θανόντας εἰ θέλεις εὐεργετεῖν,"
+                "text": "Καὶ τοὺς θανόντες εἰ θέλεις εὐεργετεῖν,"
               },
               {
                 "ref": "2",
@@ -33250,7 +33250,7 @@
               "urn:cts:greekLit:tlg0085.phryges.nauck1889-grc1:271"
             ],
             "lines": [],
-            "context": "Hesychius, Ἐπιστροφαί: διατριβαὶ, δίαιται. Αἰσχύλος Φρυξί.",
+            "context": "Hesychius, Ἐπιστροφαί : διατριβαὶ, δίαιται. Αἰσχύλος Φρυξί.",
             "play_title": "ΦΡΥΓΕΣ Η ΕΚΤΟΡΟΣ ΛΥΤΡΑ",
             "play_work": "phryges",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:phryges",
@@ -33507,12 +33507,12 @@
               "text": "δεσμοῦ τε πάθος τόδ᾽ ἐποψόμενοι."
             },
             {
-              "ref": "4",
+              "ref": "1",
               "source_id": "frag_9ac3c70f49-l4",
               "text": "τῇ μὲν δίδυμον χθονὸς Εὐρώπης"
             },
             {
-              "ref": "5",
+              "ref": "2",
               "source_id": "frag_9ac3c70f49-l5",
               "text": "μέγαν ἠδ᾽ Ἀσίας τέρμονα Φᾶσιν."
             }
@@ -34591,7 +34591,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.prometheys_lyomenos.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -34629,12 +34629,12 @@
                 "text": "δεσμοῦ τε πάθος τόδ᾽ ἐποψόμενοι."
               },
               {
-                "ref": "4",
+                "ref": "1",
                 "source_id": "frag_9ac3c70f49-l4",
                 "text": "τῇ μὲν δίδυμον χθονὸς Εὐρώπης"
               },
               {
-                "ref": "5",
+                "ref": "2",
                 "source_id": "frag_9ac3c70f49-l5",
                 "text": "μέγαν ἠδ᾽ Ἀσίας τέρμονα Φᾶσιν."
               }
@@ -35805,12 +35805,12 @@
               "text": "Σιγῶν θ᾽ ὅπου δεῖ καὶ λέγων τὰ καίρια."
             },
             {
-              "ref": "2",
+              "ref": "1",
               "source_id": "frag_db94ddc8b3-l2",
               "text": "Πολλοῖς γάρ ἐστι κέρδος ἡ σιγὴ βροτῶν."
             }
           ],
-          "context": "Pollux IX, 156. Ὁ δ' ἐμπρήσας τάχ' ἂν πυρκαεὺς ὀνομάζοιτο κατ' Αἰσχύλον καὶ Σοφοκλέα, οὕτως ἐπιγράψαντας τὰ δράματα, τὸν μὲν τὸν Προμηθέα, τὸν δὲ τὸν Ναύπλιον. Πυρκαεὺς parum aptum Prometheo nomen: aptissimum πυρφόρος. Quamobrem vereor ne πυρκαεὺς ab Polluce per errorem, etiam infra X, 64. repetitum, dictus sit. Ita Josephus Τρικάρανον Theopompi Τριπολιτικὸν dixit, quum Dicæarchi hoc nomine liber menti obversaretur. Προμηθέα πυρφόρον recte dicunt catalogi fabularum scriptor, Gellius, scholiasta Promethei Vincti v. 94. Tò, μυριετῆ: ἐν γὰρ τῷ πυρφόρῳ τρεῖς μυριάδας φησὶ δεδέσθαι αὐτόν. cujus verbis Hermannus in dissertatione de Prometheo soluto p. 7. adhibuit Hygin\n\nGellius N. A. XIII, 18.\n\n“Id quoque animadvertimus apud Æschylum ἐν τῷ πυρφόρῳ Προμηθεῖ, et apud Euripidem in tragœdia quæ inscripta est Ἰνὼ eundem esse versum absque paucis syllabis. Æschylus sic\n\nEuripides autem sic “Σιγᾶν θ᾽ ὅπου δεῖ καὶ λέγειν ἵν᾽ ἀσφαλές.” Similem sententiam ex Æschylo affert scholiasta Aristidis vol. III. p. 501, 17. Αἰσχύλος δὲ ἐν Προμηθεῖ δεσμώτῃ\n\nQuæ non leguntur in Prometheo vincto.",
+          "context": "Pollux IX, 156. Ὁ δ' ἐμπρήσας τάχ' ἂν πυρκαεὺς ὀνομάζοιτο κατ' Αἰσχύλον καὶ Σοφοκλέα, οὕτως ἐπιγράψαντας τὰ δράματα, τὸν μὲν τὸν Προμηθέα, τὸν δὲ τὸν Ναύπλιον. Πυρκαεὺς parum aptum Prometheo nomen : aptissimum πυρφόρος. Quamobrem vereor ne πυρκαεὺς ab Polluce per errorem, etiam infra X, 64. repetitum, dictus sit. Ita Josephus Τρικάρανον Theopompi Τριπολιτικὸν dixit, quum Dicæarchi hoc nomine liber menti obversaretur. Προμηθέα πυρφόρον recte dicunt catalogi fabularum scriptor, Gellius, scholiasta Promethei Vincti v. 94. Tò, μυριετῆ : ἐν γὰρ τῷ πυρφόρῳ τρεῖς μυριάδας φησὶ δεδέσθαι αὐτόν. cujus verbis Hermannus in dissertatione de Prometheo soluto p. 7. adhibuit Hygin\n\nGellius, N. A. XIII, 18.\n\n“Id quoque animadvertimus apud Æschylum ἐν τῷ πυρφόρῳ Προμηθεῖ, et apud Euripidem in tragœdia quæ inscripta est Ἰνὼ eundem esse versum absque paucis syllabis. Æschylus sic\n\nEuripides autem sic “Σιγᾶν θ᾽ ὅπου δεῖ καὶ λέγειν ἵν᾽ ἀσφαλές.” Similem sententiam ex Æschylo affert scholiasta Aristidis vol. III. p. 501, 17. Αἰσχύλος δὲ ἐν Προμηθεῖ δεσμώτῃ\n\nQuæ non leguntur in Prometheo vincto.",
           "play_title": "ΠΡΟΜΗΘΕΥΣ ΠΥΡΦΟΡΟΣ",
           "play_work": "prometheys_pyrphoros",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:prometheys_pyrphoros",
@@ -35882,7 +35882,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.prometheys_pyrphoros.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -35910,12 +35910,12 @@
                 "text": "Σιγῶν θ᾽ ὅπου δεῖ καὶ λέγων τὰ καίρια."
               },
               {
-                "ref": "2",
+                "ref": "1",
                 "source_id": "frag_db94ddc8b3-l2",
                 "text": "Πολλοῖς γάρ ἐστι κέρδος ἡ σιγὴ βροτῶν."
               }
             ],
-            "context": "Pollux IX, 156. Ὁ δ' ἐμπρήσας τάχ' ἂν πυρκαεὺς ὀνομάζοιτο κατ' Αἰσχύλον καὶ Σοφοκλέα, οὕτως ἐπιγράψαντας τὰ δράματα, τὸν μὲν τὸν Προμηθέα, τὸν δὲ τὸν Ναύπλιον. Πυρκαεὺς parum aptum Prometheo nomen: aptissimum πυρφόρος. Quamobrem vereor ne πυρκαεὺς ab Polluce per errorem, etiam infra X, 64. repetitum, dictus sit. Ita Josephus Τρικάρανον Theopompi Τριπολιτικὸν dixit, quum Dicæarchi hoc nomine liber menti obversaretur. Προμηθέα πυρφόρον recte dicunt catalogi fabularum scriptor, Gellius, scholiasta Promethei Vincti v. 94. Tò, μυριετῆ: ἐν γὰρ τῷ πυρφόρῳ τρεῖς μυριάδας φησὶ δεδέσθαι αὐτόν. cujus verbis Hermannus in dissertatione de Prometheo soluto p. 7. adhibuit Hygin\n\nGellius N. A. XIII, 18.\n\n“Id quoque animadvertimus apud Æschylum ἐν τῷ πυρφόρῳ Προμηθεῖ, et apud Euripidem in tragœdia quæ inscripta est Ἰνὼ eundem esse versum absque paucis syllabis. Æschylus sic\n\nEuripides autem sic “Σιγᾶν θ᾽ ὅπου δεῖ καὶ λέγειν ἵν᾽ ἀσφαλές.” Similem sententiam ex Æschylo affert scholiasta Aristidis vol. III. p. 501, 17. Αἰσχύλος δὲ ἐν Προμηθεῖ δεσμώτῃ\n\nQuæ non leguntur in Prometheo vincto.",
+            "context": "Pollux IX, 156. Ὁ δ' ἐμπρήσας τάχ' ἂν πυρκαεὺς ὀνομάζοιτο κατ' Αἰσχύλον καὶ Σοφοκλέα, οὕτως ἐπιγράψαντας τὰ δράματα, τὸν μὲν τὸν Προμηθέα, τὸν δὲ τὸν Ναύπλιον. Πυρκαεὺς parum aptum Prometheo nomen : aptissimum πυρφόρος. Quamobrem vereor ne πυρκαεὺς ab Polluce per errorem, etiam infra X, 64. repetitum, dictus sit. Ita Josephus Τρικάρανον Theopompi Τριπολιτικὸν dixit, quum Dicæarchi hoc nomine liber menti obversaretur. Προμηθέα πυρφόρον recte dicunt catalogi fabularum scriptor, Gellius, scholiasta Promethei Vincti v. 94. Tò, μυριετῆ : ἐν γὰρ τῷ πυρφόρῳ τρεῖς μυριάδας φησὶ δεδέσθαι αὐτόν. cujus verbis Hermannus in dissertatione de Prometheo soluto p. 7. adhibuit Hygin\n\nGellius, N. A. XIII, 18.\n\n“Id quoque animadvertimus apud Æschylum ἐν τῷ πυρφόρῳ Προμηθεῖ, et apud Euripidem in tragœdia quæ inscripta est Ἰνὼ eundem esse versum absque paucis syllabis. Æschylus sic\n\nEuripides autem sic “Σιγᾶν θ᾽ ὅπου δεῖ καὶ λέγειν ἵν᾽ ἀσφαλές.” Similem sententiam ex Æschylo affert scholiasta Aristidis vol. III. p. 501, 17. Αἰσχύλος δὲ ἐν Προμηθεῖ δεσμώτῃ\n\nQuæ non leguntur in Prometheo vincto.",
             "play_title": "ΠΡΟΜΗΘΕΥΣ ΠΥΡΦΟΡΟΣ",
             "play_work": "prometheys_pyrphoros",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:prometheys_pyrphoros",
@@ -36049,7 +36049,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.propompoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -36362,7 +36362,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.proteys.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -36662,7 +36662,7 @@
             {
               "ref": "1",
               "source_id": "frag_ebc8dc4693-l1",
-              "text": "Ἐρωδιὸς γὰρ ὑψόθει ποτώμενος"
+              "text": "Ἐρωδιὸς γὰρ ὑψόθεν ποτώμενος"
             },
             {
               "ref": "2",
@@ -36919,7 +36919,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.psychagogoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -36946,7 +36946,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_ebc8dc4693-l1",
-                "text": "Ἐρωδιὸς γὰρ ὑψόθει ποτώμενος"
+                "text": "Ἐρωδιὸς γὰρ ὑψόθεν ποτώμενος"
               },
               {
                 "ref": "2",
@@ -37348,7 +37348,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.psychostasia.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -37703,7 +37703,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.salaminai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -38112,7 +38112,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.semele.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -38439,7 +38439,7 @@
             {
               "ref": "1",
               "source_id": "frag_e6b278dd33-l1",
-              "text": "Σοὶ δ᾽ οὐκ ἔνεστι κίκυς οὐδ᾽ αἱμόρρυτοι"
+              "text": "Σοὶ δ᾽ οὐκ ἔνεστι κῖκυς οὐδ’ αἱμόρρυτοι"
             },
             {
               "ref": "2",
@@ -38713,7 +38713,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.sisyphos.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -38936,7 +38936,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_e6b278dd33-l1",
-                "text": "Σοὶ δ᾽ οὐκ ἔνεστι κίκυς οὐδ᾽ αἱμόρρυτοι"
+                "text": "Σοὶ δ᾽ οὐκ ἔνεστι κῖκυς οὐδ’ αἱμόρρυτοι"
               },
               {
                 "ref": "2",
@@ -39308,7 +39308,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.sphigx.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -39583,7 +39583,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.telephos.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -39764,7 +39764,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.thalamopoioi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -40017,7 +40017,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.theoroi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -40294,7 +40294,7 @@
             "urn:cts:greekLit:tlg0085.threissai.nauck1889-grc1:83"
           ],
           "lines": [],
-          "context": "Scholiasta Sophoclis Ajac. v. 815.\n\nΜετάκειται ἡ σκηνὴ ἐπὶ ἐρήμου τινὸς χωρίου, ἔνθα ὁ Αἴας εὐτρεπίσας τὸ ξίφος ῥῆσίν τινα πρὸ τοῦ θανάτου προφέρεται, ἐπεὶ γελοῖον ἦν κωφὸν εἰσελθόντα περιπεσεῖν τῷ ξίφει. ἔστι δὲ τὰ τοιαῦτα παρὰ τοῖς παλαιοῖς σπάνια· εἰώθασι γὰρ τὰ πεπραγμένα δι᾽ ἀγγέλων ἀπαγγέλλειν. τί οὖν τὸ αἴτιον; φθάνει Αἰσχύλος ἐν Θρῄσσαις τὴν ἀναίρεσιν Αἴαντος δι᾽ ἀγγέλου ἀπαγγείλας. ἴσως οὖν καινοτομεῖν βουλόμενος (ὁ Σοφοκλῆς) καὶ μὴ κατακολουθεῖν τοῖς ἑτέρου τινὸς ὑπ᾽ ὄψιν ἔθηκε τὸ δρώμενον· ἢ μᾶλλον ἐκπλῆξαι βουλόμενος· εἰκῆ γὰρ κατηγορεῖν ἀνδρὸς παλαιοῦ οὐχ ὅσιον. Idem ad v. 833. Παραδεδομένου δὲ καθ' ἱστορίαν ὅτι κατὰ τὸ ἄλλο σῶμα ἄτρωτος ἦν ὁ Αἴας, κατὰ δὲ τὴν μασχάλην τρωτὸς, διὰ τὸ τὸν Ἡρακλέα τῇ λεοντῇ αὐτὸν σκεπάσαντα κατὰ τοῦτο τὸ μέρος ἀσκέπαστον ἐᾶσαι διὰ τὸν γωρυτὸν ὃν περιέκειτο. φησὶ δὲ περὶ αὐτοῦ Αἰσχύλος ὅτι καὶ τὸ ξίφος ἐκάμπτετο οὐδαμῆ ἐνδιδόντος τοῦ χρωτὸς τῇ σφαγῇ· τόξον ὡς τις ἐντείνων, πρὶν δή τις, φησὶ, παροῦσα δαίμων ἔδειξεν αὐτῷ κατὰ παῖον μέρος δεῖ χρήσασθαι τῇ σφαγῇ.",
+          "context": "Scholiasta Sophoclis Ajac. v. 815.\n\nΜετάκειται ἡ σκηνὴ ἐπὶ ἐρήμου τινὸς χωρίου, ἔνθα ὁ Αἴας εὐτρεπίσας τὸ ξίφος ῥῆσίν τινα πρὸ τοῦ θανάτου προφέρεται, ἐπεὶ γελοῖον ἦν κωφὸν εἰσελθόντα περιπεσεῖν τῷ ξίφει. ἔστι δὲ τὰ τοιαῦτα παρὰ τοῖς παλαιοῖς σπάνια· εἰώθασι γὰρ τὰ πεπραγμένα δι᾽ ἀγγέλων ἀπαγγέλλειν. τί οὖν τὸ αἴτιον; φθάνει Αἰσχύλος ἐν Θρῄσσαις τὴν ἀναίρεσιν Αἴαντος δι᾽ ἀγγέλου ἀπαγγείλας. ἴσως οὖν καινοτομεῖν βουλόμενος (ὁ Σοφοκλῆς) καὶ μὴ κατακολουθεῖν τοῖς ἑτέρου τινὸς ὑπ᾽ ὄψιν ἔθηκε τὸ δρώμενον· ἢ μᾶλλον ἐκπλῆξαι βουλόμενος· εἰκῆ γὰρ κατηγορεῖν ἀνδρὸς παλαιοῦ οὐχ ὅσιον. Idem ad v. 833. Παραδεδομένου δὲ καθ' ἱστορίαν ὅτι κατὰ τὸ ἄλλο σῶμα ἄτρωτος ἦν ὁ Αἴας, κατὰ δὲ τὴν μασχάλην τρωτὸς, διὰ τὸ τὸν Ἡρακλέα τῇ λεοντῇ αὐτὸν σκεπάσαντα κατὰ τοῦτο τὸ μέρος ἀσκέπαστον ἐᾶσαι διὰ τὸν γωρυτὸν ὃν περιέκειτο. φησὶ δὲ περὶ αὐτοῦ Αἰσχύλος ὅτι καὶ τὸ ξίφος ἐκάμπτετο οὐδαμῇ ἐνδιδόντος τοῦ χρωτὸς τῇ σφαγῇ· τόξον ὡς τις ἐντείνων, πρὶν δή τις, φησὶ, παροῦσα δαίμων ἔδειξεν αὐτῷ κατὰ παῖον μέρος δεῖ χρήσασθαι τῇ σφαγῇ.",
           "play_title": "ΘΡΗΙΣΣΑΙ",
           "play_work": "threissai",
           "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:threissai",
@@ -40370,7 +40370,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.threissai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -40469,7 +40469,7 @@
               "urn:cts:greekLit:tlg0085.threissai.nauck1889-grc1:83"
             ],
             "lines": [],
-            "context": "Scholiasta Sophoclis Ajac. v. 815.\n\nΜετάκειται ἡ σκηνὴ ἐπὶ ἐρήμου τινὸς χωρίου, ἔνθα ὁ Αἴας εὐτρεπίσας τὸ ξίφος ῥῆσίν τινα πρὸ τοῦ θανάτου προφέρεται, ἐπεὶ γελοῖον ἦν κωφὸν εἰσελθόντα περιπεσεῖν τῷ ξίφει. ἔστι δὲ τὰ τοιαῦτα παρὰ τοῖς παλαιοῖς σπάνια· εἰώθασι γὰρ τὰ πεπραγμένα δι᾽ ἀγγέλων ἀπαγγέλλειν. τί οὖν τὸ αἴτιον; φθάνει Αἰσχύλος ἐν Θρῄσσαις τὴν ἀναίρεσιν Αἴαντος δι᾽ ἀγγέλου ἀπαγγείλας. ἴσως οὖν καινοτομεῖν βουλόμενος (ὁ Σοφοκλῆς) καὶ μὴ κατακολουθεῖν τοῖς ἑτέρου τινὸς ὑπ᾽ ὄψιν ἔθηκε τὸ δρώμενον· ἢ μᾶλλον ἐκπλῆξαι βουλόμενος· εἰκῆ γὰρ κατηγορεῖν ἀνδρὸς παλαιοῦ οὐχ ὅσιον. Idem ad v. 833. Παραδεδομένου δὲ καθ' ἱστορίαν ὅτι κατὰ τὸ ἄλλο σῶμα ἄτρωτος ἦν ὁ Αἴας, κατὰ δὲ τὴν μασχάλην τρωτὸς, διὰ τὸ τὸν Ἡρακλέα τῇ λεοντῇ αὐτὸν σκεπάσαντα κατὰ τοῦτο τὸ μέρος ἀσκέπαστον ἐᾶσαι διὰ τὸν γωρυτὸν ὃν περιέκειτο. φησὶ δὲ περὶ αὐτοῦ Αἰσχύλος ὅτι καὶ τὸ ξίφος ἐκάμπτετο οὐδαμῆ ἐνδιδόντος τοῦ χρωτὸς τῇ σφαγῇ· τόξον ὡς τις ἐντείνων, πρὶν δή τις, φησὶ, παροῦσα δαίμων ἔδειξεν αὐτῷ κατὰ παῖον μέρος δεῖ χρήσασθαι τῇ σφαγῇ.",
+            "context": "Scholiasta Sophoclis Ajac. v. 815.\n\nΜετάκειται ἡ σκηνὴ ἐπὶ ἐρήμου τινὸς χωρίου, ἔνθα ὁ Αἴας εὐτρεπίσας τὸ ξίφος ῥῆσίν τινα πρὸ τοῦ θανάτου προφέρεται, ἐπεὶ γελοῖον ἦν κωφὸν εἰσελθόντα περιπεσεῖν τῷ ξίφει. ἔστι δὲ τὰ τοιαῦτα παρὰ τοῖς παλαιοῖς σπάνια· εἰώθασι γὰρ τὰ πεπραγμένα δι᾽ ἀγγέλων ἀπαγγέλλειν. τί οὖν τὸ αἴτιον; φθάνει Αἰσχύλος ἐν Θρῄσσαις τὴν ἀναίρεσιν Αἴαντος δι᾽ ἀγγέλου ἀπαγγείλας. ἴσως οὖν καινοτομεῖν βουλόμενος (ὁ Σοφοκλῆς) καὶ μὴ κατακολουθεῖν τοῖς ἑτέρου τινὸς ὑπ᾽ ὄψιν ἔθηκε τὸ δρώμενον· ἢ μᾶλλον ἐκπλῆξαι βουλόμενος· εἰκῆ γὰρ κατηγορεῖν ἀνδρὸς παλαιοῦ οὐχ ὅσιον. Idem ad v. 833. Παραδεδομένου δὲ καθ' ἱστορίαν ὅτι κατὰ τὸ ἄλλο σῶμα ἄτρωτος ἦν ὁ Αἴας, κατὰ δὲ τὴν μασχάλην τρωτὸς, διὰ τὸ τὸν Ἡρακλέα τῇ λεοντῇ αὐτὸν σκεπάσαντα κατὰ τοῦτο τὸ μέρος ἀσκέπαστον ἐᾶσαι διὰ τὸν γωρυτὸν ὃν περιέκειτο. φησὶ δὲ περὶ αὐτοῦ Αἰσχύλος ὅτι καὶ τὸ ξίφος ἐκάμπτετο οὐδαμῇ ἐνδιδόντος τοῦ χρωτὸς τῇ σφαγῇ· τόξον ὡς τις ἐντείνων, πρὶν δή τις, φησὶ, παροῦσα δαίμων ἔδειξεν αὐτῷ κατὰ παῖον μέρος δεῖ χρήσασθαι τῇ σφαγῇ.",
             "play_title": "ΘΡΗΙΣΣΑΙ",
             "play_work": "threissai",
             "play_urn": "urn:cite2:perseus:fragmentaryplays.v1:threissai",
@@ -40546,7 +40546,7 @@
             {
               "ref": "1",
               "source_id": "frag_cf03663084-l1",
-              "text": "Ἄδων ταῖς ἁγναῖς παρθένοις γαμηλίων"
+              "text": "Ἅδων ταῖς ἁγναῖς παρθένοις γαμηλιων"
             },
             {
               "ref": "2",
@@ -40763,7 +40763,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.toxotides.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -40788,7 +40788,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_cf03663084-l1",
-                "text": "Ἄδων ταῖς ἁγναῖς παρθένοις γαμηλίων"
+                "text": "Ἅδων ταῖς ἁγναῖς παρθένοις γαμηλιων"
               },
               {
                 "ref": "2",
@@ -41069,7 +41069,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.trophoi.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         }
       ],
@@ -41220,7 +41220,7 @@
             {
               "ref": "1",
               "source_id": "frag_09152bfe8f-l1",
-              "text": "* Ἅς οὔτε πέμφιξ ἡλίου προσδέρκεται"
+              "text": "Ἃς οὔτε πέμφιξ ἡλίου προσδέρκεται"
             },
             {
               "ref": "2",
@@ -41400,7 +41400,7 @@
         {
           "short_id": "dindorf1893-grc1",
           "edition_urn": "urn:cts:greekLit:tlg0085.xantriai.dindorf1893-grc1",
-          "label": "Greek (Dindorf, 1893; OCR draft)",
+          "label": "Greek (Dindorf, 1893; page-image reviewed)",
           "source": "/Users/gcrane/github/grcnewfragments/data/tlg0085"
         },
         {
@@ -41574,7 +41574,7 @@
               {
                 "ref": "1",
                 "source_id": "frag_09152bfe8f-l1",
-                "text": "* Ἅς οὔτε πέμφιξ ἡλίου προσδέρκεται"
+                "text": "Ἃς οὔτε πέμφιξ ἡλίου προσδέρκεται"
               },
               {
                 "ref": "2",
