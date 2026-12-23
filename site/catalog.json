@@ -6719,7 +6719,7 @@
             "1066-1076"
           ],
           "bytes": 10063872,
-          "sha256": "7bf82aa8aa4280f40f9e8dc9646f6d8db068a67457c203cc68da0cc65c4e65c3"
+          "sha256": "3d155902a59293270a4939ae8ee4b71fd41b6c9a98a163c0159a4897f3e74c0f"
         }
       ],
       "annotations": {
@@ -6754,7 +6754,7 @@
         {
           "short_id": "edprinc1518-grc1",
           "urn": "urn:cts:greekLit:tlg0085.tlg002.edprinc1518-grc1",
-          "label": "Greek (Editio princeps, 1518) (OCR draft)",
+          "label": "Greek (Editio princeps, 1518; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -7348,7 +7348,7 @@
             "1048-1084"
           ],
           "bytes": 11296768,
-          "sha256": "554d4508590bb6ba6b4a7332e7bda23f110b12f78229cd73321a27c2b5234b61"
+          "sha256": "a3e01227f18cd50d0b8b652396f4ab3b59667f7594e967df82376390e91dc409"
         }
       ],
       "annotations": {
@@ -7383,7 +7383,7 @@
         {
           "short_id": "edprinc1518-grc1",
           "urn": "urn:cts:greekLit:tlg0085.tlg004.edprinc1518-grc1",
-          "label": "Greek (Editio princeps, 1518) (OCR draft)",
+          "label": "Greek (Editio princeps, 1518; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -7701,8 +7701,8 @@
             "1617-1648",
             "1649-1673"
           ],
-          "bytes": 17367040,
-          "sha256": "a4e6a08d4a93c86d3d1b2926cb9ca633190b1c36f695e56a74ac4b1374fe4347"
+          "bytes": 17145856,
+          "sha256": "1e7cb558875638f084914f6acad8c434b8ec5b0223785899839e7ba81baa1239"
         }
       ],
       "annotations": {
@@ -7803,7 +7803,7 @@
         {
           "short_id": "west1990-grc2",
           "urn": "urn:cts:greekLit:tlg0085.tlg005.west1990-grc2",
-          "label": "Greek (M. West, 1990) (OCR draft)",
+          "label": "Greek (M. West, 1990; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -7964,14 +7964,6 @@
           "source_certainty": null,
           "source_note": null,
           "translation_of": null
-        },
-        {
-          "canonical_id": "tlg0085_tlg005_claudel_1896_translation",
-          "short_id": "claudel1896-fra1",
-          "urn": "urn:cts:greekLit:tlg0085.tlg005.claudel1896-fra1",
-          "label": "French (Paul Claudel, 1896; OCR, approximate alignment)",
-          "doc_type": "translation",
-          "text_class": "french-text"
         }
       ],
       "label": "Commentary (N. Wecklein, 1888; German; OCR draft)",
@@ -8073,8 +8065,8 @@
             "1051-1064",
             "1065-1076"
           ],
-          "bytes": 12099584,
-          "sha256": "0d0e194a309bc12fd2cf90f2f6379743cfadba6d92bb0194b7e3d61bdf8de0c0"
+          "bytes": 11939840,
+          "sha256": "8cb6b588c34c7e6e5d9f4e0346d46e21f006ba51fbde921b346af49ed0523e44"
         }
       ],
       "annotations": {
@@ -8175,7 +8167,7 @@
         {
           "short_id": "west1990-grc2",
           "urn": "urn:cts:greekLit:tlg0085.tlg006.west1990-grc2",
-          "label": "Greek (M. West, 1990) (OCR draft)",
+          "label": "Greek (M. West, 1990; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -8325,14 +8317,6 @@
           "source_certainty": null,
           "source_note": null,
           "translation_of": null
-        },
-        {
-          "canonical_id": "tlg0085_tlg006_claudel_1920_translation",
-          "short_id": "claudel1920-fra1",
-          "urn": "urn:cts:greekLit:tlg0085.tlg006.claudel1920-fra1",
-          "label": "French (Paul Claudel, 1920; OCR, approximate alignment)",
-          "doc_type": "translation",
-          "text_class": "french-text"
         }
       ],
       "label": "Commentary (N. Wecklein, 1888; German; OCR draft)",
@@ -8419,8 +8403,8 @@
             "1040-1043",
             "1044-1047"
           ],
-          "bytes": 15908864,
-          "sha256": "fbf97ee8629ac78269ab64b4b814dba11f7c82f539c1aba3ee517cad3387a585"
+          "bytes": 15798272,
+          "sha256": "f8c81aa797d129cee8c40a6246717a4e2b66bd04d6c3582e31d47df4e1ed6599"
         }
       ],
       "annotations": {
@@ -8532,7 +8516,7 @@
         {
           "short_id": "west1990-grc2",
           "urn": "urn:cts:greekLit:tlg0085.tlg007.west1990-grc2",
-          "label": "Greek (M. West, 1990) (OCR draft)",
+          "label": "Greek (M. West, 1990; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -8770,14 +8754,6 @@
           "source_certainty": null,
           "source_note": null,
           "translation_of": null
-        },
-        {
-          "canonical_id": "tlg0085_tlg007_claudel_1920_translation",
-          "short_id": "claudel1920-fra1",
-          "urn": "urn:cts:greekLit:tlg0085.tlg007.claudel1920-fra1",
-          "label": "French (Paul Claudel, 1920; OCR, approximate alignment)",
-          "doc_type": "translation",
-          "text_class": "french-text"
         }
       ],
       "label": "Commentary (Arthur Sidgwick, 1887) (OCR draft)",
