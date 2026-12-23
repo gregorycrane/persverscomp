@@ -6361,8 +6361,8 @@
             "1062-1067",
             "1068-1073"
           ],
-          "bytes": 11026432,
-          "sha256": "5203a4b50ff07ea7bcacc03750fdc133376fbc007126f94ac8154d0ae58778f3"
+          "bytes": 11407360,
+          "sha256": "9e212d5043e098df4294bdb83a4612eecda557d02e51ad7130128981dcbd7081"
         }
       ],
       "annotations": {
@@ -6453,6 +6453,17 @@
           "short_id": "wecklein1885-grc2",
           "urn": "urn:cts:greekLit:tlg0085.tlg001.wecklein1885-grc2",
           "label": "Greek (K. Wecklein, 1885) (OCR draft)",
+          "doc_type": "edition",
+          "text_class": "greek-text",
+          "source_version": null,
+          "source_certainty": null,
+          "source_note": null,
+          "translation_of": null
+        },
+        {
+          "short_id": "west1990-grc2",
+          "urn": "urn:cts:greekLit:tlg0085.tlg001.west1990-grc2",
+          "label": "Greek (M. West, 1990; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -6707,8 +6718,8 @@
             "1060-1065",
             "1066-1076"
           ],
-          "bytes": 9719808,
-          "sha256": "4420f1be2feeaca96a83b524b45fbbe32bd78f0b71e7f172de621802d319c25e"
+          "bytes": 10063872,
+          "sha256": "7bf82aa8aa4280f40f9e8dc9646f6d8db068a67457c203cc68da0cc65c4e65c3"
         }
       ],
       "annotations": {
@@ -6799,6 +6810,17 @@
           "short_id": "wecklein1885-grc2",
           "urn": "urn:cts:greekLit:tlg0085.tlg002.wecklein1885-grc2",
           "label": "Greek (K. Wecklein, 1885) (OCR draft)",
+          "doc_type": "edition",
+          "text_class": "greek-text",
+          "source_version": null,
+          "source_certainty": null,
+          "source_note": null,
+          "translation_of": null
+        },
+        {
+          "short_id": "west1990-grc2",
+          "urn": "urn:cts:greekLit:tlg0085.tlg002.west1990-grc2",
+          "label": "Greek (M. West, 1990; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -6999,8 +7021,8 @@
             "1040-1079",
             "1080-1093"
           ],
-          "bytes": 12595200,
-          "sha256": "36d437f23552382007e5082560b48ae71506472dec758636b05051fe44f414bf"
+          "bytes": 12939264,
+          "sha256": "6ce002f4efdf8093ddd629873a6cbe5a5d66bd82ec751079cdd6bbba6259e725"
         }
       ],
       "annotations": {
@@ -7091,6 +7113,17 @@
           "short_id": "wecklein1885-grc2",
           "urn": "urn:cts:greekLit:tlg0085.tlg003.wecklein1885-grc2",
           "label": "Greek (K. Wecklein, 1885) (OCR draft)",
+          "doc_type": "edition",
+          "text_class": "greek-text",
+          "source_version": null,
+          "source_certainty": null,
+          "source_note": null,
+          "translation_of": null
+        },
+        {
+          "short_id": "west1990-grc2",
+          "urn": "urn:cts:greekLit:tlg0085.tlg003.west1990-grc2",
+          "label": "Greek (M. West, 1990; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
@@ -7314,8 +7347,8 @@
             "1032-1047",
             "1048-1084"
           ],
-          "bytes": 10924032,
-          "sha256": "f0ae70bf4fffe1462e6acaa521b7eb9b40b0f549a2b34dfdc89aaabdec91aa66"
+          "bytes": 11296768,
+          "sha256": "554d4508590bb6ba6b4a7332e7bda23f110b12f78229cd73321a27c2b5234b61"
         }
       ],
       "annotations": {
@@ -7406,6 +7439,17 @@
           "short_id": "wecklein1885-grc2",
           "urn": "urn:cts:greekLit:tlg0085.tlg004.wecklein1885-grc2",
           "label": "Greek (K. Wecklein, 1885) (OCR draft)",
+          "doc_type": "edition",
+          "text_class": "greek-text",
+          "source_version": null,
+          "source_certainty": null,
+          "source_note": null,
+          "translation_of": null
+        },
+        {
+          "short_id": "west1990-grc2",
+          "urn": "urn:cts:greekLit:tlg0085.tlg004.west1990-grc2",
+          "label": "Greek (M. West, 1990; page-image reviewed)",
           "doc_type": "edition",
           "text_class": "greek-text",
           "source_version": null,
