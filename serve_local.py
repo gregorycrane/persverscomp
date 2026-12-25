@@ -93,7 +93,10 @@ def main():
     parser.add_argument("--port", type=int, default=8001)
     parser.add_argument("--bind", default="127.0.0.1")
     args = parser.parse_args()
-    root = Path(__file__).resolve().parent
+    # Python 3.8's SimpleHTTPRequestHandler appends string path separators;
+    # passing a Path works for files but crashes on directory requests such
+    # as GET /. Normalize once so both old and current Python releases work.
+    root = str(Path(__file__).resolve().parent)
     handler = partial(ViewerHandler, directory=root)
     server = ThreadingHTTPServer((args.bind, args.port), handler)
     print(f"Perseus Multitext Viewer: http://localhost:{args.port}/")
