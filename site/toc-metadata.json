@@ -11125,6 +11125,14 @@
       "counted_edition": "J. W. Basore",
       "count_method": "visible text"
     },
+    "phi1017.phi013": {
+      "record_type": "complete_work",
+      "surviving_play": false,
+      "word_count": 45716,
+      "counted_version": "perseus-lat2",
+      "counted_edition": "J. W. Basore",
+      "count_method": "visible text"
+    },
     "tlg0006.aigeys": {
       "record_type": "fragmentary_play",
       "editions": [

@@ -139114,7 +139114,7 @@
       "2"
      ],
      "bytes": 344064,
-     "sha256": "4f68f5fde88e71925e4d872ccf5e7017ba7259a9a73d882ac5fdec4d63f021c8"
+     "sha256": "77f71d3c2d8a077ee59045ac406469897f02f3c482ecf33254de89b1aa607f3b"
     }
    ],
    "annotations": {
@@ -139142,8 +139142,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139185,7 +139185,7 @@
       "20"
      ],
      "bytes": 274432,
-     "sha256": "cd85e7bb4f478b634a38d2ad0ea19c093523085165b7bf63f0bed93827ebf412"
+     "sha256": "c2bf77c3d1a3aea872004faa2e22d6f5f077f32577a7a740da166c93979ca980"
     }
    ],
    "annotations": {
@@ -139213,8 +139213,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139256,7 +139256,7 @@
       "20"
      ],
      "bytes": 286720,
-     "sha256": "df22d664701cf9e0bf872d0c4c6f2ada010983053e11dcf307130be04976fa86"
+     "sha256": "0cdf35f1ae4ad3a0c8e6d76306ac8db8a25f7fa2c8e5b0eb7abff98622d9242c"
     }
    ],
    "annotations": {
@@ -139284,8 +139284,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139333,7 +139333,7 @@
       "26"
      ],
      "bytes": 344064,
-     "sha256": "59d4ef3b4efdcc2440c8bdb4bc93d8cc54a3980cee044a3e873ae3c87d1f9bf9"
+     "sha256": "25eab9b7c64127f5917c313283e25ab729a7323baeeddb373e658c1a565721e2"
     }
    ],
    "annotations": {
@@ -139361,8 +139361,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139402,7 +139402,7 @@
       "18"
      ],
      "bytes": 253952,
-     "sha256": "12035a08799ae5a3d6c5df1076fdc8a121e0316c5410285f62801864663dd64b"
+     "sha256": "74b61f6cda2af50f5ecc6a2818642aeb0db0064e02d793d9df747661ec2f5f9c"
     }
    ],
    "annotations": {
@@ -139430,8 +139430,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139472,7 +139472,7 @@
       "19"
      ],
      "bytes": 225280,
-     "sha256": "523177e6919c69bc51fa27245c946cc743da2a820a708424a6fe36607d1e4fef"
+     "sha256": "3a95b98fee6b844c684edd4d0dffe82661d7ffb94703d326bb304d3146a48a7c"
     }
    ],
    "annotations": {
@@ -139500,8 +139500,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139526,7 +139526,7 @@
       "3"
      ],
      "bytes": 847872,
-     "sha256": "a85ef790cd13edc9d96836443c7bba4c66e98ac3bc92d21bbdafb66cdfcc5352"
+     "sha256": "50ad5642d8c31e501a1009d064d18df487ae88b2a456727eeabf2e6aabfe9606"
     }
    ],
    "annotations": {
@@ -139554,8 +139554,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139585,7 +139585,7 @@
       "8"
      ],
      "bytes": 143360,
-     "sha256": "18538ed24c03b4148fbd6f04a43e839219d05704e54671e08c083469d4764a4c"
+     "sha256": "564fe98b128fde12eab93acb1db21f65abfe17d8d5ccd2af448cf8608dbac087"
     }
    ],
    "annotations": {
@@ -139613,8 +139613,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139642,7 +139642,7 @@
       "6"
      ],
      "bytes": 200704,
-     "sha256": "ee191e1226498bb0c8e8f9cd1dcc0dd5bb3df538d8950439ed55f67e85657a32"
+     "sha256": "15062f659584bc1b6b5ab0af560bfab94ce98766f06a1bf5b2e5d07e5ac07d3f"
     }
    ],
    "annotations": {
@@ -139670,8 +139670,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139710,7 +139710,7 @@
       "17"
      ],
      "bytes": 315392,
-     "sha256": "73c47d455bcad58d088db0d84194eeb94986828dbff4a464d48efd1baa56b5c4"
+     "sha256": "203eb943608f6f43432e4277aee8aa582133c6f07cfcae0b9b0590dbcb038176"
     }
    ],
    "annotations": {
@@ -139738,8 +139738,8 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
@@ -139789,7 +139789,7 @@
       "28"
      ],
      "bytes": 299008,
-     "sha256": "ad2487a054cd07d1b2b2a6a626a8df39a4fcf911fe45f7cc717a95fe14767241"
+     "sha256": "c3e75566e5d4b3421f4eb0ebeb775b6bdaabe38eecb02cb5bfac62e1426a8c0b"
     }
    ],
    "annotations": {
@@ -139817,13 +139817,71 @@
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "Section boundaries were aligned directly to the canonical Latin edition.",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not an identification of Aubrey Stewart's historical source text; the 1889 volume does not explicitly name a single base edition.",
      "translation_of": null
     }
    ],
    "label": "De Vita Beata / Of a Happy Life",
    "title": "De Vita Beata / Of a Happy Life",
+   "unit_labels": {
+    "book": "Book",
+    "chapter": "Chapter",
+    "section": "Section"
+   }
+  },
+  "phi1017.phi013": {
+   "textgroup": "phi1017",
+   "work": "phi013",
+   "parts": [
+    {
+     "part": 1,
+     "file": "phi1017.phi013.part1.db",
+     "books": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "bytes": 1482752,
+     "sha256": "038e729d505947e633b5d19309d4c19dd49539dbd426a4e827e488b459b17ee1"
+    }
+   ],
+   "annotations": {
+    "treebanks": 0,
+    "alignments": 0,
+    "commentaries": 0,
+    "metrical_lines": 0
+   },
+   "versions": [
+    {
+     "short_id": "perseus-lat2",
+     "urn": "urn:cts:latinLit:phi1017.phi013.perseus-lat2",
+     "label": "Latin (J. W. Basore, 1935)",
+     "doc_type": "edition",
+     "text_class": "latin-text",
+     "source_version": null,
+     "source_certainty": null,
+     "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "aubrey1887-eng1",
+     "urn": "urn:cts:latinLit:phi1017.phi013.aubrey1887-eng1",
+     "label": "English (Aubrey Stewart, 1887; 1912 reprint; reviewed)",
+     "doc_type": "translation",
+     "text_class": "english-text",
+     "source_version": "perseus-lat2",
+     "source_certainty": "alignment_reference",
+     "source_note": "Section boundaries were aligned directly to this canonical Latin edition for parallel display. It is an alignment reference, not Stewart's historical source text; Stewart states that his translation followed Gertz's Berlin 1876 edition.",
+     "translation_of": null
+    }
+   ],
+   "label": "De Beneficiis / On Benefits",
+   "title": "De Beneficiis / On Benefits",
    "unit_labels": {
     "book": "Book",
     "chapter": "Chapter",
