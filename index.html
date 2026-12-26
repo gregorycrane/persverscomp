@@ -1907,6 +1907,16 @@ window.PMVFragmentCollections = (() => {
     String(shortId||'').split('-').forEach(part=>{const code=part.replace(/\d+$/,'').toLowerCase();if(/^[a-z]{2,4}$/.test(code)&&code!=='tb')found=code;});
     return found;
   }
+  function canonicalAuthorId(catalog,textgroup) {
+    return (catalog.author_aliases||{})[textgroup]||textgroup;
+  }
+  function authorName(catalog,textgroup) {
+    const canonical=canonicalAuthorId(catalog,textgroup);
+    return (catalog.authors||{})[canonical]||(catalog.authors||{})[textgroup]||canonical;
+  }
+  function workMatchesAuthor(catalog,work,author) {
+    return !author||canonicalAuthorId(catalog,work.textgroup)===canonicalAuthorId(catalog,author);
+  }
   function resourceMeta(w) {
     const counts={edition:0,translation:0,commentary:0,scholia:0}, treebanks={};
     const versions=w.versions||[];
@@ -1951,8 +1961,9 @@ window.PMVFragmentCollections = (() => {
     const p=new URLSearchParams(location.search), raw=p.get('w')||'';
     const globalLibrary=p.has('browse');
     const workTextgroup=raw ? (raw.startsWith('urn:cts:') ? raw.split(':')[3].split('.')[0] : raw.split('.')[0]) : null;
-    const tg=globalLibrary ? null : p.get('author') || workTextgroup || (p.has('collection')||p.has('fragment')||p.has('allworks')?'tlg0085':null);
-    const author=tg&&((catalog.authors||{})[tg]||tg);
+    const rawTg=globalLibrary ? null : p.get('author') || workTextgroup || (p.has('collection')||p.has('fragment')||p.has('allworks')?'tlg0085':null);
+    const tg=rawTg&&canonicalAuthorId(catalog,rawTg);
+    const author=tg&&authorName(catalog,tg);
     const nav=document.createElement('nav');nav.className='fc-browse-nav';nav.setAttribute('aria-label','Browse the library');
     const links=[['Languages',{home:'languages'}]];
     const greekContext=(tg&&tg.startsWith('tlg'))||p.get('language')==='greek'||p.has('genre');
@@ -1977,10 +1988,11 @@ window.PMVFragmentCollections = (() => {
   }
   function renderLibrary(root,catalog,params) {
     const author=params.get('author'), genre=params.get('genre'), language=params.get('language'), scope=params.get('scope');
-    const authorName=author&&((catalog.authors||{})[author]||author);
-    const title=genre ? genreNames[genre] : author ? (scope==='surviving'?'Surviving works of ':scope==='fragments'?'Fragments of ':'All works of ')+authorName : language ? languageNames[language] : 'All works';
-    const standard=Object.entries(catalog.works).filter(([id,w])=>scope!=='fragments'&&!w.experimental_fragment && (!author||w.textgroup===author) && (!language||workHasLanguage(w,language)) && (!genre||inGenre(id,w,genre))).map(([id,w])=>({...w,id,author:(catalog.authors||{})[w.textgroup]||w.textgroup}));
-    const catalogFragments=Object.entries(catalog.works).filter(([id,w])=>w.experimental_fragment && !w.fragment_corpus && w.textgroup!=='tlg0085' && w.textgroup!=='tlg0011' && w.textgroup!=='tlg0006' && w.textgroup!=='tlg0019' && (!author||w.textgroup===author) && (!language||language==='greek') && (!genre||genre==='greek-drama')).map(([id,w])=>({...w,id,author:(catalog.authors||{})[w.textgroup]||w.textgroup}));
+    const canonicalAuthor=author&&canonicalAuthorId(catalog,author);
+    const authorLabel=canonicalAuthor&&authorName(catalog,canonicalAuthor);
+    const title=genre ? genreNames[genre] : canonicalAuthor ? (scope==='surviving'?'Surviving works of ':scope==='fragments'?'Fragments of ':'All works of ')+authorLabel : language ? languageNames[language] : 'All works';
+    const standard=Object.entries(catalog.works).filter(([id,w])=>scope!=='fragments'&&!w.experimental_fragment && workMatchesAuthor(catalog,w,canonicalAuthor) && (!language||workHasLanguage(w,language)) && (!genre||inGenre(id,w,genre))).map(([id,w])=>({...w,id,author:authorName(catalog,w.textgroup)}));
+    const catalogFragments=Object.entries(catalog.works).filter(([id,w])=>w.experimental_fragment && !w.fragment_corpus && w.textgroup!=='tlg0085' && w.textgroup!=='tlg0011' && w.textgroup!=='tlg0006' && w.textgroup!=='tlg0019' && workMatchesAuthor(catalog,w,canonicalAuthor) && (!language||language==='greek') && (!genre||genre==='greek-drama')).map(([id,w])=>({...w,id,author:authorName(catalog,w.textgroup)}));
     const includeFragments=scope!=='surviving'&&(!author||author==='tlg0085')&&(!language||language==='greek')&&(!genre||genre==='greek-drama');
     const fragments=includeFragments ? Object.values(data.works).map(w=>{
       const versions=w.versions||[], first=versions[0];
@@ -3409,13 +3421,15 @@ let activeWorkKey = "tlg0003.tlg001";
 
     function buildWorkPickerFromCatalog(catalog) {
         const works = catalog.works || {};
+        const authorAliases = catalog.author_aliases || {};
+        const canonicalAuthorId = tg => authorAliases[tg] || tg;
         const root = document.getElementById("splash-view-root");
         if (!root) return;
 
         // Group work keys by author (textgroup).
         const byAuthor = {};
         for (const wk of Object.keys(works)) {
-            const tg = works[wk].textgroup || wk.split(".")[0];
+            const tg = canonicalAuthorId(works[wk].textgroup || wk.split(".")[0]);
             (byAuthor[tg] = byAuthor[tg] || []).push(wk);
         }
 
@@ -4409,14 +4423,16 @@ function initializeRoutingFromURL() {
         // catalog doesn't have an entry (e.g. a work added without a title),
         // so this never regresses to blank on stale/incomplete catalog data.
         const _labelWorkKey = payload.textgroup + "." + payload.work;
-        const _authorName = (CATALOG && CATALOG.authors && CATALOG.authors[payload.textgroup])
+        const _canonicalAuthor = (CATALOG && CATALOG.author_aliases && CATALOG.author_aliases[payload.textgroup])
             || payload.textgroup;
+        const _authorName = (CATALOG && CATALOG.authors && CATALOG.authors[_canonicalAuthor])
+            || _canonicalAuthor;
         const _workTitle = (CATALOG && CATALOG.works && CATALOG.works[_labelWorkKey]
             && CATALOG.works[_labelWorkKey].title) || payload.work;
         const _workAnchor = "work-" + _labelWorkKey.replace(/[^A-Za-z0-9_-]+/g, "-");
         const _authorUrl = new URL(window.location.pathname, window.location.origin);
         _authorUrl.searchParams.set("collections", "1");
-        _authorUrl.searchParams.set("author", payload.textgroup);
+        _authorUrl.searchParams.set("author", _canonicalAuthor);
         const _authorHref = _authorUrl.pathname + _authorUrl.search;
         const _contextLabel = document.getElementById("frame-context-label");
         const _authorLink = document.createElement("a");

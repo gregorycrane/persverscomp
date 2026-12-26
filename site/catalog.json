@@ -139890,6 +139890,7 @@
   }
  },
  "authors": {
+  "phi1017": "Lucius Annaeus Seneca the Younger",
   "phi1348": "Suetonius",
   "phi0620": "Propertius",
   "ariosto": "Ludovico Ariosto",
@@ -140246,5 +140247,8 @@
   "hrr2a100": "KVBELLII BLANDI",
   "hrr2a101": "AEMILII SVRAE",
   "hrr2a102": "VALENTIS"
+ },
+ "author_aliases": {
+  "stoa0255": "phi1017"
  }
 }

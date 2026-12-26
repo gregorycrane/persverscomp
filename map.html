@@ -660,7 +660,9 @@
         try {
             const catalog = await loadCatalog();
             const meta = (catalog.works || {})[workKey];
-            const author = meta ? (catalog.authors || {})[meta.textgroup] : null;
+            const rawAuthor = meta ? meta.textgroup : null;
+            const canonicalAuthor = rawAuthor ? (catalog.author_aliases || {})[rawAuthor] || rawAuthor : null;
+            const author = canonicalAuthor ? (catalog.authors || {})[canonicalAuthor] || canonicalAuthor : null;
             const title = meta ? meta.title : null;
             if (author && title) displayName = `${author}, ${title}`;
             else if (title) displayName = title;

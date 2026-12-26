@@ -51,6 +51,11 @@ EXTANT_DRAMA = {
 }
 
 
+def canonical_author_id(catalog: dict, textgroup: str) -> str:
+    """Return the display/grouping author without changing CTS work IDs."""
+    return catalog.get("author_aliases", {}).get(textgroup, textgroup)
+
+
 class VisibleText(HTMLParser):
     """Extract text while excluding line numbers, notes, and apparatus."""
 
@@ -292,7 +297,7 @@ def complete_work_metadata(site: Path, catalog: dict) -> tuple[dict, dict]:
         if result:
             works[work_key] = result
         if work_key in EXTANT_DRAMA:
-            textgroup = work.get("textgroup")
+            textgroup = canonical_author_id(catalog, work.get("textgroup"))
             surviving_by_author[textgroup] = surviving_by_author.get(textgroup, 0) + 1
     return works, surviving_by_author
 
