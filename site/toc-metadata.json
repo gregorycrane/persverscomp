@@ -11133,6 +11133,14 @@
       "counted_edition": "J. W. Basore",
       "count_method": "visible text"
     },
+    "phi1017.phi015": {
+      "record_type": "complete_work",
+      "surviving_play": false,
+      "word_count": 121112,
+      "counted_version": "perseus-lat2",
+      "counted_edition": "R. M. Gummere",
+      "count_method": "visible text"
+    },
     "tlg0006.aigeys": {
       "record_type": "fragmentary_play",
       "editions": [

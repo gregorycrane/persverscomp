@@ -6361,8 +6361,8 @@
       "1062-1067",
       "1068-1073"
      ],
-     "bytes": 11431936,
-     "sha256": "133b3bea76c258b610f682661403930ede6e867352b1cdf8846104de4bd27d1a"
+     "bytes": 11476992,
+     "sha256": "a4afb8402f65deb3b77d4bcd8dddb9556d5b5267831ff8a4207b846df89583cc"
     }
    ],
    "annotations": {
@@ -6439,9 +6439,9 @@
      "translation_of": null
     },
     {
-     "short_id": "wilam14-grc2",
-     "urn": "urn:cts:greekLit:tlg0085.tlg001.wilam14-grc2",
-     "label": "Greek (U. von Wilamowitz, 1914) (OCR draft)",
+     "short_id": "wilam1914-grc2",
+     "urn": "urn:cts:greekLit:tlg0085.tlg001.wilam1914-grc2",
+     "label": "Greek (U. von Wilamowitz, 1914; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -6491,6 +6491,17 @@
      "source_version": "hermann1852-grc2",
      "source_certainty": "inferred_same_publication",
      "source_note": "Creator and publication year match the registered source edition; verify against the original volume when available.",
+     "translation_of": null
+    },
+    {
+     "short_id": "wilam1914-appcrit-lat1",
+     "urn": "urn:cts:greekLit:tlg0085.tlg001.wilam1914-appcrit-lat1",
+     "label": "Textual notes (U. von Wilamowitz, 1914; Latin and Greek; page-image reviewed)",
+     "doc_type": "appcrit",
+     "text_class": "commentary-text",
+     "source_version": "wilam1914-grc2",
+     "source_certainty": "inferred_same_publication",
+     "source_note": "The textual notes and Greek text were transcribed from the same 1914 Wilamowitz edition and reviewed against its page images.",
      "translation_of": null
     },
     {
@@ -139887,12 +139898,80 @@
     "chapter": "Chapter",
     "section": "Section"
    }
+  },
+  "phi1017.phi015": {
+   "textgroup": "phi1017",
+   "work": "phi015",
+   "parts": [
+    {
+     "part": 1,
+     "file": "phi1017.phi015.part1.db",
+     "books": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "14",
+      "15",
+      "16",
+      "19",
+      "20",
+      "11_13",
+      "17_18"
+     ],
+     "bytes": 2592768,
+     "sha256": "b6f6b64c182e9d60ba2ff2a56bc53721735f6316075b17289b45dc2240c074ad"
+    }
+   ],
+   "annotations": {
+    "treebanks": 0,
+    "alignments": 0,
+    "commentaries": 0,
+    "metrical_lines": 0
+   },
+   "versions": [
+    {
+     "short_id": "perseus-lat2",
+     "urn": "urn:cts:latinLit:phi1017.phi015.perseus-lat2",
+     "label": "Latin (R. M. Gummere, 1917-1925)",
+     "doc_type": "edition",
+     "text_class": "latin-text",
+     "source_version": null,
+     "source_certainty": null,
+     "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "gummere1917-eng1",
+     "urn": "urn:cts:latinLit:phi1017.phi015.gummere1917-eng1",
+     "label": "English (R. M. Gummere, volume I, 1917; corrected digital transcription)",
+     "doc_type": "translation",
+     "text_class": "english-text",
+     "source_version": "perseus-lat2",
+     "source_certainty": "explicit",
+     "source_note": "The Latin text and English translation were printed on facing pages in Gummere's bilingual Loeb volume. This installation contains English letters 1-65 and aligns all 725 numbered sections directly to the corresponding canonical Latin hierarchy.",
+     "translation_of": null
+    }
+   ],
+   "label": "Ad Lucilium Epistulae Morales / Moral Letters to Lucilius",
+   "title": "Ad Lucilium Epistulae Morales / Moral Letters to Lucilius",
+   "unit_labels": {
+    "book": "Book",
+    "chapter": "Letter",
+    "section": "Section"
+   }
   }
  },
  "authors": {
-  "phi1017": "Lucius Annaeus Seneca the Younger",
   "phi1348": "Suetonius",
   "phi0620": "Propertius",
+  "phi1017": "Lucius Annaeus Seneca the Younger",
   "ariosto": "Ludovico Ariosto",
   "boeckh1858": "August Boeckh",
   "ferdowsi": "Ferdowsi",
