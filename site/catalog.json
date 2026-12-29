@@ -7358,8 +7358,8 @@
       "1032-1047",
       "1048-1084"
      ],
-     "bytes": 11431936,
-     "sha256": "e9b321a93ef2b2937e01b0655ab6b907dad7e3309754ebc6874b45f533b7ef64"
+     "bytes": 11550720,
+     "sha256": "5921d9f589b4240667603dc2cc10f6b2428456549776751fa7a7fb7f65e355ac"
     }
    ],
    "annotations": {
@@ -7436,9 +7436,9 @@
      "translation_of": null
     },
     {
-     "short_id": "wilam14-grc2",
-     "urn": "urn:cts:greekLit:tlg0085.tlg004.wilam14-grc2",
-     "label": "Greek (U. von Wilamowitz, 1914) (OCR draft)",
+     "short_id": "wilam1914-grc2",
+     "urn": "urn:cts:greekLit:tlg0085.tlg004.wilam1914-grc2",
+     "label": "Greek (U. von Wilamowitz, 1914; page-image reviewed)",
      "doc_type": "edition",
      "text_class": "greek-text",
      "source_version": null,
@@ -7466,6 +7466,17 @@
      "source_version": null,
      "source_certainty": null,
      "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "wilam1914-appcrit-lat1",
+     "urn": "urn:cts:greekLit:tlg0085.tlg004.wilam1914-appcrit-lat1",
+     "label": "Textual notes (U. von Wilamowitz, 1914; Latin and Greek; page-image reviewed)",
+     "doc_type": "appcrit",
+     "text_class": "commentary-text",
+     "source_version": "wilam1914-grc2",
+     "source_certainty": "inferred_same_publication",
+     "source_note": "The textual notes and Greek text were transcribed from the same 1914 Wilamowitz edition and reviewed against its page images.",
      "translation_of": null
     },
     {
@@ -139925,8 +139936,8 @@
       "11_13",
       "17_18"
      ],
-     "bytes": 2592768,
-     "sha256": "b6f6b64c182e9d60ba2ff2a56bc53721735f6316075b17289b45dc2240c074ad"
+     "bytes": 4468736,
+     "sha256": "866e5e0838ff29311381f4d85925adc3f681b36201a744689a5537ca920ddd09"
     }
    ],
    "annotations": {
@@ -139948,14 +139959,14 @@
      "translation_of": null
     },
     {
-     "short_id": "gummere1917-eng1",
-     "urn": "urn:cts:latinLit:phi1017.phi015.gummere1917-eng1",
-     "label": "English (R. M. Gummere, volume I, 1917; corrected digital transcription)",
+     "short_id": "gummere1917to1925-eng1",
+     "urn": "urn:cts:latinLit:phi1017.phi015.gummere1917to1925-eng1",
+     "label": "English (R. M. Gummere, volumes I–III, 1917–1925; reviewed)",
      "doc_type": "translation",
      "text_class": "english-text",
      "source_version": "perseus-lat2",
-     "source_certainty": "explicit",
-     "source_note": "The Latin text and English translation were printed on facing pages in Gummere's bilingual Loeb volume. This installation contains English letters 1-65 and aligns all 725 numbered sections directly to the corresponding canonical Latin hierarchy.",
+     "source_certainty": "aligned_by_citation",
+     "source_note": "Complete letters 1–124 and all 2141 numbered sections. The canonical Latin supplies citation and section alignment, not a claim about the historical source edition of Gummere’s English. The combined TEI retains volume milestones, printed page breaks for volumes II–III, and English explanatory notes.",
      "translation_of": null
     }
    ],
