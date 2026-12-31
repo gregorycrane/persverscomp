@@ -139936,8 +139936,8 @@
       "11_13",
       "17_18"
      ],
-     "bytes": 4476928,
-     "sha256": "6b41935250a205abef4b8305c07569ce1a019403d8da42296ca56bbc6c61eaa9"
+     "bytes": 6410240,
+     "sha256": "b7ae020b991c3451a0aa3f9bf0da25debd682008cb69af23613203e0c68682ee"
     }
    ],
    "annotations": {
@@ -139968,6 +139968,17 @@
      "source_certainty": "aligned_by_citation",
      "source_note": "Complete letters 1–124 and all 2141 numbered sections. The canonical Latin supplies citation and section alignment, not a claim about the historical source edition of Gummere’s English. The combined TEI retains volume milestones, printed page breaks for volumes II–III, and English explanatory notes.",
      "translation_of": null
+    },
+    {
+     "short_id": "morell1786_eng1",
+     "urn": "urn:cts:latinLit:phi1017.phi015.morell1786_eng1",
+     "label": "English (Thomas Morell, 1786, volume I; provisional)",
+     "doc_type": "translation",
+     "text_class": "english-text",
+     "source_version": "perseus-lat2",
+     "source_certainty": "aligned_by_citation",
+     "source_note": "Letters 1–75 and all 958 numbered sections. Section boundaries follow the canonical Latin; three are marked low confidence. The transcription and note audit are provisional.",
+     "translation_of": null
     }
    ],
    "label": "Ad Lucilium Epistulae Morales / Moral Letters to Lucilius",
@@ -139976,6 +139987,156 @@
     "book": "Book",
     "chapter": "Letter",
     "section": "Section"
+   }
+  },
+  "phi1276.phi001": {
+   "textgroup": "phi1276",
+   "work": "phi001",
+   "parts": [
+    {
+     "part": 1,
+     "file": "phi1276.phi001.part1.db",
+     "books": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "bytes": 2662400,
+     "sha256": "6f390e3dae98d46918124254ad74ec1c69dcd32dd558303b514a2c2f7f22dac4"
+    }
+   ],
+   "annotations": {
+    "treebanks": 0,
+    "alignments": 0,
+    "commentaries": 0,
+    "metrical_lines": 0
+   },
+   "versions": [
+    {
+     "short_id": "perseus-lat2",
+     "urn": "urn:cts:latinLit:phi1276.phi001.perseus-lat2",
+     "label": "Latin (Perseus canonical edition)",
+     "doc_type": "edition",
+     "text_class": "latin-text",
+     "source_version": null,
+     "source_certainty": null,
+     "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "ramsay1918-lat1",
+     "urn": "urn:cts:latinLit:phi1276.phi001.ramsay1918-lat1",
+     "label": "Latin (edited by G. G. Ramsay, Loeb 1918; reviewed)",
+     "doc_type": "edition",
+     "text_class": "latin-text",
+     "source_version": null,
+     "source_certainty": null,
+     "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "ramsay1918-eng1",
+     "urn": "urn:cts:latinLit:phi1276.phi001.ramsay1918-eng1",
+     "label": "English (G. G. Ramsay, Loeb 1918; reviewed)",
+     "doc_type": "translation",
+     "text_class": "english-text",
+     "source_version": "ramsay1918-lat1",
+     "source_certainty": "aligned_by_citation",
+     "source_note": "Printed English line labels define shared card divisions; individual paragraph and sentence alignments remain for a later pass. The canonical Perseus Latin remains a separate edition.",
+     "translation_of": null
+    }
+   ],
+   "label": "Saturae / Satires",
+   "title": "Saturae / Satires",
+   "unit_labels": {
+    "book": "Satire",
+    "chapter": "Lines",
+    "section": "Passage"
+   }
+  },
+  "phi0969.phi001": {
+   "textgroup": "phi0969",
+   "work": "phi001",
+   "parts": [
+    {
+     "part": 1,
+     "file": "phi0969.phi001.part1.db",
+     "books": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "pr"
+     ],
+     "bytes": 675840,
+     "sha256": "74e467e83b5ee355f6dbd3c664bc2fe76fc9cc175f22eb19b35b28b1fb96e9ad"
+    }
+   ],
+   "annotations": {
+    "treebanks": 0,
+    "alignments": 0,
+    "commentaries": 0,
+    "metrical_lines": 0
+   },
+   "versions": [
+    {
+     "short_id": "perseus-lat2",
+     "urn": "urn:cts:latinLit:phi0969.phi001.perseus-lat2",
+     "label": "Latin (Perseus canonical edition)",
+     "doc_type": "edition",
+     "text_class": "latin-text",
+     "source_version": null,
+     "source_certainty": null,
+     "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "ramsay1918-lat1",
+     "urn": "urn:cts:latinLit:phi0969.phi001.ramsay1918-lat1",
+     "label": "Latin (edited by G. G. Ramsay, Loeb 1918; reviewed)",
+     "doc_type": "edition",
+     "text_class": "latin-text",
+     "source_version": null,
+     "source_certainty": null,
+     "source_note": null,
+     "translation_of": null
+    },
+    {
+     "short_id": "ramsay1918-eng1",
+     "urn": "urn:cts:latinLit:phi0969.phi001.ramsay1918-eng1",
+     "label": "English (G. G. Ramsay, Loeb 1918; reviewed)",
+     "doc_type": "translation",
+     "text_class": "english-text",
+     "source_version": "ramsay1918-lat1",
+     "source_certainty": "aligned_by_citation",
+     "source_note": "Printed English line labels define shared card divisions; individual paragraph and sentence alignments remain for a later pass. The canonical Perseus Latin remains a separate edition.",
+     "translation_of": null
+    }
+   ],
+   "label": "Saturae / Satires",
+   "title": "Saturae / Satires",
+   "unit_labels": {
+    "book": "Satire",
+    "chapter": "Lines",
+    "section": "Passage"
+   },
+   "book_titles": {
+    "pr": "Prologue"
    }
   }
  },
@@ -140336,7 +140497,9 @@
   "hrr2a099": "BRVTTII HISTORIAE",
   "hrr2a100": "KVBELLII BLANDI",
   "hrr2a101": "AEMILII SVRAE",
-  "hrr2a102": "VALENTIS"
+  "hrr2a102": "VALENTIS",
+  "phi1276": "Juvenal",
+  "phi0969": "Persius"
  },
  "author_aliases": {
   "stoa0255": "phi1017"

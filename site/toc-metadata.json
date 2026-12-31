@@ -11141,6 +11141,22 @@
       "counted_edition": "R. M. Gummere",
       "count_method": "visible text"
     },
+    "phi1276.phi001": {
+      "record_type": "complete_work",
+      "surviving_play": false,
+      "word_count": 25061,
+      "counted_version": "perseus-lat2",
+      "counted_edition": "Perseus canonical edition",
+      "count_method": "visible text"
+    },
+    "phi0969.phi001": {
+      "record_type": "complete_work",
+      "surviving_play": false,
+      "word_count": 4527,
+      "counted_version": "perseus-lat2",
+      "counted_edition": "Perseus canonical edition",
+      "count_method": "visible text"
+    },
     "tlg0006.aigeys": {
       "record_type": "fragmentary_play",
       "editions": [
